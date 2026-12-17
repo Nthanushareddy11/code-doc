@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "repository": "feeds-svc-054",
+  "positives": [
+    {
+      "defect_id": "feeds-svc-054-D6-1",
+      "type": "D6",
+      "kind": "reference_rot",
+      "category": "documentation links to a path that does not exist",
+      "subject": "docs/architecture.md",
+      "note": "links to docs/setup.md, which never existed"
+    },
+    {
+      "defect_id": "feeds-svc-054-D3-2",
+      "type": "D3",
+      "kind": "claim_violation",
+      "category": "function renamed in code, old name still documented",
+      "subject": "publish",
+      "note": "renamed to broadcast; README and architecture still say publish()"
+    },
+    {
+      "defect_id": "feeds-svc-054-D4-3",
+      "type": "D4",
+      "kind": "claim_violation",
+      "category": "configuration key renamed, old key still documented",
+      "subject": "CACHE_TTL",
+      "note": "replaced by SESSION_TTL in code and in .env.example"
+    },
+    {
+      "defect_id": "feeds-svc-054-D7-4",
+      "type": "D7",
+      "kind": "freshness",
+      "category": "code changed repeatedly after the describing section was written",
+      "subject": "docs/architecture.md#core-layer",
+      "note": "core code changed seven times after the section was written"
+    },
+    {
+      "defect_id": "feeds-svc-054-D2-5",
+      "type": "D2",
+      "kind": "claim_violation",
+      "category": "dependency major version diverged from the manifest",
+      "subject": "tornado",
+      "note": "README states tornado 6.4.0, manifest pins 5.1.1"
+    },
+    {
+      "defect_id": "feeds-svc-054-D1-6",
+      "type": "D1",
+      "kind": "claim_violation",
+      "category": "dependency removed from the manifest but still documented",
+      "subject": "cytoolz",
+      "note": "README lists cytoolz, removed from requirements"
+    },
+    {
+      "defect_id": "feeds-svc-054-D5-7",
+      "type": "D5",
+      "kind": "claim_violation",
+      "category": "documented command has no matching Makefile target",
+      "subject": "package",
+      "note": "`make package` has no matching Makefile target"
+    },
+    {
+      "defect_id": "feeds-svc-054-D8-8",
+      "type": "D8",
+      "kind": "contradiction",
+      "category": "two sections state incompatible values for the same fact",
+      "subject": "port",
+      "note": "README says port 8620, deploy notes say port 9630"
+    },
+    {
+      "defect_id": "feeds-svc-054-D9-9",
+      "type": "D9",
+      "kind": "expertise_risk",
+      "category": "sole author of a file is inactive",
+      "subject": "src/feeds/legacy.py",
+      "note": "sole author inactive for 350 days"
+    }
+  ],
+  "negatives": [
+    {
+      "kind": "any",
+      "subject": "docs/storage.md",
+      "note": "accurate and current; must not be flagged"
+    }
+  ]
+}

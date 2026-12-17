@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "repository": "workflow-svc-015",
+  "positives": [
+    {
+      "defect_id": "workflow-svc-015-D6-1",
+      "type": "D6",
+      "kind": "reference_rot",
+      "category": "documentation links to a path that does not exist",
+      "subject": "docs/architecture.md",
+      "note": "links to docs/setup.md, which never existed"
+    },
+    {
+      "defect_id": "workflow-svc-015-D3-2",
+      "type": "D3",
+      "kind": "claim_violation",
+      "category": "function renamed in code, old name still documented",
+      "subject": "register",
+      "note": "renamed to enrol; README and architecture still say register()"
+    },
+    {
+      "defect_id": "workflow-svc-015-D4-3",
+      "type": "D4",
+      "kind": "claim_violation",
+      "category": "configuration key renamed, old key still documented",
+      "subject": "QUEUE_SIZE",
+      "note": "replaced by BUFFER_SIZE in code and in .env.example"
+    },
+    {
+      "defect_id": "workflow-svc-015-D7-4",
+      "type": "D7",
+      "kind": "freshness",
+      "category": "code changed repeatedly after the describing section was written",
+      "subject": "docs/architecture.md#core-layer",
+      "note": "core code changed seven times after the section was written"
+    },
+    {
+      "defect_id": "workflow-svc-015-D2-5",
+      "type": "D2",
+      "kind": "claim_violation",
+      "category": "dependency major version diverged from the manifest",
+      "subject": "django",
+      "note": "README states django 5.0.2, manifest pins 4.1.7"
+    },
+    {
+      "defect_id": "workflow-svc-015-D1-6",
+      "type": "D1",
+      "kind": "claim_violation",
+      "category": "dependency removed from the manifest but still documented",
+      "subject": "pendulum",
+      "note": "README lists pendulum, removed from requirements"
+    },
+    {
+      "defect_id": "workflow-svc-015-D5-7",
+      "type": "D5",
+      "kind": "claim_violation",
+      "category": "documented command has no matching Makefile target",
+      "subject": "bundle",
+      "note": "`make bundle` has no matching Makefile target"
+    },
+    {
+      "defect_id": "workflow-svc-015-D8-8",
+      "type": "D8",
+      "kind": "contradiction",
+      "category": "two sections state incompatible values for the same fact",
+      "subject": "port",
+      "note": "README says port 8230, deploy notes say port 9240"
+    },
+    {
+      "defect_id": "workflow-svc-015-D9-9",
+      "type": "D9",
+      "kind": "expertise_risk",
+      "category": "sole author of a file is inactive",
+      "subject": "src/workflow/legacy.py",
+      "note": "sole author inactive for 350 days"
+    }
+  ],
+  "negatives": [
+    {
+      "kind": "any",
+      "subject": "docs/storage.md",
+      "note": "accurate and current; must not be flagged"
+    }
+  ]
+}

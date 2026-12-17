@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "repository": "webservice",
+  "positives": [
+    {
+      "defect_id": "webservice-D6-1",
+      "type": "D6",
+      "kind": "reference_rot",
+      "category": "documentation links to a path that does not exist",
+      "subject": "docs/architecture.md",
+      "note": "links to docs/setup.md, which never existed"
+    },
+    {
+      "defect_id": "webservice-D3-2",
+      "type": "D3",
+      "kind": "claim_violation",
+      "category": "function renamed in code, old name still documented",
+      "subject": "login",
+      "note": "renamed to authenticate; README and architecture still say login()"
+    },
+    {
+      "defect_id": "webservice-D4-3",
+      "type": "D4",
+      "kind": "claim_violation",
+      "category": "configuration key renamed, old key still documented",
+      "subject": "CACHE_TTL",
+      "note": "replaced by SESSION_TTL in code and in .env.example"
+    },
+    {
+      "defect_id": "webservice-D7-4",
+      "type": "D7",
+      "kind": "freshness",
+      "category": "code changed repeatedly after the describing section was written",
+      "subject": "docs/architecture.md#session-layer",
+      "note": "session code changed seven times after the section was written"
+    },
+    {
+      "defect_id": "webservice-D2-5",
+      "type": "D2",
+      "kind": "claim_violation",
+      "category": "dependency major version diverged from the manifest",
+      "subject": "flask",
+      "note": "README states flask 3.0, manifest pins 2.2.5"
+    },
+    {
+      "defect_id": "webservice-D1-6",
+      "type": "D1",
+      "kind": "claim_violation",
+      "category": "dependency removed from the manifest but still documented",
+      "subject": "pyyaml",
+      "note": "README lists pyyaml, removed from requirements"
+    },
+    {
+      "defect_id": "webservice-D5-7",
+      "type": "D5",
+      "kind": "claim_violation",
+      "category": "documented command has no matching Makefile target",
+      "subject": "image",
+      "note": "`make image` has no matching Makefile target"
+    },
+    {
+      "defect_id": "webservice-D9-8",
+      "type": "D9",
+      "kind": "expertise_risk",
+      "category": "sole author of a file is inactive",
+      "subject": "src/legacy/importer.py",
+      "note": "sole author inactive for 350 days"
+    }
+  ],
+  "negatives": [
+    {
+      "kind": "any",
+      "subject": "docs/storage.md",
+      "note": "accurate and current; must not be flagged"
+    }
+  ]
+}

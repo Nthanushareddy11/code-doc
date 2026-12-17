@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "repository": "profile-svc-014",
+  "positives": [
+    {
+      "defect_id": "profile-svc-014-D6-1",
+      "type": "D6",
+      "kind": "reference_rot",
+      "category": "documentation links to a path that does not exist",
+      "subject": "docs/architecture.md",
+      "note": "links to docs/setup.md, which never existed"
+    },
+    {
+      "defect_id": "profile-svc-014-D3-2",
+      "type": "D3",
+      "kind": "claim_violation",
+      "category": "function renamed in code, old name still documented",
+      "subject": "validate",
+      "note": "renamed to verify; README and architecture still say validate()"
+    },
+    {
+      "defect_id": "profile-svc-014-D4-3",
+      "type": "D4",
+      "kind": "claim_violation",
+      "category": "configuration key renamed, old key still documented",
+      "subject": "REGION_NAME",
+      "note": "replaced by ZONE_NAME in code and in .env.example"
+    },
+    {
+      "defect_id": "profile-svc-014-D7-4",
+      "type": "D7",
+      "kind": "freshness",
+      "category": "code changed repeatedly after the describing section was written",
+      "subject": "docs/architecture.md#core-layer",
+      "note": "core code changed seven times after the section was written"
+    },
+    {
+      "defect_id": "profile-svc-014-D2-5",
+      "type": "D2",
+      "kind": "claim_violation",
+      "category": "dependency major version diverged from the manifest",
+      "subject": "werkzeug",
+      "note": "README states werkzeug 3.0.1, manifest pins 2.3.8"
+    },
+    {
+      "defect_id": "profile-svc-014-D1-6",
+      "type": "D1",
+      "kind": "claim_violation",
+      "category": "dependency removed from the manifest but still documented",
+      "subject": "chardet",
+      "note": "README lists chardet, removed from requirements"
+    },
+    {
+      "defect_id": "profile-svc-014-D5-7",
+      "type": "D5",
+      "kind": "claim_violation",
+      "category": "documented command has no matching Makefile target",
+      "subject": "bench",
+      "note": "`make bench` has no matching Makefile target"
+    },
+    {
+      "defect_id": "profile-svc-014-D8-8",
+      "type": "D8",
+      "kind": "contradiction",
+      "category": "two sections state incompatible values for the same fact",
+      "subject": "port",
+      "note": "README says port 8220, deploy notes say port 9230"
+    },
+    {
+      "defect_id": "profile-svc-014-D9-9",
+      "type": "D9",
+      "kind": "expertise_risk",
+      "category": "sole author of a file is inactive",
+      "subject": "src/profile/legacy.py",
+      "note": "sole author inactive for 350 days"
+    }
+  ],
+  "negatives": [
+    {
+      "kind": "any",
+      "subject": "docs/storage.md",
+      "note": "accurate and current; must not be flagged"
+    }
+  ]
+}

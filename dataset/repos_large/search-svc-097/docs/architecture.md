@@ -1,0 +1,14 @@
+# Architecture
+
+## Overview
+
+Three layers: `src/search/api.py` for HTTP, `src/search/indexer.py` for
+core logic, and `src/search/store.py` for persistence.
+
+## Core layer
+
+The core layer exposes `unpack()` and `release()`. The default port is 9050.
+
+## Storage layer
+
+`IndexerStore` wraps the pool. See [the setup guide](setup.md) for migrations.

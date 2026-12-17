@@ -1,0 +1,1025 @@
+repository,defect_id,type,signal,category,subject,label,note
+archive-control-006,,,any,accurate and current documentation,README.md,negative,accurate and current; must not be flagged
+archive-control-006,,,any,accurate and current documentation,docs/guide.md,negative,accurate and current; must not be flagged
+archive-svc-021,archive-svc-021-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+archive-svc-021,archive-svc-021-D3-2,D3,claim_violation,"function renamed in code, old name still documented",login,positive,renamed to authenticate; README and architecture still say login()
+archive-svc-021,archive-svc-021-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",BACKOFF_BASE,positive,replaced by BACKOFF_SEED in code and in .env.example
+archive-svc-021,archive-svc-021-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+archive-svc-021,archive-svc-021-D2-5,D2,claim_violation,dependency major version diverged from the manifest,click,positive,"README states click 8.1.7, manifest pins 7.1.2"
+archive-svc-021,archive-svc-021-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,anyio,positive,"README lists anyio, removed from requirements"
+archive-svc-021,archive-svc-021-D5-7,D5,claim_violation,documented command has no matching Makefile target,lint,positive,`make lint` has no matching Makefile target
+archive-svc-021,archive-svc-021-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8290, deploy notes say port 9300"
+archive-svc-021,archive-svc-021-D9-9,D9,expertise_risk,sole author of a file is inactive,src/archive/legacy.py,positive,sole author inactive for 350 days
+archive-svc-021,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+archive-svc-053,archive-svc-053-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+archive-svc-053,archive-svc-053-D3-2,D3,claim_violation,"function renamed in code, old name still documented",attach,positive,renamed to bind; README and architecture still say attach()
+archive-svc-053,archive-svc-053-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",LOCK_TTL,positive,replaced by LEASE_TTL in code and in .env.example
+archive-svc-053,archive-svc-053-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+archive-svc-053,archive-svc-053-D2-5,D2,claim_violation,dependency major version diverged from the manifest,celery,positive,"README states celery 5.3.6, manifest pins 4.4.7"
+archive-svc-053,archive-svc-053-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,packaging,positive,"README lists packaging, removed from requirements"
+archive-svc-053,archive-svc-053-D5-7,D5,claim_violation,documented command has no matching Makefile target,release,positive,`make release` has no matching Makefile target
+archive-svc-053,archive-svc-053-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8610, deploy notes say port 9620"
+archive-svc-053,archive-svc-053-D9-9,D9,expertise_risk,sole author of a file is inactive,src/archive/legacy.py,positive,sole author inactive for 350 days
+archive-svc-053,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+archive-svc-085,archive-svc-085-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+archive-svc-085,archive-svc-085-D3-2,D3,claim_violation,"function renamed in code, old name still documented",dispatch,positive,renamed to route; README and architecture still say dispatch()
+archive-svc-085,archive-svc-085-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",TRACE_LEVEL,positive,replaced by SPAN_LEVEL in code and in .env.example
+archive-svc-085,archive-svc-085-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+archive-svc-085,archive-svc-085-D2-5,D2,claim_violation,dependency major version diverged from the manifest,aiohttp,positive,"README states aiohttp 3.9.3, manifest pins 2.3.10"
+archive-svc-085,archive-svc-085-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,yarl,positive,"README lists yarl, removed from requirements"
+archive-svc-085,archive-svc-085-D5-7,D5,claim_violation,documented command has no matching Makefile target,docs,positive,`make docs` has no matching Makefile target
+archive-svc-085,archive-svc-085-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8930, deploy notes say port 9940"
+archive-svc-085,archive-svc-085-D9-9,D9,expertise_risk,sole author of a file is inactive,src/archive/legacy.py,positive,sole author inactive for 350 days
+archive-svc-085,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+audit-svc-013,audit-svc-013-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+audit-svc-013,audit-svc-013-D3-2,D3,claim_violation,"function renamed in code, old name still documented",unpack,positive,renamed to decode; README and architecture still say unpack()
+audit-svc-013,audit-svc-013-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",TRACE_LEVEL,positive,replaced by SPAN_LEVEL in code and in .env.example
+audit-svc-013,audit-svc-013-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+audit-svc-013,audit-svc-013-D2-5,D2,claim_violation,dependency major version diverged from the manifest,marshmallow,positive,"README states marshmallow 3.20.2, manifest pins 2.21.0"
+audit-svc-013,audit-svc-013-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,orjson,positive,"README lists orjson, removed from requirements"
+audit-svc-013,audit-svc-013-D5-7,D5,claim_violation,documented command has no matching Makefile target,docs,positive,`make docs` has no matching Makefile target
+audit-svc-013,audit-svc-013-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8210, deploy notes say port 9220"
+audit-svc-013,audit-svc-013-D9-9,D9,expertise_risk,sole author of a file is inactive,src/audit/legacy.py,positive,sole author inactive for 350 days
+audit-svc-013,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+audit-svc-045,audit-svc-045-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+audit-svc-045,audit-svc-045-D3-2,D3,claim_violation,"function renamed in code, old name still documented",normalise,positive,renamed to canonicalise; README and architecture still say normalise()
+audit-svc-045,audit-svc-045-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",SHARD_KEY,positive,replaced by PARTITION_KEY in code and in .env.example
+audit-svc-045,audit-svc-045-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+audit-svc-045,audit-svc-045-D2-5,D2,claim_violation,dependency major version diverged from the manifest,sqlalchemy,positive,"README states sqlalchemy 2.0.25, manifest pins 1.4.51"
+audit-svc-045,audit-svc-045-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,pendulum,positive,"README lists pendulum, removed from requirements"
+audit-svc-045,audit-svc-045-D5-7,D5,claim_violation,documented command has no matching Makefile target,lint,positive,`make lint` has no matching Makefile target
+audit-svc-045,audit-svc-045-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8530, deploy notes say port 9540"
+audit-svc-045,audit-svc-045-D9-9,D9,expertise_risk,sole author of a file is inactive,src/audit/legacy.py,positive,sole author inactive for 350 days
+audit-svc-045,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+audit-svc-077,audit-svc-077-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+audit-svc-077,audit-svc-077-D3-2,D3,claim_violation,"function renamed in code, old name still documented",validate,positive,renamed to verify; README and architecture still say validate()
+audit-svc-077,audit-svc-077-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",WORKER_COUNT,positive,replaced by POOL_WORKERS in code and in .env.example
+audit-svc-077,audit-svc-077-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+audit-svc-077,audit-svc-077-D2-5,D2,claim_violation,dependency major version diverged from the manifest,jinja2,positive,"README states jinja2 3.1.3, manifest pins 2.11.3"
+audit-svc-077,audit-svc-077-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,h11,positive,"README lists h11, removed from requirements"
+audit-svc-077,audit-svc-077-D5-7,D5,claim_violation,documented command has no matching Makefile target,release,positive,`make release` has no matching Makefile target
+audit-svc-077,audit-svc-077-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8850, deploy notes say port 9860"
+audit-svc-077,audit-svc-077-D9-9,D9,expertise_risk,sole author of a file is inactive,src/audit/legacy.py,positive,sole author inactive for 350 days
+audit-svc-077,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+auth-control-007,,,any,accurate and current documentation,README.md,negative,accurate and current; must not be flagged
+auth-control-007,,,any,accurate and current documentation,docs/guide.md,negative,accurate and current; must not be flagged
+auth-svc-002,auth-svc-002-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+auth-svc-002,auth-svc-002-D3-2,D3,claim_violation,"function renamed in code, old name still documented",fetch,positive,renamed to retrieve; README and architecture still say fetch()
+auth-svc-002,auth-svc-002-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",FLUSH_EVERY,positive,replaced by SYNC_EVERY in code and in .env.example
+auth-svc-002,auth-svc-002-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+auth-svc-002,auth-svc-002-D2-5,D2,claim_violation,dependency major version diverged from the manifest,numpy,positive,"README states numpy 2.0.0, manifest pins 1.24.4"
+auth-svc-002,auth-svc-002-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,humanize,positive,"README lists humanize, removed from requirements"
+auth-svc-002,auth-svc-002-D5-7,D5,claim_violation,documented command has no matching Makefile target,bench,positive,`make bench` has no matching Makefile target
+auth-svc-002,auth-svc-002-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8100, deploy notes say port 9110"
+auth-svc-002,auth-svc-002-D9-9,D9,expertise_risk,sole author of a file is inactive,src/auth/legacy.py,positive,sole author inactive for 350 days
+auth-svc-002,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+auth-svc-034,auth-svc-034-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+auth-svc-034,auth-svc-034-D3-2,D3,claim_violation,"function renamed in code, old name still documented",unpack,positive,renamed to decode; README and architecture still say unpack()
+auth-svc-034,auth-svc-034-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",IDLE_TIMEOUT,positive,replaced by REAP_TIMEOUT in code and in .env.example
+auth-svc-034,auth-svc-034-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+auth-svc-034,auth-svc-034-D2-5,D2,claim_violation,dependency major version diverged from the manifest,pytest,positive,"README states pytest 8.0.0, manifest pins 7.4.4"
+auth-svc-034,auth-svc-034-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,sniffio,positive,"README lists sniffio, removed from requirements"
+auth-svc-034,auth-svc-034-D5-7,D5,claim_violation,documented command has no matching Makefile target,deploy,positive,`make deploy` has no matching Makefile target
+auth-svc-034,auth-svc-034-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8420, deploy notes say port 9430"
+auth-svc-034,auth-svc-034-D9-9,D9,expertise_risk,sole author of a file is inactive,src/auth/legacy.py,positive,sole author inactive for 350 days
+auth-svc-034,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+auth-svc-066,auth-svc-066-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+auth-svc-066,auth-svc-066-D3-2,D3,claim_violation,"function renamed in code, old name still documented",normalise,positive,renamed to canonicalise; README and architecture still say normalise()
+auth-svc-066,auth-svc-066-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",BATCH_LIMIT,positive,replaced by CHUNK_LIMIT in code and in .env.example
+auth-svc-066,auth-svc-066-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+auth-svc-066,auth-svc-066-D2-5,D2,claim_violation,dependency major version diverged from the manifest,flask,positive,"README states flask 3.0.1, manifest pins 2.2.5"
+auth-svc-066,auth-svc-066-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,filelock,positive,"README lists filelock, removed from requirements"
+auth-svc-066,auth-svc-066-D5-7,D5,claim_violation,documented command has no matching Makefile target,package,positive,`make package` has no matching Makefile target
+auth-svc-066,auth-svc-066-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8740, deploy notes say port 9750"
+auth-svc-066,auth-svc-066-D9-9,D9,expertise_risk,sole author of a file is inactive,src/auth/legacy.py,positive,sole author inactive for 350 days
+auth-svc-066,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+auth-svc-098,auth-svc-098-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+auth-svc-098,auth-svc-098-D3-2,D3,claim_violation,"function renamed in code, old name still documented",validate,positive,renamed to verify; README and architecture still say validate()
+auth-svc-098,auth-svc-098-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",LOG_PATH,positive,replaced by LOG_DIR in code and in .env.example
+auth-svc-098,auth-svc-098-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+auth-svc-098,auth-svc-098-D2-5,D2,claim_violation,dependency major version diverged from the manifest,tornado,positive,"README states tornado 6.4.0, manifest pins 5.1.1"
+auth-svc-098,auth-svc-098-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,frozenlist,positive,"README lists frozenlist, removed from requirements"
+auth-svc-098,auth-svc-098-D5-7,D5,claim_violation,documented command has no matching Makefile target,bench,positive,`make bench` has no matching Makefile target
+auth-svc-098,auth-svc-098-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 9060, deploy notes say port 10070"
+auth-svc-098,auth-svc-098-D9-9,D9,expertise_risk,sole author of a file is inactive,src/auth/legacy.py,positive,sole author inactive for 350 days
+auth-svc-098,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+billing-svc-000,billing-svc-000-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+billing-svc-000,billing-svc-000-D3-2,D3,claim_violation,"function renamed in code, old name still documented",login,positive,renamed to authenticate; README and architecture still say login()
+billing-svc-000,billing-svc-000-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",CACHE_TTL,positive,replaced by SESSION_TTL in code and in .env.example
+billing-svc-000,billing-svc-000-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+billing-svc-000,billing-svc-000-D2-5,D2,claim_violation,dependency major version diverged from the manifest,flask,positive,"README states flask 3.0.1, manifest pins 2.2.5"
+billing-svc-000,billing-svc-000-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,pyyaml,positive,"README lists pyyaml, removed from requirements"
+billing-svc-000,billing-svc-000-D5-7,D5,claim_violation,documented command has no matching Makefile target,image,positive,`make image` has no matching Makefile target
+billing-svc-000,billing-svc-000-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8080, deploy notes say port 9090"
+billing-svc-000,billing-svc-000-D9-9,D9,expertise_risk,sole author of a file is inactive,src/billing/legacy.py,positive,sole author inactive for 350 days
+billing-svc-000,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+billing-svc-032,billing-svc-032-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+billing-svc-032,billing-svc-032-D3-2,D3,claim_violation,"function renamed in code, old name still documented",attach,positive,renamed to bind; README and architecture still say attach()
+billing-svc-032,billing-svc-032-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",REGION_NAME,positive,replaced by ZONE_NAME in code and in .env.example
+billing-svc-032,billing-svc-032-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+billing-svc-032,billing-svc-032-D2-5,D2,claim_violation,dependency major version diverged from the manifest,tornado,positive,"README states tornado 6.4.0, manifest pins 5.1.1"
+billing-svc-032,billing-svc-032-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,humanize,positive,"README lists humanize, removed from requirements"
+billing-svc-032,billing-svc-032-D5-7,D5,claim_violation,documented command has no matching Makefile target,publish,positive,`make publish` has no matching Makefile target
+billing-svc-032,billing-svc-032-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8400, deploy notes say port 9410"
+billing-svc-032,billing-svc-032-D9-9,D9,expertise_risk,sole author of a file is inactive,src/billing/legacy.py,positive,sole author inactive for 350 days
+billing-svc-032,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+billing-svc-064,billing-svc-064-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+billing-svc-064,billing-svc-064-D3-2,D3,claim_violation,"function renamed in code, old name still documented",dispatch,positive,renamed to route; README and architecture still say dispatch()
+billing-svc-064,billing-svc-064-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",PAGE_SIZE,positive,replaced by WINDOW_SIZE in code and in .env.example
+billing-svc-064,billing-svc-064-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+billing-svc-064,billing-svc-064-D2-5,D2,claim_violation,dependency major version diverged from the manifest,pillow,positive,"README states pillow 10.2.0, manifest pins 9.5.0"
+billing-svc-064,billing-svc-064-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,sniffio,positive,"README lists sniffio, removed from requirements"
+billing-svc-064,billing-svc-064-D5-7,D5,claim_violation,documented command has no matching Makefile target,seed,positive,`make seed` has no matching Makefile target
+billing-svc-064,billing-svc-064-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8720, deploy notes say port 9730"
+billing-svc-064,billing-svc-064-D9-9,D9,expertise_risk,sole author of a file is inactive,src/billing/legacy.py,positive,sole author inactive for 350 days
+billing-svc-064,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+billing-svc-096,billing-svc-096-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+billing-svc-096,billing-svc-096-D3-2,D3,claim_violation,"function renamed in code, old name still documented",publish,positive,renamed to broadcast; README and architecture still say publish()
+billing-svc-096,billing-svc-096-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",UPLOAD_ROOT,positive,replaced by ARTIFACT_ROOT in code and in .env.example
+billing-svc-096,billing-svc-096-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+billing-svc-096,billing-svc-096-D2-5,D2,claim_violation,dependency major version diverged from the manifest,pydantic,positive,"README states pydantic 2.6.0, manifest pins 1.10.9"
+billing-svc-096,billing-svc-096-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,filelock,positive,"README lists filelock, removed from requirements"
+billing-svc-096,billing-svc-096-D5-7,D5,claim_violation,documented command has no matching Makefile target,image,positive,`make image` has no matching Makefile target
+billing-svc-096,billing-svc-096-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 9040, deploy notes say port 10050"
+billing-svc-096,billing-svc-096-D9-9,D9,expertise_risk,sole author of a file is inactive,src/billing/legacy.py,positive,sole author inactive for 350 days
+billing-svc-096,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+catalog-svc-006,catalog-svc-006-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+catalog-svc-006,catalog-svc-006-D3-2,D3,claim_violation,"function renamed in code, old name still documented",compute,positive,renamed to evaluate; README and architecture still say compute()
+catalog-svc-006,catalog-svc-006-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",UPLOAD_ROOT,positive,replaced by ARTIFACT_ROOT in code and in .env.example
+catalog-svc-006,catalog-svc-006-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+catalog-svc-006,catalog-svc-006-D2-5,D2,claim_violation,dependency major version diverged from the manifest,attrs,positive,"README states attrs 23.2.0, manifest pins 22.2.0"
+catalog-svc-006,catalog-svc-006-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,filelock,positive,"README lists filelock, removed from requirements"
+catalog-svc-006,catalog-svc-006-D5-7,D5,claim_violation,documented command has no matching Makefile target,package,positive,`make package` has no matching Makefile target
+catalog-svc-006,catalog-svc-006-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8140, deploy notes say port 9150"
+catalog-svc-006,catalog-svc-006-D9-9,D9,expertise_risk,sole author of a file is inactive,src/catalog/legacy.py,positive,sole author inactive for 350 days
+catalog-svc-006,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+catalog-svc-038,catalog-svc-038-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+catalog-svc-038,catalog-svc-038-D3-2,D3,claim_violation,"function renamed in code, old name still documented",schedule,positive,renamed to defer; README and architecture still say schedule()
+catalog-svc-038,catalog-svc-038-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",FLUSH_EVERY,positive,replaced by SYNC_EVERY in code and in .env.example
+catalog-svc-038,catalog-svc-038-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+catalog-svc-038,catalog-svc-038-D2-5,D2,claim_violation,dependency major version diverged from the manifest,httpx,positive,"README states httpx 0.27.0, manifest pins 0.23.3"
+catalog-svc-038,catalog-svc-038-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,frozenlist,positive,"README lists frozenlist, removed from requirements"
+catalog-svc-038,catalog-svc-038-D5-7,D5,claim_violation,documented command has no matching Makefile target,bench,positive,`make bench` has no matching Makefile target
+catalog-svc-038,catalog-svc-038-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8460, deploy notes say port 9470"
+catalog-svc-038,catalog-svc-038-D9-9,D9,expertise_risk,sole author of a file is inactive,src/catalog/legacy.py,positive,sole author inactive for 350 days
+catalog-svc-038,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+catalog-svc-070,catalog-svc-070-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+catalog-svc-070,catalog-svc-070-D3-2,D3,claim_violation,"function renamed in code, old name still documented",emit,positive,renamed to forward; README and architecture still say emit()
+catalog-svc-070,catalog-svc-070-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",IDLE_TIMEOUT,positive,replaced by REAP_TIMEOUT in code and in .env.example
+catalog-svc-070,catalog-svc-070-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+catalog-svc-070,catalog-svc-070-D2-5,D2,claim_violation,dependency major version diverged from the manifest,starlette,positive,"README states starlette 0.37.0, manifest pins 0.26.1"
+catalog-svc-070,catalog-svc-070-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,colorama,positive,"README lists colorama, removed from requirements"
+catalog-svc-070,catalog-svc-070-D5-7,D5,claim_violation,documented command has no matching Makefile target,deploy,positive,`make deploy` has no matching Makefile target
+catalog-svc-070,catalog-svc-070-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8780, deploy notes say port 9790"
+catalog-svc-070,catalog-svc-070-D9-9,D9,expertise_risk,sole author of a file is inactive,src/catalog/legacy.py,positive,sole author inactive for 350 days
+catalog-svc-070,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+consent-svc-024,consent-svc-024-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+consent-svc-024,consent-svc-024-D3-2,D3,claim_violation,"function renamed in code, old name still documented",normalise,positive,renamed to canonicalise; README and architecture still say normalise()
+consent-svc-024,consent-svc-024-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",UPLOAD_ROOT,positive,replaced by ARTIFACT_ROOT in code and in .env.example
+consent-svc-024,consent-svc-024-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+consent-svc-024,consent-svc-024-D2-5,D2,claim_violation,dependency major version diverged from the manifest,numpy,positive,"README states numpy 2.0.0, manifest pins 1.24.4"
+consent-svc-024,consent-svc-024-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,cytoolz,positive,"README lists cytoolz, removed from requirements"
+consent-svc-024,consent-svc-024-D5-7,D5,claim_violation,documented command has no matching Makefile target,image,positive,`make image` has no matching Makefile target
+consent-svc-024,consent-svc-024-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8320, deploy notes say port 9330"
+consent-svc-024,consent-svc-024-D9-9,D9,expertise_risk,sole author of a file is inactive,src/consent/legacy.py,positive,sole author inactive for 350 days
+consent-svc-024,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+consent-svc-056,consent-svc-056-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+consent-svc-056,consent-svc-056-D3-2,D3,claim_violation,"function renamed in code, old name still documented",validate,positive,renamed to verify; README and architecture still say validate()
+consent-svc-056,consent-svc-056-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",FLUSH_EVERY,positive,replaced by SYNC_EVERY in code and in .env.example
+consent-svc-056,consent-svc-056-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+consent-svc-056,consent-svc-056-D2-5,D2,claim_violation,dependency major version diverged from the manifest,pytest,positive,"README states pytest 8.0.0, manifest pins 7.4.4"
+consent-svc-056,consent-svc-056-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,msgpack,positive,"README lists msgpack, removed from requirements"
+consent-svc-056,consent-svc-056-D5-7,D5,claim_violation,documented command has no matching Makefile target,publish,positive,`make publish` has no matching Makefile target
+consent-svc-056,consent-svc-056-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8640, deploy notes say port 9650"
+consent-svc-056,consent-svc-056-D9-9,D9,expertise_risk,sole author of a file is inactive,src/consent/legacy.py,positive,sole author inactive for 350 days
+consent-svc-056,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+consent-svc-088,consent-svc-088-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+consent-svc-088,consent-svc-088-D3-2,D3,claim_violation,"function renamed in code, old name still documented",submit,positive,renamed to enqueue; README and architecture still say submit()
+consent-svc-088,consent-svc-088-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",IDLE_TIMEOUT,positive,replaced by REAP_TIMEOUT in code and in .env.example
+consent-svc-088,consent-svc-088-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+consent-svc-088,consent-svc-088-D2-5,D2,claim_violation,dependency major version diverged from the manifest,flask,positive,"README states flask 3.0.1, manifest pins 2.2.5"
+consent-svc-088,consent-svc-088-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,arrow,positive,"README lists arrow, removed from requirements"
+consent-svc-088,consent-svc-088-D5-7,D5,claim_violation,documented command has no matching Makefile target,seed,positive,`make seed` has no matching Makefile target
+consent-svc-088,consent-svc-088-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8960, deploy notes say port 9970"
+consent-svc-088,consent-svc-088-D9-9,D9,expertise_risk,sole author of a file is inactive,src/consent/legacy.py,positive,sole author inactive for 350 days
+consent-svc-088,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+dedupe-control-004,,,any,accurate and current documentation,README.md,negative,accurate and current; must not be flagged
+dedupe-control-004,,,any,accurate and current documentation,docs/guide.md,negative,accurate and current; must not be flagged
+dedupe-svc-027,dedupe-svc-027-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+dedupe-svc-027,dedupe-svc-027-D3-2,D3,claim_violation,"function renamed in code, old name still documented",compute,positive,renamed to evaluate; README and architecture still say compute()
+dedupe-svc-027,dedupe-svc-027-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",SHARD_KEY,positive,replaced by PARTITION_KEY in code and in .env.example
+dedupe-svc-027,dedupe-svc-027-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+dedupe-svc-027,dedupe-svc-027-D2-5,D2,claim_violation,dependency major version diverged from the manifest,scrapy,positive,"README states scrapy 2.11.0, manifest pins 1.8.4"
+dedupe-svc-027,dedupe-svc-027-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,certifi,positive,"README lists certifi, removed from requirements"
+dedupe-svc-027,dedupe-svc-027-D5-7,D5,claim_violation,documented command has no matching Makefile target,bundle,positive,`make bundle` has no matching Makefile target
+dedupe-svc-027,dedupe-svc-027-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8350, deploy notes say port 9360"
+dedupe-svc-027,dedupe-svc-027-D9-9,D9,expertise_risk,sole author of a file is inactive,src/dedupe/legacy.py,positive,sole author inactive for 350 days
+dedupe-svc-027,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+dedupe-svc-059,dedupe-svc-059-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+dedupe-svc-059,dedupe-svc-059-D3-2,D3,claim_violation,"function renamed in code, old name still documented",schedule,positive,renamed to defer; README and architecture still say schedule()
+dedupe-svc-059,dedupe-svc-059-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",WORKER_COUNT,positive,replaced by POOL_WORKERS in code and in .env.example
+dedupe-svc-059,dedupe-svc-059-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+dedupe-svc-059,dedupe-svc-059-D2-5,D2,claim_violation,dependency major version diverged from the manifest,django,positive,"README states django 5.0.2, manifest pins 4.1.7"
+dedupe-svc-059,dedupe-svc-059-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,idna,positive,"README lists idna, removed from requirements"
+dedupe-svc-059,dedupe-svc-059-D5-7,D5,claim_violation,documented command has no matching Makefile target,migrate,positive,`make migrate` has no matching Makefile target
+dedupe-svc-059,dedupe-svc-059-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8670, deploy notes say port 9680"
+dedupe-svc-059,dedupe-svc-059-D9-9,D9,expertise_risk,sole author of a file is inactive,src/dedupe/legacy.py,positive,sole author inactive for 350 days
+dedupe-svc-059,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+dedupe-svc-091,dedupe-svc-091-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+dedupe-svc-091,dedupe-svc-091-D3-2,D3,claim_violation,"function renamed in code, old name still documented",emit,positive,renamed to forward; README and architecture still say emit()
+dedupe-svc-091,dedupe-svc-091-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",API_TOKEN,positive,replaced by SERVICE_TOKEN in code and in .env.example
+dedupe-svc-091,dedupe-svc-091-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+dedupe-svc-091,dedupe-svc-091-D2-5,D2,claim_violation,dependency major version diverged from the manifest,redis,positive,"README states redis 5.0.1, manifest pins 4.3.4"
+dedupe-svc-091,dedupe-svc-091-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,lxml,positive,"README lists lxml, removed from requirements"
+dedupe-svc-091,dedupe-svc-091-D5-7,D5,claim_violation,documented command has no matching Makefile target,smoke,positive,`make smoke` has no matching Makefile target
+dedupe-svc-091,dedupe-svc-091-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8990, deploy notes say port 10000"
+dedupe-svc-091,dedupe-svc-091-D9-9,D9,expertise_risk,sole author of a file is inactive,src/dedupe/legacy.py,positive,sole author inactive for 350 days
+dedupe-svc-091,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+feeds-control-011,,,any,accurate and current documentation,README.md,negative,accurate and current; must not be flagged
+feeds-control-011,,,any,accurate and current documentation,docs/guide.md,negative,accurate and current; must not be flagged
+feeds-svc-022,feeds-svc-022-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+feeds-svc-022,feeds-svc-022-D3-2,D3,claim_violation,"function renamed in code, old name still documented",dispatch,positive,renamed to route; README and architecture still say dispatch()
+feeds-svc-022,feeds-svc-022-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",MAX_RETRIES,positive,replaced by RETRY_LIMIT in code and in .env.example
+feeds-svc-022,feeds-svc-022-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+feeds-svc-022,feeds-svc-022-D2-5,D2,claim_violation,dependency major version diverged from the manifest,flask,positive,"README states flask 3.0.1, manifest pins 2.2.5"
+feeds-svc-022,feeds-svc-022-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,structlog,positive,"README lists structlog, removed from requirements"
+feeds-svc-022,feeds-svc-022-D5-7,D5,claim_violation,documented command has no matching Makefile target,deploy,positive,`make deploy` has no matching Makefile target
+feeds-svc-022,feeds-svc-022-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8300, deploy notes say port 9310"
+feeds-svc-022,feeds-svc-022-D9-9,D9,expertise_risk,sole author of a file is inactive,src/feeds/legacy.py,positive,sole author inactive for 350 days
+feeds-svc-022,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+feeds-svc-054,feeds-svc-054-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+feeds-svc-054,feeds-svc-054-D3-2,D3,claim_violation,"function renamed in code, old name still documented",publish,positive,renamed to broadcast; README and architecture still say publish()
+feeds-svc-054,feeds-svc-054-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",CACHE_TTL,positive,replaced by SESSION_TTL in code and in .env.example
+feeds-svc-054,feeds-svc-054-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+feeds-svc-054,feeds-svc-054-D2-5,D2,claim_violation,dependency major version diverged from the manifest,tornado,positive,"README states tornado 6.4.0, manifest pins 5.1.1"
+feeds-svc-054,feeds-svc-054-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,cytoolz,positive,"README lists cytoolz, removed from requirements"
+feeds-svc-054,feeds-svc-054-D5-7,D5,claim_violation,documented command has no matching Makefile target,package,positive,`make package` has no matching Makefile target
+feeds-svc-054,feeds-svc-054-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8620, deploy notes say port 9630"
+feeds-svc-054,feeds-svc-054-D9-9,D9,expertise_risk,sole author of a file is inactive,src/feeds/legacy.py,positive,sole author inactive for 350 days
+feeds-svc-054,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+feeds-svc-086,feeds-svc-086-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+feeds-svc-086,feeds-svc-086-D3-2,D3,claim_violation,"function renamed in code, old name still documented",fetch,positive,renamed to retrieve; README and architecture still say fetch()
+feeds-svc-086,feeds-svc-086-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",REGION_NAME,positive,replaced by ZONE_NAME in code and in .env.example
+feeds-svc-086,feeds-svc-086-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+feeds-svc-086,feeds-svc-086-D2-5,D2,claim_violation,dependency major version diverged from the manifest,pillow,positive,"README states pillow 10.2.0, manifest pins 9.5.0"
+feeds-svc-086,feeds-svc-086-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,msgpack,positive,"README lists msgpack, removed from requirements"
+feeds-svc-086,feeds-svc-086-D5-7,D5,claim_violation,documented command has no matching Makefile target,bench,positive,`make bench` has no matching Makefile target
+feeds-svc-086,feeds-svc-086-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8940, deploy notes say port 9950"
+feeds-svc-086,feeds-svc-086-D9-9,D9,expertise_risk,sole author of a file is inactive,src/feeds/legacy.py,positive,sole author inactive for 350 days
+feeds-svc-086,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+forecast-svc-026,forecast-svc-026-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+forecast-svc-026,forecast-svc-026-D3-2,D3,claim_violation,"function renamed in code, old name still documented",scan,positive,renamed to traverse; README and architecture still say scan()
+forecast-svc-026,forecast-svc-026-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",LOG_PATH,positive,replaced by LOG_DIR in code and in .env.example
+forecast-svc-026,forecast-svc-026-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+forecast-svc-026,forecast-svc-026-D2-5,D2,claim_violation,dependency major version diverged from the manifest,starlette,positive,"README states starlette 0.37.0, manifest pins 0.26.1"
+forecast-svc-026,forecast-svc-026-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,msgpack,positive,"README lists msgpack, removed from requirements"
+forecast-svc-026,forecast-svc-026-D5-7,D5,claim_violation,documented command has no matching Makefile target,bench,positive,`make bench` has no matching Makefile target
+forecast-svc-026,forecast-svc-026-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8340, deploy notes say port 9350"
+forecast-svc-026,forecast-svc-026-D9-9,D9,expertise_risk,sole author of a file is inactive,src/forecast/legacy.py,positive,sole author inactive for 350 days
+forecast-svc-026,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+forecast-svc-058,forecast-svc-058-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+forecast-svc-058,forecast-svc-058-D3-2,D3,claim_violation,"function renamed in code, old name still documented",persist,positive,renamed to commit; README and architecture still say persist()
+forecast-svc-058,forecast-svc-058-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",MAX_RETRIES,positive,replaced by RETRY_LIMIT in code and in .env.example
+forecast-svc-058,forecast-svc-058-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+forecast-svc-058,forecast-svc-058-D2-5,D2,claim_violation,dependency major version diverged from the manifest,werkzeug,positive,"README states werkzeug 3.0.1, manifest pins 2.3.8"
+forecast-svc-058,forecast-svc-058-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,arrow,positive,"README lists arrow, removed from requirements"
+forecast-svc-058,forecast-svc-058-D5-7,D5,claim_violation,documented command has no matching Makefile target,deploy,positive,`make deploy` has no matching Makefile target
+forecast-svc-058,forecast-svc-058-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8660, deploy notes say port 9670"
+forecast-svc-058,forecast-svc-058-D9-9,D9,expertise_risk,sole author of a file is inactive,src/forecast/legacy.py,positive,sole author inactive for 350 days
+forecast-svc-058,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+forecast-svc-090,forecast-svc-090-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+forecast-svc-090,forecast-svc-090-D3-2,D3,claim_violation,"function renamed in code, old name still documented",compute,positive,renamed to evaluate; README and architecture still say compute()
+forecast-svc-090,forecast-svc-090-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",CACHE_TTL,positive,replaced by SESSION_TTL in code and in .env.example
+forecast-svc-090,forecast-svc-090-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+forecast-svc-090,forecast-svc-090-D2-5,D2,claim_violation,dependency major version diverged from the manifest,numpy,positive,"README states numpy 2.0.0, manifest pins 1.24.4"
+forecast-svc-090,forecast-svc-090-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,pyyaml,positive,"README lists pyyaml, removed from requirements"
+forecast-svc-090,forecast-svc-090-D5-7,D5,claim_violation,documented command has no matching Makefile target,package,positive,`make package` has no matching Makefile target
+forecast-svc-090,forecast-svc-090-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8980, deploy notes say port 9990"
+forecast-svc-090,forecast-svc-090-D9-9,D9,expertise_risk,sole author of a file is inactive,src/forecast/legacy.py,positive,sole author inactive for 350 days
+forecast-svc-090,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+gateway-svc-012,gateway-svc-012-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+gateway-svc-012,gateway-svc-012-D3-2,D3,claim_violation,"function renamed in code, old name still documented",publish,positive,renamed to broadcast; README and architecture still say publish()
+gateway-svc-012,gateway-svc-012-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",BATCH_LIMIT,positive,replaced by CHUNK_LIMIT in code and in .env.example
+gateway-svc-012,gateway-svc-012-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+gateway-svc-012,gateway-svc-012-D2-5,D2,claim_violation,dependency major version diverged from the manifest,pytest,positive,"README states pytest 8.0.0, manifest pins 7.4.4"
+gateway-svc-012,gateway-svc-012-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,multidict,positive,"README lists multidict, removed from requirements"
+gateway-svc-012,gateway-svc-012-D5-7,D5,claim_violation,documented command has no matching Makefile target,image,positive,`make image` has no matching Makefile target
+gateway-svc-012,gateway-svc-012-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8200, deploy notes say port 9210"
+gateway-svc-012,gateway-svc-012-D9-9,D9,expertise_risk,sole author of a file is inactive,src/gateway/legacy.py,positive,sole author inactive for 350 days
+gateway-svc-012,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+gateway-svc-044,gateway-svc-044-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+gateway-svc-044,gateway-svc-044-D3-2,D3,claim_violation,"function renamed in code, old name still documented",fetch,positive,renamed to retrieve; README and architecture still say fetch()
+gateway-svc-044,gateway-svc-044-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",LOG_PATH,positive,replaced by LOG_DIR in code and in .env.example
+gateway-svc-044,gateway-svc-044-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+gateway-svc-044,gateway-svc-044-D2-5,D2,claim_violation,dependency major version diverged from the manifest,flask,positive,"README states flask 3.0.1, manifest pins 2.2.5"
+gateway-svc-044,gateway-svc-044-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,chardet,positive,"README lists chardet, removed from requirements"
+gateway-svc-044,gateway-svc-044-D5-7,D5,claim_violation,documented command has no matching Makefile target,publish,positive,`make publish` has no matching Makefile target
+gateway-svc-044,gateway-svc-044-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8520, deploy notes say port 9530"
+gateway-svc-044,gateway-svc-044-D9-9,D9,expertise_risk,sole author of a file is inactive,src/gateway/legacy.py,positive,sole author inactive for 350 days
+gateway-svc-044,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+gateway-svc-076,gateway-svc-076-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+gateway-svc-076,gateway-svc-076-D3-2,D3,claim_violation,"function renamed in code, old name still documented",unpack,positive,renamed to decode; README and architecture still say unpack()
+gateway-svc-076,gateway-svc-076-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",MAX_RETRIES,positive,replaced by RETRY_LIMIT in code and in .env.example
+gateway-svc-076,gateway-svc-076-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+gateway-svc-076,gateway-svc-076-D2-5,D2,claim_violation,dependency major version diverged from the manifest,tornado,positive,"README states tornado 6.4.0, manifest pins 5.1.1"
+gateway-svc-076,gateway-svc-076-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,pyparsing,positive,"README lists pyparsing, removed from requirements"
+gateway-svc-076,gateway-svc-076-D5-7,D5,claim_violation,documented command has no matching Makefile target,seed,positive,`make seed` has no matching Makefile target
+gateway-svc-076,gateway-svc-076-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8840, deploy notes say port 9850"
+gateway-svc-076,gateway-svc-076-D9-9,D9,expertise_risk,sole author of a file is inactive,src/gateway/legacy.py,positive,sole author inactive for 350 days
+gateway-svc-076,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+identity-svc-019,identity-svc-019-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+identity-svc-019,identity-svc-019-D3-2,D3,claim_violation,"function renamed in code, old name still documented",merge,positive,renamed to reconcile; README and architecture still say merge()
+identity-svc-019,identity-svc-019-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",API_TOKEN,positive,replaced by SERVICE_TOKEN in code and in .env.example
+identity-svc-019,identity-svc-019-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+identity-svc-019,identity-svc-019-D2-5,D2,claim_violation,dependency major version diverged from the manifest,aiohttp,positive,"README states aiohttp 3.9.3, manifest pins 2.3.10"
+identity-svc-019,identity-svc-019-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,sortedcontainers,positive,"README lists sortedcontainers, removed from requirements"
+identity-svc-019,identity-svc-019-D5-7,D5,claim_violation,documented command has no matching Makefile target,smoke,positive,`make smoke` has no matching Makefile target
+identity-svc-019,identity-svc-019-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8270, deploy notes say port 9280"
+identity-svc-019,identity-svc-019-D9-9,D9,expertise_risk,sole author of a file is inactive,src/identity/legacy.py,positive,sole author inactive for 350 days
+identity-svc-019,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+identity-svc-051,identity-svc-051-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+identity-svc-051,identity-svc-051-D3-2,D3,claim_violation,"function renamed in code, old name still documented",prune,positive,renamed to compact; README and architecture still say prune()
+identity-svc-051,identity-svc-051-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",QUEUE_SIZE,positive,replaced by BUFFER_SIZE in code and in .env.example
+identity-svc-051,identity-svc-051-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+identity-svc-051,identity-svc-051-D2-5,D2,claim_violation,dependency major version diverged from the manifest,alembic,positive,"README states alembic 1.13.1, manifest pins 0.9.10"
+identity-svc-051,identity-svc-051-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,anyio,positive,"README lists anyio, removed from requirements"
+identity-svc-051,identity-svc-051-D5-7,D5,claim_violation,documented command has no matching Makefile target,bundle,positive,`make bundle` has no matching Makefile target
+identity-svc-051,identity-svc-051-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8590, deploy notes say port 9600"
+identity-svc-051,identity-svc-051-D9-9,D9,expertise_risk,sole author of a file is inactive,src/identity/legacy.py,positive,sole author inactive for 350 days
+identity-svc-051,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+identity-svc-083,identity-svc-083-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+identity-svc-083,identity-svc-083-D3-2,D3,claim_violation,"function renamed in code, old name still documented",collect,positive,renamed to gather; README and architecture still say collect()
+identity-svc-083,identity-svc-083-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",DB_TIMEOUT,positive,replaced by POOL_TIMEOUT in code and in .env.example
+identity-svc-083,identity-svc-083-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+identity-svc-083,identity-svc-083-D2-5,D2,claim_violation,dependency major version diverged from the manifest,pandas,positive,"README states pandas 2.2.0, manifest pins 1.5.3"
+identity-svc-083,identity-svc-083-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,packaging,positive,"README lists packaging, removed from requirements"
+identity-svc-083,identity-svc-083-D5-7,D5,claim_violation,documented command has no matching Makefile target,migrate,positive,`make migrate` has no matching Makefile target
+identity-svc-083,identity-svc-083-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8910, deploy notes say port 9920"
+identity-svc-083,identity-svc-083-D9-9,D9,expertise_risk,sole author of a file is inactive,src/identity/legacy.py,positive,sole author inactive for 350 days
+identity-svc-083,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+ingest-svc-005,ingest-svc-005-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+ingest-svc-005,ingest-svc-005-D3-2,D3,claim_violation,"function renamed in code, old name still documented",scan,positive,renamed to traverse; README and architecture still say scan()
+ingest-svc-005,ingest-svc-005-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",WORKER_COUNT,positive,replaced by POOL_WORKERS in code and in .env.example
+ingest-svc-005,ingest-svc-005-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+ingest-svc-005,ingest-svc-005-D2-5,D2,claim_violation,dependency major version diverged from the manifest,scrapy,positive,"README states scrapy 2.11.0, manifest pins 1.8.4"
+ingest-svc-005,ingest-svc-005-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,tenacity,positive,"README lists tenacity, removed from requirements"
+ingest-svc-005,ingest-svc-005-D5-7,D5,claim_violation,documented command has no matching Makefile target,release,positive,`make release` has no matching Makefile target
+ingest-svc-005,ingest-svc-005-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8130, deploy notes say port 9140"
+ingest-svc-005,ingest-svc-005-D9-9,D9,expertise_risk,sole author of a file is inactive,src/ingest/legacy.py,positive,sole author inactive for 350 days
+ingest-svc-005,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+ingest-svc-037,ingest-svc-037-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+ingest-svc-037,ingest-svc-037-D3-2,D3,claim_violation,"function renamed in code, old name still documented",persist,positive,renamed to commit; README and architecture still say persist()
+ingest-svc-037,ingest-svc-037-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",API_TOKEN,positive,replaced by SERVICE_TOKEN in code and in .env.example
+ingest-svc-037,ingest-svc-037-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+ingest-svc-037,ingest-svc-037-D2-5,D2,claim_violation,dependency major version diverged from the manifest,django,positive,"README states django 5.0.2, manifest pins 4.1.7"
+ingest-svc-037,ingest-svc-037-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,wrapt,positive,"README lists wrapt, removed from requirements"
+ingest-svc-037,ingest-svc-037-D5-7,D5,claim_violation,documented command has no matching Makefile target,docs,positive,`make docs` has no matching Makefile target
+ingest-svc-037,ingest-svc-037-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8450, deploy notes say port 9460"
+ingest-svc-037,ingest-svc-037-D9-9,D9,expertise_risk,sole author of a file is inactive,src/ingest/legacy.py,positive,sole author inactive for 350 days
+ingest-svc-037,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+ingest-svc-069,ingest-svc-069-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+ingest-svc-069,ingest-svc-069-D3-2,D3,claim_violation,"function renamed in code, old name still documented",compute,positive,renamed to evaluate; README and architecture still say compute()
+ingest-svc-069,ingest-svc-069-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",QUEUE_SIZE,positive,replaced by BUFFER_SIZE in code and in .env.example
+ingest-svc-069,ingest-svc-069-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+ingest-svc-069,ingest-svc-069-D2-5,D2,claim_violation,dependency major version diverged from the manifest,redis,positive,"README states redis 5.0.1, manifest pins 4.3.4"
+ingest-svc-069,ingest-svc-069-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,cachetools,positive,"README lists cachetools, removed from requirements"
+ingest-svc-069,ingest-svc-069-D5-7,D5,claim_violation,documented command has no matching Makefile target,lint,positive,`make lint` has no matching Makefile target
+ingest-svc-069,ingest-svc-069-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8770, deploy notes say port 9780"
+ingest-svc-069,ingest-svc-069-D9-9,D9,expertise_risk,sole author of a file is inactive,src/ingest/legacy.py,positive,sole author inactive for 350 days
+ingest-svc-069,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+inventory-svc-016,inventory-svc-016-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+inventory-svc-016,inventory-svc-016-D3-2,D3,claim_violation,"function renamed in code, old name still documented",persist,positive,renamed to commit; README and architecture still say persist()
+inventory-svc-016,inventory-svc-016-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",IDLE_TIMEOUT,positive,replaced by REAP_TIMEOUT in code and in .env.example
+inventory-svc-016,inventory-svc-016-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+inventory-svc-016,inventory-svc-016-D2-5,D2,claim_violation,dependency major version diverged from the manifest,httpx,positive,"README states httpx 0.27.0, manifest pins 0.23.3"
+inventory-svc-016,inventory-svc-016-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,pyparsing,positive,"README lists pyparsing, removed from requirements"
+inventory-svc-016,inventory-svc-016-D5-7,D5,claim_violation,documented command has no matching Makefile target,seed,positive,`make seed` has no matching Makefile target
+inventory-svc-016,inventory-svc-016-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8240, deploy notes say port 9250"
+inventory-svc-016,inventory-svc-016-D9-9,D9,expertise_risk,sole author of a file is inactive,src/inventory/legacy.py,positive,sole author inactive for 350 days
+inventory-svc-016,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+inventory-svc-048,inventory-svc-048-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+inventory-svc-048,inventory-svc-048-D3-2,D3,claim_violation,"function renamed in code, old name still documented",compute,positive,renamed to evaluate; README and architecture still say compute()
+inventory-svc-048,inventory-svc-048-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",BATCH_LIMIT,positive,replaced by CHUNK_LIMIT in code and in .env.example
+inventory-svc-048,inventory-svc-048-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+inventory-svc-048,inventory-svc-048-D2-5,D2,claim_violation,dependency major version diverged from the manifest,starlette,positive,"README states starlette 0.37.0, manifest pins 0.26.1"
+inventory-svc-048,inventory-svc-048-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,ujson,positive,"README lists ujson, removed from requirements"
+inventory-svc-048,inventory-svc-048-D5-7,D5,claim_violation,documented command has no matching Makefile target,image,positive,`make image` has no matching Makefile target
+inventory-svc-048,inventory-svc-048-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8560, deploy notes say port 9570"
+inventory-svc-048,inventory-svc-048-D9-9,D9,expertise_risk,sole author of a file is inactive,src/inventory/legacy.py,positive,sole author inactive for 350 days
+inventory-svc-048,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+inventory-svc-080,inventory-svc-080-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+inventory-svc-080,inventory-svc-080-D3-2,D3,claim_violation,"function renamed in code, old name still documented",schedule,positive,renamed to defer; README and architecture still say schedule()
+inventory-svc-080,inventory-svc-080-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",LOG_PATH,positive,replaced by LOG_DIR in code and in .env.example
+inventory-svc-080,inventory-svc-080-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+inventory-svc-080,inventory-svc-080-D2-5,D2,claim_violation,dependency major version diverged from the manifest,werkzeug,positive,"README states werkzeug 3.0.1, manifest pins 2.3.8"
+inventory-svc-080,inventory-svc-080-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,zstandard,positive,"README lists zstandard, removed from requirements"
+inventory-svc-080,inventory-svc-080-D5-7,D5,claim_violation,documented command has no matching Makefile target,publish,positive,`make publish` has no matching Makefile target
+inventory-svc-080,inventory-svc-080-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8880, deploy notes say port 9890"
+inventory-svc-080,inventory-svc-080-D9-9,D9,expertise_risk,sole author of a file is inactive,src/inventory/legacy.py,positive,sole author inactive for 350 days
+inventory-svc-080,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+mailer-svc-003,mailer-svc-003-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+mailer-svc-003,mailer-svc-003-D3-2,D3,claim_violation,"function renamed in code, old name still documented",normalise,positive,renamed to canonicalise; README and architecture still say normalise()
+mailer-svc-003,mailer-svc-003-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",BACKOFF_BASE,positive,replaced by BACKOFF_SEED in code and in .env.example
+mailer-svc-003,mailer-svc-003-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+mailer-svc-003,mailer-svc-003-D2-5,D2,claim_violation,dependency major version diverged from the manifest,redis,positive,"README states redis 5.0.1, manifest pins 4.3.4"
+mailer-svc-003,mailer-svc-003-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,brotli,positive,"README lists brotli, removed from requirements"
+mailer-svc-003,mailer-svc-003-D5-7,D5,claim_violation,documented command has no matching Makefile target,bundle,positive,`make bundle` has no matching Makefile target
+mailer-svc-003,mailer-svc-003-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8110, deploy notes say port 9120"
+mailer-svc-003,mailer-svc-003-D9-9,D9,expertise_risk,sole author of a file is inactive,src/mailer/legacy.py,positive,sole author inactive for 350 days
+mailer-svc-003,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+mailer-svc-035,mailer-svc-035-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+mailer-svc-035,mailer-svc-035-D3-2,D3,claim_violation,"function renamed in code, old name still documented",validate,positive,renamed to verify; README and architecture still say validate()
+mailer-svc-035,mailer-svc-035-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",LOCK_TTL,positive,replaced by LEASE_TTL in code and in .env.example
+mailer-svc-035,mailer-svc-035-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+mailer-svc-035,mailer-svc-035-D2-5,D2,claim_violation,dependency major version diverged from the manifest,marshmallow,positive,"README states marshmallow 3.20.2, manifest pins 2.21.0"
+mailer-svc-035,mailer-svc-035-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,tenacity,positive,"README lists tenacity, removed from requirements"
+mailer-svc-035,mailer-svc-035-D5-7,D5,claim_violation,documented command has no matching Makefile target,migrate,positive,`make migrate` has no matching Makefile target
+mailer-svc-035,mailer-svc-035-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8430, deploy notes say port 9440"
+mailer-svc-035,mailer-svc-035-D9-9,D9,expertise_risk,sole author of a file is inactive,src/mailer/legacy.py,positive,sole author inactive for 350 days
+mailer-svc-035,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+mailer-svc-067,mailer-svc-067-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+mailer-svc-067,mailer-svc-067-D3-2,D3,claim_violation,"function renamed in code, old name still documented",submit,positive,renamed to enqueue; README and architecture still say submit()
+mailer-svc-067,mailer-svc-067-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",TRACE_LEVEL,positive,replaced by SPAN_LEVEL in code and in .env.example
+mailer-svc-067,mailer-svc-067-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+mailer-svc-067,mailer-svc-067-D2-5,D2,claim_violation,dependency major version diverged from the manifest,sqlalchemy,positive,"README states sqlalchemy 2.0.25, manifest pins 1.4.51"
+mailer-svc-067,mailer-svc-067-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,wrapt,positive,"README lists wrapt, removed from requirements"
+mailer-svc-067,mailer-svc-067-D5-7,D5,claim_violation,documented command has no matching Makefile target,smoke,positive,`make smoke` has no matching Makefile target
+mailer-svc-067,mailer-svc-067-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8750, deploy notes say port 9760"
+mailer-svc-067,mailer-svc-067-D9-9,D9,expertise_risk,sole author of a file is inactive,src/mailer/legacy.py,positive,sole author inactive for 350 days
+mailer-svc-067,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+mailer-svc-099,mailer-svc-099-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+mailer-svc-099,mailer-svc-099-D3-2,D3,claim_violation,"function renamed in code, old name still documented",register,positive,renamed to enrol; README and architecture still say register()
+mailer-svc-099,mailer-svc-099-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",SHARD_KEY,positive,replaced by PARTITION_KEY in code and in .env.example
+mailer-svc-099,mailer-svc-099-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+mailer-svc-099,mailer-svc-099-D2-5,D2,claim_violation,dependency major version diverged from the manifest,jinja2,positive,"README states jinja2 3.1.3, manifest pins 2.11.3"
+mailer-svc-099,mailer-svc-099-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,cachetools,positive,"README lists cachetools, removed from requirements"
+mailer-svc-099,mailer-svc-099-D5-7,D5,claim_violation,documented command has no matching Makefile target,bundle,positive,`make bundle` has no matching Makefile target
+mailer-svc-099,mailer-svc-099-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 9070, deploy notes say port 10080"
+mailer-svc-099,mailer-svc-099-D9-9,D9,expertise_risk,sole author of a file is inactive,src/mailer/legacy.py,positive,sole author inactive for 350 days
+mailer-svc-099,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+metrics-control-010,,,any,accurate and current documentation,README.md,negative,accurate and current; must not be flagged
+metrics-control-010,,,any,accurate and current documentation,docs/guide.md,negative,accurate and current; must not be flagged
+metrics-svc-009,metrics-svc-009-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+metrics-svc-009,metrics-svc-009-D3-2,D3,claim_violation,"function renamed in code, old name still documented",prune,positive,renamed to compact; README and architecture still say prune()
+metrics-svc-009,metrics-svc-009-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",SHARD_KEY,positive,replaced by PARTITION_KEY in code and in .env.example
+metrics-svc-009,metrics-svc-009-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+metrics-svc-009,metrics-svc-009-D2-5,D2,claim_violation,dependency major version diverged from the manifest,celery,positive,"README states celery 5.3.6, manifest pins 4.4.7"
+metrics-svc-009,metrics-svc-009-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,cachetools,positive,"README lists cachetools, removed from requirements"
+metrics-svc-009,metrics-svc-009-D5-7,D5,claim_violation,documented command has no matching Makefile target,lint,positive,`make lint` has no matching Makefile target
+metrics-svc-009,metrics-svc-009-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8170, deploy notes say port 9180"
+metrics-svc-009,metrics-svc-009-D9-9,D9,expertise_risk,sole author of a file is inactive,src/metrics/legacy.py,positive,sole author inactive for 350 days
+metrics-svc-009,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+metrics-svc-041,metrics-svc-041-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+metrics-svc-041,metrics-svc-041-D3-2,D3,claim_violation,"function renamed in code, old name still documented",collect,positive,renamed to gather; README and architecture still say collect()
+metrics-svc-041,metrics-svc-041-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",WORKER_COUNT,positive,replaced by POOL_WORKERS in code and in .env.example
+metrics-svc-041,metrics-svc-041-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+metrics-svc-041,metrics-svc-041-D2-5,D2,claim_violation,dependency major version diverged from the manifest,aiohttp,positive,"README states aiohttp 3.9.3, manifest pins 2.3.10"
+metrics-svc-041,metrics-svc-041-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,toolz,positive,"README lists toolz, removed from requirements"
+metrics-svc-041,metrics-svc-041-D5-7,D5,claim_violation,documented command has no matching Makefile target,release,positive,`make release` has no matching Makefile target
+metrics-svc-041,metrics-svc-041-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8490, deploy notes say port 9500"
+metrics-svc-041,metrics-svc-041-D9-9,D9,expertise_risk,sole author of a file is inactive,src/metrics/legacy.py,positive,sole author inactive for 350 days
+metrics-svc-041,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+metrics-svc-073,metrics-svc-073-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+metrics-svc-073,metrics-svc-073-D3-2,D3,claim_violation,"function renamed in code, old name still documented",resolve,positive,renamed to lookup; README and architecture still say resolve()
+metrics-svc-073,metrics-svc-073-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",API_TOKEN,positive,replaced by SERVICE_TOKEN in code and in .env.example
+metrics-svc-073,metrics-svc-073-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+metrics-svc-073,metrics-svc-073-D2-5,D2,claim_violation,dependency major version diverged from the manifest,alembic,positive,"README states alembic 1.13.1, manifest pins 0.9.10"
+metrics-svc-073,metrics-svc-073-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,orjson,positive,"README lists orjson, removed from requirements"
+metrics-svc-073,metrics-svc-073-D5-7,D5,claim_violation,documented command has no matching Makefile target,docs,positive,`make docs` has no matching Makefile target
+metrics-svc-073,metrics-svc-073-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8810, deploy notes say port 9820"
+metrics-svc-073,metrics-svc-073-D9-9,D9,expertise_risk,sole author of a file is inactive,src/metrics/legacy.py,positive,sole author inactive for 350 days
+metrics-svc-073,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+notify-control-005,,,any,accurate and current documentation,README.md,negative,accurate and current; must not be flagged
+notify-control-005,,,any,accurate and current documentation,docs/guide.md,negative,accurate and current; must not be flagged
+notify-svc-008,notify-svc-008-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+notify-svc-008,notify-svc-008-D3-2,D3,claim_violation,"function renamed in code, old name still documented",render,positive,renamed to materialise; README and architecture still say render()
+notify-svc-008,notify-svc-008-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",LOG_PATH,positive,replaced by LOG_DIR in code and in .env.example
+notify-svc-008,notify-svc-008-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+notify-svc-008,notify-svc-008-D2-5,D2,claim_violation,dependency major version diverged from the manifest,pydantic,positive,"README states pydantic 2.6.0, manifest pins 1.10.9"
+notify-svc-008,notify-svc-008-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,frozenlist,positive,"README lists frozenlist, removed from requirements"
+notify-svc-008,notify-svc-008-D5-7,D5,claim_violation,documented command has no matching Makefile target,publish,positive,`make publish` has no matching Makefile target
+notify-svc-008,notify-svc-008-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8160, deploy notes say port 9170"
+notify-svc-008,notify-svc-008-D9-9,D9,expertise_risk,sole author of a file is inactive,src/notify/legacy.py,positive,sole author inactive for 350 days
+notify-svc-008,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+notify-svc-040,notify-svc-040-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+notify-svc-040,notify-svc-040-D3-2,D3,claim_violation,"function renamed in code, old name still documented",merge,positive,renamed to reconcile; README and architecture still say merge()
+notify-svc-040,notify-svc-040-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",MAX_RETRIES,positive,replaced by RETRY_LIMIT in code and in .env.example
+notify-svc-040,notify-svc-040-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+notify-svc-040,notify-svc-040-D2-5,D2,claim_violation,dependency major version diverged from the manifest,boto3,positive,"README states boto3 1.34.0, manifest pins 1.20.54"
+notify-svc-040,notify-svc-040-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,colorama,positive,"README lists colorama, removed from requirements"
+notify-svc-040,notify-svc-040-D5-7,D5,claim_violation,documented command has no matching Makefile target,seed,positive,`make seed` has no matching Makefile target
+notify-svc-040,notify-svc-040-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8480, deploy notes say port 9490"
+notify-svc-040,notify-svc-040-D9-9,D9,expertise_risk,sole author of a file is inactive,src/notify/legacy.py,positive,sole author inactive for 350 days
+notify-svc-040,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+notify-svc-072,notify-svc-072-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+notify-svc-072,notify-svc-072-D3-2,D3,claim_violation,"function renamed in code, old name still documented",prune,positive,renamed to compact; README and architecture still say prune()
+notify-svc-072,notify-svc-072-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",CACHE_TTL,positive,replaced by SESSION_TTL in code and in .env.example
+notify-svc-072,notify-svc-072-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+notify-svc-072,notify-svc-072-D2-5,D2,claim_violation,dependency major version diverged from the manifest,attrs,positive,"README states attrs 23.2.0, manifest pins 22.2.0"
+notify-svc-072,notify-svc-072-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,multidict,positive,"README lists multidict, removed from requirements"
+notify-svc-072,notify-svc-072-D5-7,D5,claim_violation,documented command has no matching Makefile target,image,positive,`make image` has no matching Makefile target
+notify-svc-072,notify-svc-072-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8800, deploy notes say port 9810"
+notify-svc-072,notify-svc-072-D9-9,D9,expertise_risk,sole author of a file is inactive,src/notify/legacy.py,positive,sole author inactive for 350 days
+notify-svc-072,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+payments-control-000,,,any,accurate and current documentation,README.md,negative,accurate and current; must not be flagged
+payments-control-000,,,any,accurate and current documentation,docs/guide.md,negative,accurate and current; must not be flagged
+payments-svc-007,payments-svc-007-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+payments-svc-007,payments-svc-007-D3-2,D3,claim_violation,"function renamed in code, old name still documented",emit,positive,renamed to forward; README and architecture still say emit()
+payments-svc-007,payments-svc-007-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",CIPHER_MODE,positive,replaced by CRYPTO_MODE in code and in .env.example
+payments-svc-007,payments-svc-007-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+payments-svc-007,payments-svc-007-D2-5,D2,claim_violation,dependency major version diverged from the manifest,alembic,positive,"README states alembic 1.13.1, manifest pins 0.9.10"
+payments-svc-007,payments-svc-007-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,wrapt,positive,"README lists wrapt, removed from requirements"
+payments-svc-007,payments-svc-007-D5-7,D5,claim_violation,documented command has no matching Makefile target,smoke,positive,`make smoke` has no matching Makefile target
+payments-svc-007,payments-svc-007-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8150, deploy notes say port 9160"
+payments-svc-007,payments-svc-007-D9-9,D9,expertise_risk,sole author of a file is inactive,src/payments/legacy.py,positive,sole author inactive for 350 days
+payments-svc-007,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+payments-svc-039,payments-svc-039-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+payments-svc-039,payments-svc-039-D3-2,D3,claim_violation,"function renamed in code, old name still documented",expand,positive,renamed to inflate; README and architecture still say expand()
+payments-svc-039,payments-svc-039-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",BACKOFF_BASE,positive,replaced by BACKOFF_SEED in code and in .env.example
+payments-svc-039,payments-svc-039-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+payments-svc-039,payments-svc-039-D2-5,D2,claim_violation,dependency major version diverged from the manifest,pandas,positive,"README states pandas 2.2.0, manifest pins 1.5.3"
+payments-svc-039,payments-svc-039-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,cachetools,positive,"README lists cachetools, removed from requirements"
+payments-svc-039,payments-svc-039-D5-7,D5,claim_violation,documented command has no matching Makefile target,bundle,positive,`make bundle` has no matching Makefile target
+payments-svc-039,payments-svc-039-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8470, deploy notes say port 9480"
+payments-svc-039,payments-svc-039-D9-9,D9,expertise_risk,sole author of a file is inactive,src/payments/legacy.py,positive,sole author inactive for 350 days
+payments-svc-039,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+payments-svc-071,payments-svc-071-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+payments-svc-071,payments-svc-071-D3-2,D3,claim_violation,"function renamed in code, old name still documented",render,positive,renamed to materialise; README and architecture still say render()
+payments-svc-071,payments-svc-071-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",LOCK_TTL,positive,replaced by LEASE_TTL in code and in .env.example
+payments-svc-071,payments-svc-071-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+payments-svc-071,payments-svc-071-D2-5,D2,claim_violation,dependency major version diverged from the manifest,scrapy,positive,"README states scrapy 2.11.0, manifest pins 1.8.4"
+payments-svc-071,payments-svc-071-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,toolz,positive,"README lists toolz, removed from requirements"
+payments-svc-071,payments-svc-071-D5-7,D5,claim_violation,documented command has no matching Makefile target,migrate,positive,`make migrate` has no matching Makefile target
+payments-svc-071,payments-svc-071-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8790, deploy notes say port 9800"
+payments-svc-071,payments-svc-071-D9-9,D9,expertise_risk,sole author of a file is inactive,src/payments/legacy.py,positive,sole author inactive for 350 days
+payments-svc-071,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+pricing-svc-018,pricing-svc-018-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+pricing-svc-018,pricing-svc-018-D3-2,D3,claim_violation,"function renamed in code, old name still documented",expand,positive,renamed to inflate; README and architecture still say expand()
+pricing-svc-018,pricing-svc-018-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",CACHE_TTL,positive,replaced by SESSION_TTL in code and in .env.example
+pricing-svc-018,pricing-svc-018-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+pricing-svc-018,pricing-svc-018-D2-5,D2,claim_violation,dependency major version diverged from the manifest,boto3,positive,"README states boto3 1.34.0, manifest pins 1.20.54"
+pricing-svc-018,pricing-svc-018-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,ujson,positive,"README lists ujson, removed from requirements"
+pricing-svc-018,pricing-svc-018-D5-7,D5,claim_violation,documented command has no matching Makefile target,package,positive,`make package` has no matching Makefile target
+pricing-svc-018,pricing-svc-018-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8260, deploy notes say port 9270"
+pricing-svc-018,pricing-svc-018-D9-9,D9,expertise_risk,sole author of a file is inactive,src/pricing/legacy.py,positive,sole author inactive for 350 days
+pricing-svc-018,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+pricing-svc-050,pricing-svc-050-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+pricing-svc-050,pricing-svc-050-D3-2,D3,claim_violation,"function renamed in code, old name still documented",render,positive,renamed to materialise; README and architecture still say render()
+pricing-svc-050,pricing-svc-050-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",REGION_NAME,positive,replaced by ZONE_NAME in code and in .env.example
+pricing-svc-050,pricing-svc-050-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+pricing-svc-050,pricing-svc-050-D2-5,D2,claim_violation,dependency major version diverged from the manifest,attrs,positive,"README states attrs 23.2.0, manifest pins 22.2.0"
+pricing-svc-050,pricing-svc-050-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,zstandard,positive,"README lists zstandard, removed from requirements"
+pricing-svc-050,pricing-svc-050-D5-7,D5,claim_violation,documented command has no matching Makefile target,bench,positive,`make bench` has no matching Makefile target
+pricing-svc-050,pricing-svc-050-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8580, deploy notes say port 9590"
+pricing-svc-050,pricing-svc-050-D9-9,D9,expertise_risk,sole author of a file is inactive,src/pricing/legacy.py,positive,sole author inactive for 350 days
+pricing-svc-050,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+pricing-svc-082,pricing-svc-082-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+pricing-svc-082,pricing-svc-082-D3-2,D3,claim_violation,"function renamed in code, old name still documented",merge,positive,renamed to reconcile; README and architecture still say merge()
+pricing-svc-082,pricing-svc-082-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",PAGE_SIZE,positive,replaced by WINDOW_SIZE in code and in .env.example
+pricing-svc-082,pricing-svc-082-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+pricing-svc-082,pricing-svc-082-D2-5,D2,claim_violation,dependency major version diverged from the manifest,httpx,positive,"README states httpx 0.27.0, manifest pins 0.23.3"
+pricing-svc-082,pricing-svc-082-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,structlog,positive,"README lists structlog, removed from requirements"
+pricing-svc-082,pricing-svc-082-D5-7,D5,claim_violation,documented command has no matching Makefile target,deploy,positive,`make deploy` has no matching Makefile target
+pricing-svc-082,pricing-svc-082-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8900, deploy notes say port 9910"
+pricing-svc-082,pricing-svc-082-D9-9,D9,expertise_risk,sole author of a file is inactive,src/pricing/legacy.py,positive,sole author inactive for 350 days
+pricing-svc-082,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+profile-control-003,,,any,accurate and current documentation,README.md,negative,accurate and current; must not be flagged
+profile-control-003,,,any,accurate and current documentation,docs/guide.md,negative,accurate and current; must not be flagged
+profile-svc-014,profile-svc-014-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+profile-svc-014,profile-svc-014-D3-2,D3,claim_violation,"function renamed in code, old name still documented",validate,positive,renamed to verify; README and architecture still say validate()
+profile-svc-014,profile-svc-014-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",REGION_NAME,positive,replaced by ZONE_NAME in code and in .env.example
+profile-svc-014,profile-svc-014-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+profile-svc-014,profile-svc-014-D2-5,D2,claim_violation,dependency major version diverged from the manifest,werkzeug,positive,"README states werkzeug 3.0.1, manifest pins 2.3.8"
+profile-svc-014,profile-svc-014-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,chardet,positive,"README lists chardet, removed from requirements"
+profile-svc-014,profile-svc-014-D5-7,D5,claim_violation,documented command has no matching Makefile target,bench,positive,`make bench` has no matching Makefile target
+profile-svc-014,profile-svc-014-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8220, deploy notes say port 9230"
+profile-svc-014,profile-svc-014-D9-9,D9,expertise_risk,sole author of a file is inactive,src/profile/legacy.py,positive,sole author inactive for 350 days
+profile-svc-014,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+profile-svc-046,profile-svc-046-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+profile-svc-046,profile-svc-046-D3-2,D3,claim_violation,"function renamed in code, old name still documented",submit,positive,renamed to enqueue; README and architecture still say submit()
+profile-svc-046,profile-svc-046-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",PAGE_SIZE,positive,replaced by WINDOW_SIZE in code and in .env.example
+profile-svc-046,profile-svc-046-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+profile-svc-046,profile-svc-046-D2-5,D2,claim_violation,dependency major version diverged from the manifest,numpy,positive,"README states numpy 2.0.0, manifest pins 1.24.4"
+profile-svc-046,profile-svc-046-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,pyparsing,positive,"README lists pyparsing, removed from requirements"
+profile-svc-046,profile-svc-046-D5-7,D5,claim_violation,documented command has no matching Makefile target,deploy,positive,`make deploy` has no matching Makefile target
+profile-svc-046,profile-svc-046-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8540, deploy notes say port 9550"
+profile-svc-046,profile-svc-046-D9-9,D9,expertise_risk,sole author of a file is inactive,src/profile/legacy.py,positive,sole author inactive for 350 days
+profile-svc-046,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+profile-svc-078,profile-svc-078-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+profile-svc-078,profile-svc-078-D3-2,D3,claim_violation,"function renamed in code, old name still documented",register,positive,renamed to enrol; README and architecture still say register()
+profile-svc-078,profile-svc-078-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",UPLOAD_ROOT,positive,replaced by ARTIFACT_ROOT in code and in .env.example
+profile-svc-078,profile-svc-078-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+profile-svc-078,profile-svc-078-D2-5,D2,claim_violation,dependency major version diverged from the manifest,pytest,positive,"README states pytest 8.0.0, manifest pins 7.4.4"
+profile-svc-078,profile-svc-078-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,ujson,positive,"README lists ujson, removed from requirements"
+profile-svc-078,profile-svc-078-D5-7,D5,claim_violation,documented command has no matching Makefile target,package,positive,`make package` has no matching Makefile target
+profile-svc-078,profile-svc-078-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8860, deploy notes say port 9870"
+profile-svc-078,profile-svc-078-D9-9,D9,expertise_risk,sole author of a file is inactive,src/profile/legacy.py,positive,sole author inactive for 350 days
+profile-svc-078,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+reports-svc-004,reports-svc-004-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+reports-svc-004,reports-svc-004-D3-2,D3,claim_violation,"function renamed in code, old name still documented",submit,positive,renamed to enqueue; README and architecture still say submit()
+reports-svc-004,reports-svc-004-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",MAX_RETRIES,positive,replaced by RETRY_LIMIT in code and in .env.example
+reports-svc-004,reports-svc-004-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+reports-svc-004,reports-svc-004-D2-5,D2,claim_violation,dependency major version diverged from the manifest,starlette,positive,"README states starlette 0.37.0, manifest pins 0.26.1"
+reports-svc-004,reports-svc-004-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,sniffio,positive,"README lists sniffio, removed from requirements"
+reports-svc-004,reports-svc-004-D5-7,D5,claim_violation,documented command has no matching Makefile target,seed,positive,`make seed` has no matching Makefile target
+reports-svc-004,reports-svc-004-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8120, deploy notes say port 9130"
+reports-svc-004,reports-svc-004-D9-9,D9,expertise_risk,sole author of a file is inactive,src/reports/legacy.py,positive,sole author inactive for 350 days
+reports-svc-004,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+reports-svc-036,reports-svc-036-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+reports-svc-036,reports-svc-036-D3-2,D3,claim_violation,"function renamed in code, old name still documented",register,positive,renamed to enrol; README and architecture still say register()
+reports-svc-036,reports-svc-036-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",CACHE_TTL,positive,replaced by SESSION_TTL in code and in .env.example
+reports-svc-036,reports-svc-036-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+reports-svc-036,reports-svc-036-D2-5,D2,claim_violation,dependency major version diverged from the manifest,werkzeug,positive,"README states werkzeug 3.0.1, manifest pins 2.3.8"
+reports-svc-036,reports-svc-036-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,filelock,positive,"README lists filelock, removed from requirements"
+reports-svc-036,reports-svc-036-D5-7,D5,claim_violation,documented command has no matching Makefile target,image,positive,`make image` has no matching Makefile target
+reports-svc-036,reports-svc-036-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8440, deploy notes say port 9450"
+reports-svc-036,reports-svc-036-D9-9,D9,expertise_risk,sole author of a file is inactive,src/reports/legacy.py,positive,sole author inactive for 350 days
+reports-svc-036,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+reports-svc-068,reports-svc-068-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+reports-svc-068,reports-svc-068-D3-2,D3,claim_violation,"function renamed in code, old name still documented",scan,positive,renamed to traverse; README and architecture still say scan()
+reports-svc-068,reports-svc-068-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",REGION_NAME,positive,replaced by ZONE_NAME in code and in .env.example
+reports-svc-068,reports-svc-068-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+reports-svc-068,reports-svc-068-D2-5,D2,claim_violation,dependency major version diverged from the manifest,numpy,positive,"README states numpy 2.0.0, manifest pins 1.24.4"
+reports-svc-068,reports-svc-068-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,frozenlist,positive,"README lists frozenlist, removed from requirements"
+reports-svc-068,reports-svc-068-D5-7,D5,claim_violation,documented command has no matching Makefile target,publish,positive,`make publish` has no matching Makefile target
+reports-svc-068,reports-svc-068-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8760, deploy notes say port 9770"
+reports-svc-068,reports-svc-068-D9-9,D9,expertise_risk,sole author of a file is inactive,src/reports/legacy.py,positive,sole author inactive for 350 days
+reports-svc-068,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+roster-svc-025,roster-svc-025-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+roster-svc-025,roster-svc-025-D3-2,D3,claim_violation,"function renamed in code, old name still documented",submit,positive,renamed to enqueue; README and architecture still say submit()
+roster-svc-025,roster-svc-025-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",CIPHER_MODE,positive,replaced by CRYPTO_MODE in code and in .env.example
+roster-svc-025,roster-svc-025-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+roster-svc-025,roster-svc-025-D2-5,D2,claim_violation,dependency major version diverged from the manifest,redis,positive,"README states redis 5.0.1, manifest pins 4.3.4"
+roster-svc-025,roster-svc-025-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,yarl,positive,"README lists yarl, removed from requirements"
+roster-svc-025,roster-svc-025-D5-7,D5,claim_violation,documented command has no matching Makefile target,docs,positive,`make docs` has no matching Makefile target
+roster-svc-025,roster-svc-025-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8330, deploy notes say port 9340"
+roster-svc-025,roster-svc-025-D9-9,D9,expertise_risk,sole author of a file is inactive,src/roster/legacy.py,positive,sole author inactive for 350 days
+roster-svc-025,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+roster-svc-057,roster-svc-057-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+roster-svc-057,roster-svc-057-D3-2,D3,claim_violation,"function renamed in code, old name still documented",register,positive,renamed to enrol; README and architecture still say register()
+roster-svc-057,roster-svc-057-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",BACKOFF_BASE,positive,replaced by BACKOFF_SEED in code and in .env.example
+roster-svc-057,roster-svc-057-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+roster-svc-057,roster-svc-057-D2-5,D2,claim_violation,dependency major version diverged from the manifest,marshmallow,positive,"README states marshmallow 3.20.2, manifest pins 2.21.0"
+roster-svc-057,roster-svc-057-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,certifi,positive,"README lists certifi, removed from requirements"
+roster-svc-057,roster-svc-057-D5-7,D5,claim_violation,documented command has no matching Makefile target,lint,positive,`make lint` has no matching Makefile target
+roster-svc-057,roster-svc-057-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8650, deploy notes say port 9660"
+roster-svc-057,roster-svc-057-D9-9,D9,expertise_risk,sole author of a file is inactive,src/roster/legacy.py,positive,sole author inactive for 350 days
+roster-svc-057,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+roster-svc-089,roster-svc-089-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+roster-svc-089,roster-svc-089-D3-2,D3,claim_violation,"function renamed in code, old name still documented",scan,positive,renamed to traverse; README and architecture still say scan()
+roster-svc-089,roster-svc-089-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",LOCK_TTL,positive,replaced by LEASE_TTL in code and in .env.example
+roster-svc-089,roster-svc-089-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+roster-svc-089,roster-svc-089-D2-5,D2,claim_violation,dependency major version diverged from the manifest,sqlalchemy,positive,"README states sqlalchemy 2.0.25, manifest pins 1.4.51"
+roster-svc-089,roster-svc-089-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,idna,positive,"README lists idna, removed from requirements"
+roster-svc-089,roster-svc-089-D5-7,D5,claim_violation,documented command has no matching Makefile target,release,positive,`make release` has no matching Makefile target
+roster-svc-089,roster-svc-089-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8970, deploy notes say port 9980"
+roster-svc-089,roster-svc-089-D9-9,D9,expertise_risk,sole author of a file is inactive,src/roster/legacy.py,positive,sole author inactive for 350 days
+roster-svc-089,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+scheduler-svc-010,scheduler-svc-010-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+scheduler-svc-010,scheduler-svc-010-D3-2,D3,claim_violation,"function renamed in code, old name still documented",resolve,positive,renamed to lookup; README and architecture still say resolve()
+scheduler-svc-010,scheduler-svc-010-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",PAGE_SIZE,positive,replaced by WINDOW_SIZE in code and in .env.example
+scheduler-svc-010,scheduler-svc-010-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+scheduler-svc-010,scheduler-svc-010-D2-5,D2,claim_violation,dependency major version diverged from the manifest,tornado,positive,"README states tornado 6.4.0, manifest pins 5.1.1"
+scheduler-svc-010,scheduler-svc-010-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,colorama,positive,"README lists colorama, removed from requirements"
+scheduler-svc-010,scheduler-svc-010-D5-7,D5,claim_violation,documented command has no matching Makefile target,deploy,positive,`make deploy` has no matching Makefile target
+scheduler-svc-010,scheduler-svc-010-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8180, deploy notes say port 9190"
+scheduler-svc-010,scheduler-svc-010-D9-9,D9,expertise_risk,sole author of a file is inactive,src/scheduler/legacy.py,positive,sole author inactive for 350 days
+scheduler-svc-010,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+scheduler-svc-042,scheduler-svc-042-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+scheduler-svc-042,scheduler-svc-042-D3-2,D3,claim_violation,"function renamed in code, old name still documented",login,positive,renamed to authenticate; README and architecture still say login()
+scheduler-svc-042,scheduler-svc-042-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",UPLOAD_ROOT,positive,replaced by ARTIFACT_ROOT in code and in .env.example
+scheduler-svc-042,scheduler-svc-042-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+scheduler-svc-042,scheduler-svc-042-D2-5,D2,claim_violation,dependency major version diverged from the manifest,pillow,positive,"README states pillow 10.2.0, manifest pins 9.5.0"
+scheduler-svc-042,scheduler-svc-042-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,multidict,positive,"README lists multidict, removed from requirements"
+scheduler-svc-042,scheduler-svc-042-D5-7,D5,claim_violation,documented command has no matching Makefile target,package,positive,`make package` has no matching Makefile target
+scheduler-svc-042,scheduler-svc-042-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8500, deploy notes say port 9510"
+scheduler-svc-042,scheduler-svc-042-D9-9,D9,expertise_risk,sole author of a file is inactive,src/scheduler/legacy.py,positive,sole author inactive for 350 days
+scheduler-svc-042,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+scheduler-svc-074,scheduler-svc-074-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+scheduler-svc-074,scheduler-svc-074-D3-2,D3,claim_violation,"function renamed in code, old name still documented",attach,positive,renamed to bind; README and architecture still say attach()
+scheduler-svc-074,scheduler-svc-074-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",FLUSH_EVERY,positive,replaced by SYNC_EVERY in code and in .env.example
+scheduler-svc-074,scheduler-svc-074-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+scheduler-svc-074,scheduler-svc-074-D2-5,D2,claim_violation,dependency major version diverged from the manifest,pydantic,positive,"README states pydantic 2.6.0, manifest pins 1.10.9"
+scheduler-svc-074,scheduler-svc-074-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,chardet,positive,"README lists chardet, removed from requirements"
+scheduler-svc-074,scheduler-svc-074-D5-7,D5,claim_violation,documented command has no matching Makefile target,bench,positive,`make bench` has no matching Makefile target
+scheduler-svc-074,scheduler-svc-074-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8820, deploy notes say port 9830"
+scheduler-svc-074,scheduler-svc-074-D9-9,D9,expertise_risk,sole author of a file is inactive,src/scheduler/legacy.py,positive,sole author inactive for 350 days
+scheduler-svc-074,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+search-control-002,,,any,accurate and current documentation,README.md,negative,accurate and current; must not be flagged
+search-control-002,,,any,accurate and current documentation,docs/guide.md,negative,accurate and current; must not be flagged
+search-svc-001,search-svc-001-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+search-svc-001,search-svc-001-D3-2,D3,claim_violation,"function renamed in code, old name still documented",dispatch,positive,renamed to route; README and architecture still say dispatch()
+search-svc-001,search-svc-001-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",API_TOKEN,positive,replaced by SERVICE_TOKEN in code and in .env.example
+search-svc-001,search-svc-001-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+search-svc-001,search-svc-001-D2-5,D2,claim_violation,dependency major version diverged from the manifest,sqlalchemy,positive,"README states sqlalchemy 2.0.25, manifest pins 1.4.51"
+search-svc-001,search-svc-001-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,lxml,positive,"README lists lxml, removed from requirements"
+search-svc-001,search-svc-001-D5-7,D5,claim_violation,documented command has no matching Makefile target,docs,positive,`make docs` has no matching Makefile target
+search-svc-001,search-svc-001-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8090, deploy notes say port 9100"
+search-svc-001,search-svc-001-D9-9,D9,expertise_risk,sole author of a file is inactive,src/search/legacy.py,positive,sole author inactive for 350 days
+search-svc-001,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+search-svc-033,search-svc-033-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+search-svc-033,search-svc-033-D3-2,D3,claim_violation,"function renamed in code, old name still documented",publish,positive,renamed to broadcast; README and architecture still say publish()
+search-svc-033,search-svc-033-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",QUEUE_SIZE,positive,replaced by BUFFER_SIZE in code and in .env.example
+search-svc-033,search-svc-033-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+search-svc-033,search-svc-033-D2-5,D2,claim_violation,dependency major version diverged from the manifest,jinja2,positive,"README states jinja2 3.1.3, manifest pins 2.11.3"
+search-svc-033,search-svc-033-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,brotli,positive,"README lists brotli, removed from requirements"
+search-svc-033,search-svc-033-D5-7,D5,claim_violation,documented command has no matching Makefile target,lint,positive,`make lint` has no matching Makefile target
+search-svc-033,search-svc-033-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8410, deploy notes say port 9420"
+search-svc-033,search-svc-033-D9-9,D9,expertise_risk,sole author of a file is inactive,src/search/legacy.py,positive,sole author inactive for 350 days
+search-svc-033,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+search-svc-065,search-svc-065-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+search-svc-065,search-svc-065-D3-2,D3,claim_violation,"function renamed in code, old name still documented",fetch,positive,renamed to retrieve; README and architecture still say fetch()
+search-svc-065,search-svc-065-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",DB_TIMEOUT,positive,replaced by POOL_TIMEOUT in code and in .env.example
+search-svc-065,search-svc-065-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+search-svc-065,search-svc-065-D2-5,D2,claim_violation,dependency major version diverged from the manifest,click,positive,"README states click 8.1.7, manifest pins 7.1.2"
+search-svc-065,search-svc-065-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,tenacity,positive,"README lists tenacity, removed from requirements"
+search-svc-065,search-svc-065-D5-7,D5,claim_violation,documented command has no matching Makefile target,release,positive,`make release` has no matching Makefile target
+search-svc-065,search-svc-065-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8730, deploy notes say port 9740"
+search-svc-065,search-svc-065-D9-9,D9,expertise_risk,sole author of a file is inactive,src/search/legacy.py,positive,sole author inactive for 350 days
+search-svc-065,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+search-svc-097,search-svc-097-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+search-svc-097,search-svc-097-D3-2,D3,claim_violation,"function renamed in code, old name still documented",unpack,positive,renamed to decode; README and architecture still say unpack()
+search-svc-097,search-svc-097-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",CIPHER_MODE,positive,replaced by CRYPTO_MODE in code and in .env.example
+search-svc-097,search-svc-097-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+search-svc-097,search-svc-097-D2-5,D2,claim_violation,dependency major version diverged from the manifest,celery,positive,"README states celery 5.3.6, manifest pins 4.4.7"
+search-svc-097,search-svc-097-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,wrapt,positive,"README lists wrapt, removed from requirements"
+search-svc-097,search-svc-097-D5-7,D5,claim_violation,documented command has no matching Makefile target,docs,positive,`make docs` has no matching Makefile target
+search-svc-097,search-svc-097-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 9050, deploy notes say port 10060"
+search-svc-097,search-svc-097-D9-9,D9,expertise_risk,sole author of a file is inactive,src/search/legacy.py,positive,sole author inactive for 350 days
+search-svc-097,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+session-svc-031,session-svc-031-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+session-svc-031,session-svc-031-D3-2,D3,claim_violation,"function renamed in code, old name still documented",resolve,positive,renamed to lookup; README and architecture still say resolve()
+session-svc-031,session-svc-031-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",TRACE_LEVEL,positive,replaced by SPAN_LEVEL in code and in .env.example
+session-svc-031,session-svc-031-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+session-svc-031,session-svc-031-D2-5,D2,claim_violation,dependency major version diverged from the manifest,celery,positive,"README states celery 5.3.6, manifest pins 4.4.7"
+session-svc-031,session-svc-031-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,lxml,positive,"README lists lxml, removed from requirements"
+session-svc-031,session-svc-031-D5-7,D5,claim_violation,documented command has no matching Makefile target,smoke,positive,`make smoke` has no matching Makefile target
+session-svc-031,session-svc-031-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8390, deploy notes say port 9400"
+session-svc-031,session-svc-031-D9-9,D9,expertise_risk,sole author of a file is inactive,src/session/legacy.py,positive,sole author inactive for 350 days
+session-svc-031,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+session-svc-063,session-svc-063-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+session-svc-063,session-svc-063-D3-2,D3,claim_violation,"function renamed in code, old name still documented",login,positive,renamed to authenticate; README and architecture still say login()
+session-svc-063,session-svc-063-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",SHARD_KEY,positive,replaced by PARTITION_KEY in code and in .env.example
+session-svc-063,session-svc-063-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+session-svc-063,session-svc-063-D2-5,D2,claim_violation,dependency major version diverged from the manifest,aiohttp,positive,"README states aiohttp 3.9.3, manifest pins 2.3.10"
+session-svc-063,session-svc-063-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,brotli,positive,"README lists brotli, removed from requirements"
+session-svc-063,session-svc-063-D5-7,D5,claim_violation,documented command has no matching Makefile target,bundle,positive,`make bundle` has no matching Makefile target
+session-svc-063,session-svc-063-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8710, deploy notes say port 9720"
+session-svc-063,session-svc-063-D9-9,D9,expertise_risk,sole author of a file is inactive,src/session/legacy.py,positive,sole author inactive for 350 days
+session-svc-063,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+session-svc-095,session-svc-095-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+session-svc-095,session-svc-095-D3-2,D3,claim_violation,"function renamed in code, old name still documented",attach,positive,renamed to bind; README and architecture still say attach()
+session-svc-095,session-svc-095-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",WORKER_COUNT,positive,replaced by POOL_WORKERS in code and in .env.example
+session-svc-095,session-svc-095-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+session-svc-095,session-svc-095-D2-5,D2,claim_violation,dependency major version diverged from the manifest,alembic,positive,"README states alembic 1.13.1, manifest pins 0.9.10"
+session-svc-095,session-svc-095-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,tenacity,positive,"README lists tenacity, removed from requirements"
+session-svc-095,session-svc-095-D5-7,D5,claim_violation,documented command has no matching Makefile target,migrate,positive,`make migrate` has no matching Makefile target
+session-svc-095,session-svc-095-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 9030, deploy notes say port 10040"
+session-svc-095,session-svc-095-D9-9,D9,expertise_risk,sole author of a file is inactive,src/session/legacy.py,positive,sole author inactive for 350 days
+session-svc-095,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+shipping-svc-017,shipping-svc-017-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+shipping-svc-017,shipping-svc-017-D3-2,D3,claim_violation,"function renamed in code, old name still documented",schedule,positive,renamed to defer; README and architecture still say schedule()
+shipping-svc-017,shipping-svc-017-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",LOCK_TTL,positive,replaced by LEASE_TTL in code and in .env.example
+shipping-svc-017,shipping-svc-017-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+shipping-svc-017,shipping-svc-017-D2-5,D2,claim_violation,dependency major version diverged from the manifest,pandas,positive,"README states pandas 2.2.0, manifest pins 1.5.3"
+shipping-svc-017,shipping-svc-017-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,h11,positive,"README lists h11, removed from requirements"
+shipping-svc-017,shipping-svc-017-D5-7,D5,claim_violation,documented command has no matching Makefile target,release,positive,`make release` has no matching Makefile target
+shipping-svc-017,shipping-svc-017-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8250, deploy notes say port 9260"
+shipping-svc-017,shipping-svc-017-D9-9,D9,expertise_risk,sole author of a file is inactive,src/shipping/legacy.py,positive,sole author inactive for 350 days
+shipping-svc-017,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+shipping-svc-049,shipping-svc-049-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+shipping-svc-049,shipping-svc-049-D3-2,D3,claim_violation,"function renamed in code, old name still documented",emit,positive,renamed to forward; README and architecture still say emit()
+shipping-svc-049,shipping-svc-049-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",TRACE_LEVEL,positive,replaced by SPAN_LEVEL in code and in .env.example
+shipping-svc-049,shipping-svc-049-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+shipping-svc-049,shipping-svc-049-D2-5,D2,claim_violation,dependency major version diverged from the manifest,scrapy,positive,"README states scrapy 2.11.0, manifest pins 1.8.4"
+shipping-svc-049,shipping-svc-049-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,sortedcontainers,positive,"README lists sortedcontainers, removed from requirements"
+shipping-svc-049,shipping-svc-049-D5-7,D5,claim_violation,documented command has no matching Makefile target,docs,positive,`make docs` has no matching Makefile target
+shipping-svc-049,shipping-svc-049-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8570, deploy notes say port 9580"
+shipping-svc-049,shipping-svc-049-D9-9,D9,expertise_risk,sole author of a file is inactive,src/shipping/legacy.py,positive,sole author inactive for 350 days
+shipping-svc-049,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+shipping-svc-081,shipping-svc-081-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+shipping-svc-081,shipping-svc-081-D3-2,D3,claim_violation,"function renamed in code, old name still documented",expand,positive,renamed to inflate; README and architecture still say expand()
+shipping-svc-081,shipping-svc-081-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",SHARD_KEY,positive,replaced by PARTITION_KEY in code and in .env.example
+shipping-svc-081,shipping-svc-081-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+shipping-svc-081,shipping-svc-081-D2-5,D2,claim_violation,dependency major version diverged from the manifest,django,positive,"README states django 5.0.2, manifest pins 4.1.7"
+shipping-svc-081,shipping-svc-081-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,anyio,positive,"README lists anyio, removed from requirements"
+shipping-svc-081,shipping-svc-081-D5-7,D5,claim_violation,documented command has no matching Makefile target,lint,positive,`make lint` has no matching Makefile target
+shipping-svc-081,shipping-svc-081-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8890, deploy notes say port 9900"
+shipping-svc-081,shipping-svc-081-D9-9,D9,expertise_risk,sole author of a file is inactive,src/shipping/legacy.py,positive,sole author inactive for 350 days
+shipping-svc-081,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+storage-svc-011,storage-svc-011-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+storage-svc-011,storage-svc-011-D3-2,D3,claim_violation,"function renamed in code, old name still documented",attach,positive,renamed to bind; README and architecture still say attach()
+storage-svc-011,storage-svc-011-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",DB_TIMEOUT,positive,replaced by POOL_TIMEOUT in code and in .env.example
+storage-svc-011,storage-svc-011-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+storage-svc-011,storage-svc-011-D2-5,D2,claim_violation,dependency major version diverged from the manifest,jinja2,positive,"README states jinja2 3.1.3, manifest pins 2.11.3"
+storage-svc-011,storage-svc-011-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,toolz,positive,"README lists toolz, removed from requirements"
+storage-svc-011,storage-svc-011-D5-7,D5,claim_violation,documented command has no matching Makefile target,migrate,positive,`make migrate` has no matching Makefile target
+storage-svc-011,storage-svc-011-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8190, deploy notes say port 9200"
+storage-svc-011,storage-svc-011-D9-9,D9,expertise_risk,sole author of a file is inactive,src/storage/legacy.py,positive,sole author inactive for 350 days
+storage-svc-011,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+storage-svc-043,storage-svc-043-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+storage-svc-043,storage-svc-043-D3-2,D3,claim_violation,"function renamed in code, old name still documented",dispatch,positive,renamed to route; README and architecture still say dispatch()
+storage-svc-043,storage-svc-043-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",CIPHER_MODE,positive,replaced by CRYPTO_MODE in code and in .env.example
+storage-svc-043,storage-svc-043-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+storage-svc-043,storage-svc-043-D2-5,D2,claim_violation,dependency major version diverged from the manifest,click,positive,"README states click 8.1.7, manifest pins 7.1.2"
+storage-svc-043,storage-svc-043-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,orjson,positive,"README lists orjson, removed from requirements"
+storage-svc-043,storage-svc-043-D5-7,D5,claim_violation,documented command has no matching Makefile target,smoke,positive,`make smoke` has no matching Makefile target
+storage-svc-043,storage-svc-043-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8510, deploy notes say port 9520"
+storage-svc-043,storage-svc-043-D9-9,D9,expertise_risk,sole author of a file is inactive,src/storage/legacy.py,positive,sole author inactive for 350 days
+storage-svc-043,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+storage-svc-075,storage-svc-075-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+storage-svc-075,storage-svc-075-D3-2,D3,claim_violation,"function renamed in code, old name still documented",publish,positive,renamed to broadcast; README and architecture still say publish()
+storage-svc-075,storage-svc-075-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",BACKOFF_BASE,positive,replaced by BACKOFF_SEED in code and in .env.example
+storage-svc-075,storage-svc-075-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+storage-svc-075,storage-svc-075-D2-5,D2,claim_violation,dependency major version diverged from the manifest,celery,positive,"README states celery 5.3.6, manifest pins 4.4.7"
+storage-svc-075,storage-svc-075-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,pendulum,positive,"README lists pendulum, removed from requirements"
+storage-svc-075,storage-svc-075-D5-7,D5,claim_violation,documented command has no matching Makefile target,bundle,positive,`make bundle` has no matching Makefile target
+storage-svc-075,storage-svc-075-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8830, deploy notes say port 9840"
+storage-svc-075,storage-svc-075-D9-9,D9,expertise_risk,sole author of a file is inactive,src/storage/legacy.py,positive,sole author inactive for 350 days
+storage-svc-075,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+tagging-svc-023,tagging-svc-023-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+tagging-svc-023,tagging-svc-023-D3-2,D3,claim_violation,"function renamed in code, old name still documented",fetch,positive,renamed to retrieve; README and architecture still say fetch()
+tagging-svc-023,tagging-svc-023-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",WORKER_COUNT,positive,replaced by POOL_WORKERS in code and in .env.example
+tagging-svc-023,tagging-svc-023-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+tagging-svc-023,tagging-svc-023-D2-5,D2,claim_violation,dependency major version diverged from the manifest,sqlalchemy,positive,"README states sqlalchemy 2.0.25, manifest pins 1.4.51"
+tagging-svc-023,tagging-svc-023-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,packaging,positive,"README lists packaging, removed from requirements"
+tagging-svc-023,tagging-svc-023-D5-7,D5,claim_violation,documented command has no matching Makefile target,migrate,positive,`make migrate` has no matching Makefile target
+tagging-svc-023,tagging-svc-023-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8310, deploy notes say port 9320"
+tagging-svc-023,tagging-svc-023-D9-9,D9,expertise_risk,sole author of a file is inactive,src/tagging/legacy.py,positive,sole author inactive for 350 days
+tagging-svc-023,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+tagging-svc-055,tagging-svc-055-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+tagging-svc-055,tagging-svc-055-D3-2,D3,claim_violation,"function renamed in code, old name still documented",unpack,positive,renamed to decode; README and architecture still say unpack()
+tagging-svc-055,tagging-svc-055-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",API_TOKEN,positive,replaced by SERVICE_TOKEN in code and in .env.example
+tagging-svc-055,tagging-svc-055-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+tagging-svc-055,tagging-svc-055-D2-5,D2,claim_violation,dependency major version diverged from the manifest,jinja2,positive,"README states jinja2 3.1.3, manifest pins 2.11.3"
+tagging-svc-055,tagging-svc-055-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,yarl,positive,"README lists yarl, removed from requirements"
+tagging-svc-055,tagging-svc-055-D5-7,D5,claim_violation,documented command has no matching Makefile target,smoke,positive,`make smoke` has no matching Makefile target
+tagging-svc-055,tagging-svc-055-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8630, deploy notes say port 9640"
+tagging-svc-055,tagging-svc-055-D9-9,D9,expertise_risk,sole author of a file is inactive,src/tagging/legacy.py,positive,sole author inactive for 350 days
+tagging-svc-055,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+tagging-svc-087,tagging-svc-087-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+tagging-svc-087,tagging-svc-087-D3-2,D3,claim_violation,"function renamed in code, old name still documented",normalise,positive,renamed to canonicalise; README and architecture still say normalise()
+tagging-svc-087,tagging-svc-087-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",QUEUE_SIZE,positive,replaced by BUFFER_SIZE in code and in .env.example
+tagging-svc-087,tagging-svc-087-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+tagging-svc-087,tagging-svc-087-D2-5,D2,claim_violation,dependency major version diverged from the manifest,click,positive,"README states click 8.1.7, manifest pins 7.1.2"
+tagging-svc-087,tagging-svc-087-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,certifi,positive,"README lists certifi, removed from requirements"
+tagging-svc-087,tagging-svc-087-D5-7,D5,claim_violation,documented command has no matching Makefile target,bundle,positive,`make bundle` has no matching Makefile target
+tagging-svc-087,tagging-svc-087-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8950, deploy notes say port 9960"
+tagging-svc-087,tagging-svc-087-D9-9,D9,expertise_risk,sole author of a file is inactive,src/tagging/legacy.py,positive,sole author inactive for 350 days
+tagging-svc-087,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+telemetry-control-001,,,any,accurate and current documentation,README.md,negative,accurate and current; must not be flagged
+telemetry-control-001,,,any,accurate and current documentation,docs/guide.md,negative,accurate and current; must not be flagged
+telemetry-svc-020,telemetry-svc-020-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+telemetry-svc-020,telemetry-svc-020-D3-2,D3,claim_violation,"function renamed in code, old name still documented",collect,positive,renamed to gather; README and architecture still say collect()
+telemetry-svc-020,telemetry-svc-020-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",FLUSH_EVERY,positive,replaced by SYNC_EVERY in code and in .env.example
+telemetry-svc-020,telemetry-svc-020-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+telemetry-svc-020,telemetry-svc-020-D2-5,D2,claim_violation,dependency major version diverged from the manifest,pillow,positive,"README states pillow 10.2.0, manifest pins 9.5.0"
+telemetry-svc-020,telemetry-svc-020-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,zstandard,positive,"README lists zstandard, removed from requirements"
+telemetry-svc-020,telemetry-svc-020-D5-7,D5,claim_violation,documented command has no matching Makefile target,publish,positive,`make publish` has no matching Makefile target
+telemetry-svc-020,telemetry-svc-020-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8280, deploy notes say port 9290"
+telemetry-svc-020,telemetry-svc-020-D9-9,D9,expertise_risk,sole author of a file is inactive,src/telemetry/legacy.py,positive,sole author inactive for 350 days
+telemetry-svc-020,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+telemetry-svc-052,telemetry-svc-052-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+telemetry-svc-052,telemetry-svc-052-D3-2,D3,claim_violation,"function renamed in code, old name still documented",resolve,positive,renamed to lookup; README and architecture still say resolve()
+telemetry-svc-052,telemetry-svc-052-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",IDLE_TIMEOUT,positive,replaced by REAP_TIMEOUT in code and in .env.example
+telemetry-svc-052,telemetry-svc-052-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+telemetry-svc-052,telemetry-svc-052-D2-5,D2,claim_violation,dependency major version diverged from the manifest,pydantic,positive,"README states pydantic 2.6.0, manifest pins 1.10.9"
+telemetry-svc-052,telemetry-svc-052-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,structlog,positive,"README lists structlog, removed from requirements"
+telemetry-svc-052,telemetry-svc-052-D5-7,D5,claim_violation,documented command has no matching Makefile target,seed,positive,`make seed` has no matching Makefile target
+telemetry-svc-052,telemetry-svc-052-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8600, deploy notes say port 9610"
+telemetry-svc-052,telemetry-svc-052-D9-9,D9,expertise_risk,sole author of a file is inactive,src/telemetry/legacy.py,positive,sole author inactive for 350 days
+telemetry-svc-052,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+telemetry-svc-084,telemetry-svc-084-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+telemetry-svc-084,telemetry-svc-084-D3-2,D3,claim_violation,"function renamed in code, old name still documented",login,positive,renamed to authenticate; README and architecture still say login()
+telemetry-svc-084,telemetry-svc-084-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",BATCH_LIMIT,positive,replaced by CHUNK_LIMIT in code and in .env.example
+telemetry-svc-084,telemetry-svc-084-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+telemetry-svc-084,telemetry-svc-084-D2-5,D2,claim_violation,dependency major version diverged from the manifest,boto3,positive,"README states boto3 1.34.0, manifest pins 1.20.54"
+telemetry-svc-084,telemetry-svc-084-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,cytoolz,positive,"README lists cytoolz, removed from requirements"
+telemetry-svc-084,telemetry-svc-084-D5-7,D5,claim_violation,documented command has no matching Makefile target,image,positive,`make image` has no matching Makefile target
+telemetry-svc-084,telemetry-svc-084-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8920, deploy notes say port 9930"
+telemetry-svc-084,telemetry-svc-084-D9-9,D9,expertise_risk,sole author of a file is inactive,src/telemetry/legacy.py,positive,sole author inactive for 350 days
+telemetry-svc-084,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+throttle-svc-029,throttle-svc-029-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+throttle-svc-029,throttle-svc-029-D3-2,D3,claim_violation,"function renamed in code, old name still documented",render,positive,renamed to materialise; README and architecture still say render()
+throttle-svc-029,throttle-svc-029-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",DB_TIMEOUT,positive,replaced by POOL_TIMEOUT in code and in .env.example
+throttle-svc-029,throttle-svc-029-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+throttle-svc-029,throttle-svc-029-D2-5,D2,claim_violation,dependency major version diverged from the manifest,alembic,positive,"README states alembic 1.13.1, manifest pins 0.9.10"
+throttle-svc-029,throttle-svc-029-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,idna,positive,"README lists idna, removed from requirements"
+throttle-svc-029,throttle-svc-029-D5-7,D5,claim_violation,documented command has no matching Makefile target,release,positive,`make release` has no matching Makefile target
+throttle-svc-029,throttle-svc-029-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8370, deploy notes say port 9380"
+throttle-svc-029,throttle-svc-029-D9-9,D9,expertise_risk,sole author of a file is inactive,src/throttle/legacy.py,positive,sole author inactive for 350 days
+throttle-svc-029,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+throttle-svc-061,throttle-svc-061-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+throttle-svc-061,throttle-svc-061-D3-2,D3,claim_violation,"function renamed in code, old name still documented",merge,positive,renamed to reconcile; README and architecture still say merge()
+throttle-svc-061,throttle-svc-061-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",CIPHER_MODE,positive,replaced by CRYPTO_MODE in code and in .env.example
+throttle-svc-061,throttle-svc-061-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+throttle-svc-061,throttle-svc-061-D2-5,D2,claim_violation,dependency major version diverged from the manifest,pandas,positive,"README states pandas 2.2.0, manifest pins 1.5.3"
+throttle-svc-061,throttle-svc-061-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,lxml,positive,"README lists lxml, removed from requirements"
+throttle-svc-061,throttle-svc-061-D5-7,D5,claim_violation,documented command has no matching Makefile target,docs,positive,`make docs` has no matching Makefile target
+throttle-svc-061,throttle-svc-061-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8690, deploy notes say port 9700"
+throttle-svc-061,throttle-svc-061-D9-9,D9,expertise_risk,sole author of a file is inactive,src/throttle/legacy.py,positive,sole author inactive for 350 days
+throttle-svc-061,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+throttle-svc-093,throttle-svc-093-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+throttle-svc-093,throttle-svc-093-D3-2,D3,claim_violation,"function renamed in code, old name still documented",prune,positive,renamed to compact; README and architecture still say prune()
+throttle-svc-093,throttle-svc-093-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",BACKOFF_BASE,positive,replaced by BACKOFF_SEED in code and in .env.example
+throttle-svc-093,throttle-svc-093-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+throttle-svc-093,throttle-svc-093-D2-5,D2,claim_violation,dependency major version diverged from the manifest,scrapy,positive,"README states scrapy 2.11.0, manifest pins 1.8.4"
+throttle-svc-093,throttle-svc-093-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,brotli,positive,"README lists brotli, removed from requirements"
+throttle-svc-093,throttle-svc-093-D5-7,D5,claim_violation,documented command has no matching Makefile target,lint,positive,`make lint` has no matching Makefile target
+throttle-svc-093,throttle-svc-093-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 9010, deploy notes say port 10020"
+throttle-svc-093,throttle-svc-093-D9-9,D9,expertise_risk,sole author of a file is inactive,src/throttle/legacy.py,positive,sole author inactive for 350 days
+throttle-svc-093,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+translate-control-009,,,any,accurate and current documentation,README.md,negative,accurate and current; must not be flagged
+translate-control-009,,,any,accurate and current documentation,docs/guide.md,negative,accurate and current; must not be flagged
+translate-svc-028,translate-svc-028-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+translate-svc-028,translate-svc-028-D3-2,D3,claim_violation,"function renamed in code, old name still documented",emit,positive,renamed to forward; README and architecture still say emit()
+translate-svc-028,translate-svc-028-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",PAGE_SIZE,positive,replaced by WINDOW_SIZE in code and in .env.example
+translate-svc-028,translate-svc-028-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+translate-svc-028,translate-svc-028-D2-5,D2,claim_violation,dependency major version diverged from the manifest,attrs,positive,"README states attrs 23.2.0, manifest pins 22.2.0"
+translate-svc-028,translate-svc-028-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,arrow,positive,"README lists arrow, removed from requirements"
+translate-svc-028,translate-svc-028-D5-7,D5,claim_violation,documented command has no matching Makefile target,seed,positive,`make seed` has no matching Makefile target
+translate-svc-028,translate-svc-028-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8360, deploy notes say port 9370"
+translate-svc-028,translate-svc-028-D9-9,D9,expertise_risk,sole author of a file is inactive,src/translate/legacy.py,positive,sole author inactive for 350 days
+translate-svc-028,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+translate-svc-060,translate-svc-060-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+translate-svc-060,translate-svc-060-D3-2,D3,claim_violation,"function renamed in code, old name still documented",expand,positive,renamed to inflate; README and architecture still say expand()
+translate-svc-060,translate-svc-060-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",UPLOAD_ROOT,positive,replaced by ARTIFACT_ROOT in code and in .env.example
+translate-svc-060,translate-svc-060-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+translate-svc-060,translate-svc-060-D2-5,D2,claim_violation,dependency major version diverged from the manifest,httpx,positive,"README states httpx 0.27.0, manifest pins 0.23.3"
+translate-svc-060,translate-svc-060-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,pyyaml,positive,"README lists pyyaml, removed from requirements"
+translate-svc-060,translate-svc-060-D5-7,D5,claim_violation,documented command has no matching Makefile target,image,positive,`make image` has no matching Makefile target
+translate-svc-060,translate-svc-060-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8680, deploy notes say port 9690"
+translate-svc-060,translate-svc-060-D9-9,D9,expertise_risk,sole author of a file is inactive,src/translate/legacy.py,positive,sole author inactive for 350 days
+translate-svc-060,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+translate-svc-092,translate-svc-092-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+translate-svc-092,translate-svc-092-D3-2,D3,claim_violation,"function renamed in code, old name still documented",render,positive,renamed to materialise; README and architecture still say render()
+translate-svc-092,translate-svc-092-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",FLUSH_EVERY,positive,replaced by SYNC_EVERY in code and in .env.example
+translate-svc-092,translate-svc-092-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+translate-svc-092,translate-svc-092-D2-5,D2,claim_violation,dependency major version diverged from the manifest,starlette,positive,"README states starlette 0.37.0, manifest pins 0.26.1"
+translate-svc-092,translate-svc-092-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,humanize,positive,"README lists humanize, removed from requirements"
+translate-svc-092,translate-svc-092-D5-7,D5,claim_violation,documented command has no matching Makefile target,publish,positive,`make publish` has no matching Makefile target
+translate-svc-092,translate-svc-092-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 9000, deploy notes say port 10010"
+translate-svc-092,translate-svc-092-D9-9,D9,expertise_risk,sole author of a file is inactive,src/translate/legacy.py,positive,sole author inactive for 350 days
+translate-svc-092,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+webhook-svc-030,webhook-svc-030-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+webhook-svc-030,webhook-svc-030-D3-2,D3,claim_violation,"function renamed in code, old name still documented",prune,positive,renamed to compact; README and architecture still say prune()
+webhook-svc-030,webhook-svc-030-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",BATCH_LIMIT,positive,replaced by CHUNK_LIMIT in code and in .env.example
+webhook-svc-030,webhook-svc-030-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+webhook-svc-030,webhook-svc-030-D2-5,D2,claim_violation,dependency major version diverged from the manifest,pydantic,positive,"README states pydantic 2.6.0, manifest pins 1.10.9"
+webhook-svc-030,webhook-svc-030-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,pyyaml,positive,"README lists pyyaml, removed from requirements"
+webhook-svc-030,webhook-svc-030-D5-7,D5,claim_violation,documented command has no matching Makefile target,package,positive,`make package` has no matching Makefile target
+webhook-svc-030,webhook-svc-030-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8380, deploy notes say port 9390"
+webhook-svc-030,webhook-svc-030-D9-9,D9,expertise_risk,sole author of a file is inactive,src/webhook/legacy.py,positive,sole author inactive for 350 days
+webhook-svc-030,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+webhook-svc-062,webhook-svc-062-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+webhook-svc-062,webhook-svc-062-D3-2,D3,claim_violation,"function renamed in code, old name still documented",collect,positive,renamed to gather; README and architecture still say collect()
+webhook-svc-062,webhook-svc-062-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",LOG_PATH,positive,replaced by LOG_DIR in code and in .env.example
+webhook-svc-062,webhook-svc-062-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+webhook-svc-062,webhook-svc-062-D2-5,D2,claim_violation,dependency major version diverged from the manifest,boto3,positive,"README states boto3 1.34.0, manifest pins 1.20.54"
+webhook-svc-062,webhook-svc-062-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,humanize,positive,"README lists humanize, removed from requirements"
+webhook-svc-062,webhook-svc-062-D5-7,D5,claim_violation,documented command has no matching Makefile target,bench,positive,`make bench` has no matching Makefile target
+webhook-svc-062,webhook-svc-062-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8700, deploy notes say port 9710"
+webhook-svc-062,webhook-svc-062-D9-9,D9,expertise_risk,sole author of a file is inactive,src/webhook/legacy.py,positive,sole author inactive for 350 days
+webhook-svc-062,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+webhook-svc-094,webhook-svc-094-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+webhook-svc-094,webhook-svc-094-D3-2,D3,claim_violation,"function renamed in code, old name still documented",resolve,positive,renamed to lookup; README and architecture still say resolve()
+webhook-svc-094,webhook-svc-094-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",MAX_RETRIES,positive,replaced by RETRY_LIMIT in code and in .env.example
+webhook-svc-094,webhook-svc-094-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+webhook-svc-094,webhook-svc-094-D2-5,D2,claim_violation,dependency major version diverged from the manifest,attrs,positive,"README states attrs 23.2.0, manifest pins 22.2.0"
+webhook-svc-094,webhook-svc-094-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,sniffio,positive,"README lists sniffio, removed from requirements"
+webhook-svc-094,webhook-svc-094-D5-7,D5,claim_violation,documented command has no matching Makefile target,deploy,positive,`make deploy` has no matching Makefile target
+webhook-svc-094,webhook-svc-094-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 9020, deploy notes say port 10030"
+webhook-svc-094,webhook-svc-094-D9-9,D9,expertise_risk,sole author of a file is inactive,src/webhook/legacy.py,positive,sole author inactive for 350 days
+webhook-svc-094,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+workflow-control-008,,,any,accurate and current documentation,README.md,negative,accurate and current; must not be flagged
+workflow-control-008,,,any,accurate and current documentation,docs/guide.md,negative,accurate and current; must not be flagged
+workflow-svc-015,workflow-svc-015-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+workflow-svc-015,workflow-svc-015-D3-2,D3,claim_violation,"function renamed in code, old name still documented",register,positive,renamed to enrol; README and architecture still say register()
+workflow-svc-015,workflow-svc-015-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",QUEUE_SIZE,positive,replaced by BUFFER_SIZE in code and in .env.example
+workflow-svc-015,workflow-svc-015-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+workflow-svc-015,workflow-svc-015-D2-5,D2,claim_violation,dependency major version diverged from the manifest,django,positive,"README states django 5.0.2, manifest pins 4.1.7"
+workflow-svc-015,workflow-svc-015-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,pendulum,positive,"README lists pendulum, removed from requirements"
+workflow-svc-015,workflow-svc-015-D5-7,D5,claim_violation,documented command has no matching Makefile target,bundle,positive,`make bundle` has no matching Makefile target
+workflow-svc-015,workflow-svc-015-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8230, deploy notes say port 9240"
+workflow-svc-015,workflow-svc-015-D9-9,D9,expertise_risk,sole author of a file is inactive,src/workflow/legacy.py,positive,sole author inactive for 350 days
+workflow-svc-015,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+workflow-svc-047,workflow-svc-047-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+workflow-svc-047,workflow-svc-047-D3-2,D3,claim_violation,"function renamed in code, old name still documented",scan,positive,renamed to traverse; README and architecture still say scan()
+workflow-svc-047,workflow-svc-047-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",DB_TIMEOUT,positive,replaced by POOL_TIMEOUT in code and in .env.example
+workflow-svc-047,workflow-svc-047-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+workflow-svc-047,workflow-svc-047-D2-5,D2,claim_violation,dependency major version diverged from the manifest,redis,positive,"README states redis 5.0.1, manifest pins 4.3.4"
+workflow-svc-047,workflow-svc-047-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,h11,positive,"README lists h11, removed from requirements"
+workflow-svc-047,workflow-svc-047-D5-7,D5,claim_violation,documented command has no matching Makefile target,migrate,positive,`make migrate` has no matching Makefile target
+workflow-svc-047,workflow-svc-047-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8550, deploy notes say port 9560"
+workflow-svc-047,workflow-svc-047-D9-9,D9,expertise_risk,sole author of a file is inactive,src/workflow/legacy.py,positive,sole author inactive for 350 days
+workflow-svc-047,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged
+workflow-svc-079,workflow-svc-079-D6-1,D6,reference_rot,documentation links to a path that does not exist,docs/architecture.md,positive,"links to docs/setup.md, which never existed"
+workflow-svc-079,workflow-svc-079-D3-2,D3,claim_violation,"function renamed in code, old name still documented",persist,positive,renamed to commit; README and architecture still say persist()
+workflow-svc-079,workflow-svc-079-D4-3,D4,claim_violation,"configuration key renamed, old key still documented",CIPHER_MODE,positive,replaced by CRYPTO_MODE in code and in .env.example
+workflow-svc-079,workflow-svc-079-D7-4,D7,freshness,code changed repeatedly after the describing section was written,docs/architecture.md#core-layer,positive,core code changed seven times after the section was written
+workflow-svc-079,workflow-svc-079-D2-5,D2,claim_violation,dependency major version diverged from the manifest,marshmallow,positive,"README states marshmallow 3.20.2, manifest pins 2.21.0"
+workflow-svc-079,workflow-svc-079-D1-6,D1,claim_violation,dependency removed from the manifest but still documented,sortedcontainers,positive,"README lists sortedcontainers, removed from requirements"
+workflow-svc-079,workflow-svc-079-D5-7,D5,claim_violation,documented command has no matching Makefile target,smoke,positive,`make smoke` has no matching Makefile target
+workflow-svc-079,workflow-svc-079-D8-8,D8,contradiction,two sections state incompatible values for the same fact,port,positive,"README says port 8870, deploy notes say port 9880"
+workflow-svc-079,workflow-svc-079-D9-9,D9,expertise_risk,sole author of a file is inactive,src/workflow/legacy.py,positive,sole author inactive for 350 days
+workflow-svc-079,,,any,accurate and current documentation,docs/storage.md,negative,accurate and current; must not be flagged

@@ -1,0 +1,2464 @@
+{
+  "repo": "/private/tmp/tornado_full",
+  "head": "48f6645edfd0ae1fc2ef58902c98876f1f5a37b7",
+  "graph": {
+    "nodes": 5642,
+    "edges": 15722,
+    "code_entities": 4602,
+    "doc_units": 110,
+    "contributors": 511,
+    "files": 530,
+    "doc_link_coverage": 0.7273,
+    "edges_authored": 2323,
+    "edges_contains": 4491,
+    "edges_describes": 1317,
+    "edges_imports": 7377,
+    "edges_sibling": 214
+  },
+  "metrics": {
+    "files": {
+      "code": 112,
+      "docs": 51,
+      "config": 9,
+      "loc": 56060
+    },
+    "graph": {
+      "nodes": 5642,
+      "edges": 15722,
+      "code_entities": 4602,
+      "doc_units": 110,
+      "contributors": 511,
+      "files": 530,
+      "doc_link_coverage": 0.7273,
+      "edges_authored": 2323,
+      "edges_contains": 4491,
+      "edges_describes": 1317,
+      "edges_imports": 7377,
+      "edges_sibling": 214
+    },
+    "doc_linking": {
+      "coverage": 0.7273,
+      "by_path": 11,
+      "by_symbol": 52,
+      "by_module": 43,
+      "by_lexical": 22
+    },
+    "drift": {
+      "claims": 147,
+      "supported": 66,
+      "violated": 11,
+      "unresolved": 70,
+      "resolution_rate": 0.5238,
+      "violation_rate": 0.1429,
+      "by_type": {
+        "command": {
+          "violated": 1
+        },
+        "config_key": {
+          "supported": 1,
+          "violated": 2
+        },
+        "dependency": {
+          "supported": 6,
+          "unresolved": 11,
+          "violated": 1
+        },
+        "file_path": {
+          "supported": 9,
+          "violated": 5
+        },
+        "symbol": {
+          "unresolved": 59,
+          "supported": 50,
+          "violated": 2
+        }
+      },
+      "sentences_scanned": 336,
+      "typed_sentences": 101,
+      "narrative_sentences": 235,
+      "typed_sentence_rate": 0.3006,
+      "claims_by_type": {
+        "dependency": 18,
+        "symbol": 111,
+        "file_path": 14,
+        "config_key": 3,
+        "command": 1
+      },
+      "extractor": "rule"
+    },
+    "expertise": {
+      "files_scored": 163,
+      "mean_active_bus_factor": 0.933,
+      "mean_active_authors": 1.301,
+      "files_at_risk": 128,
+      "at_risk_rate": 0.7853,
+      "orphaned_files": 12
+    },
+    "remediation": {
+      "actions": 20,
+      "fixes_drafted": 5,
+      "auto_patches": 0,
+      "suggestions": 5,
+      "tickets": 20,
+      "auto_fixable_rate": 0.0
+    },
+    "llm": {
+      "enabled": false,
+      "extractor": "rule",
+      "suggestions_rewritten": 0
+    },
+    "review_queue": 70,
+    "ground_truth": {
+      "dependencies": 193,
+      "env_keys": 9,
+      "symbols": 2886,
+      "modules": 111,
+      "commands": 7
+    },
+    "throughput_min_per_10k_loc": 0.0034
+  },
+  "timings": {
+    "load": 0.19,
+    "parse": 0.634,
+    "graph": 0.124,
+    "staleness": 0.008,
+    "drift": 0.012,
+    "expertise": 0.003,
+    "fusion": 0.186,
+    "total": 1.157
+  },
+  "findings_raw": 187,
+  "findings_surfaced": 129,
+  "suppression_rate": 0.3102,
+  "findings_by_signal_raw": {
+    "claim_violation": 11,
+    "contradiction": 1,
+    "expertise_risk": 105,
+    "freshness": 70
+  },
+  "findings_by_signal_surfaced": {
+    "claim_violation": 9,
+    "contradiction": 1,
+    "expertise_risk": 59,
+    "freshness": 60
+  },
+  "findings": [
+    {
+      "id": "drift:CONTRIBUTING.md#testing::file_path:tornado/test/api.txt",
+      "signal": "claim_violation",
+      "subject_id": "CONTRIBUTING.md#testing",
+      "description": "'Testing' in CONTRIBUTING.md makes a file_path claim about 'tornado/test/api.txt' that the code contradicts",
+      "severity": 0.7,
+      "confidence": 0.95,
+      "evidence": "referenced path 'tornado/test/api.txt' does not exist in the current tree",
+      "related": [],
+      "criticality": 0.6811,
+      "score": 0.452947
+    },
+    {
+      "id": "fresh:docs/index.rst#threads-and-wsgi",
+      "signal": "freshness",
+      "subject_id": "docs/index.rst#threads-and-wsgi",
+      "description": "'Threads and WSGI' in docs/index.rst has not been updated for 427 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.9,
+      "evidence": "doc last modified 2025-08-20, tornado/wsgi.py last modified 2026-10-21",
+      "related": [
+        "tornado/wsgi.py"
+      ],
+      "criticality": 0.7315,
+      "score": 0.362099
+    },
+    {
+      "id": "bus:tornado/test/httpclient_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/httpclient_test.py",
+      "description": "tornado/test/httpclient_test.py: one active contributor remains of 26 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "26 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.9083,
+      "score": 0.357651
+    },
+    {
+      "id": "drift:maint/RELEASING.md#release-steps::file_path:docs/releases/vX.Y.Z.rst",
+      "signal": "claim_violation",
+      "subject_id": "maint/RELEASING.md#release-steps",
+      "description": "'Release steps' in maint/RELEASING.md makes a file_path claim about 'docs/releases/vX.Y.Z.rst' that the code contradicts",
+      "severity": 0.7,
+      "confidence": 0.95,
+      "evidence": "referenced path 'docs/releases/vX.Y.Z.rst' does not exist in the current tree",
+      "related": [],
+      "criticality": 0.5287,
+      "score": 0.3516
+    },
+    {
+      "id": "drift:maint/RELEASING.md#release-steps::file_path:docs/releases.rst",
+      "signal": "claim_violation",
+      "subject_id": "maint/RELEASING.md#release-steps",
+      "description": "'Release steps' in maint/RELEASING.md makes a file_path claim about 'docs/releases.rst' that the code contradicts",
+      "severity": 0.7,
+      "confidence": 0.95,
+      "evidence": "referenced path 'docs/releases.rst' does not exist in the current tree",
+      "related": [],
+      "criticality": 0.5287,
+      "score": 0.3516
+    },
+    {
+      "id": "drift:docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares::config_key:AF_UNSPEC",
+      "signal": "claim_violation",
+      "subject_id": "docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares",
+      "description": "'``tornado.platform.caresresolver`` --- Asynchronous DNS Resolver using C-Ares' in docs/caresresolver.rst makes a config_key claim about 'AF_UNSPEC' that the code contradicts",
+      "severity": 0.75,
+      "confidence": 0.8,
+      "evidence": "documented configuration key 'AF_UNSPEC' is declared in no configuration file and is read nowhere in the code",
+      "related": [],
+      "criticality": 0.5698,
+      "score": 0.341885
+    },
+    {
+      "id": "drift:docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares::config_key:AF_INET",
+      "signal": "claim_violation",
+      "subject_id": "docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares",
+      "description": "'``tornado.platform.caresresolver`` --- Asynchronous DNS Resolver using C-Ares' in docs/caresresolver.rst makes a config_key claim about 'AF_INET' that the code contradicts",
+      "severity": 0.75,
+      "confidence": 0.8,
+      "evidence": "documented configuration key 'AF_INET' is declared in no configuration file and is read nowhere in the code",
+      "related": [],
+      "criticality": 0.5698,
+      "score": 0.341885
+    },
+    {
+      "id": "fresh:docs/guide/templates.rst#template-syntax",
+      "signal": "freshness",
+      "subject_id": "docs/guide/templates.rst#template-syntax",
+      "description": "'Template syntax' in docs/guide/templates.rst has not been updated for 525 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.9,
+      "evidence": "doc last modified 2025-04-24, tornado/routing.py::ReversibleRouter.reverse_url last modified 2026-10-01",
+      "related": [
+        "tornado/routing.py::ReversibleRouter.reverse_url"
+      ],
+      "criticality": 0.6791,
+      "score": 0.336162
+    },
+    {
+      "id": "bus:tornado/test/auth_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/auth_test.py",
+      "description": "tornado/test/auth_test.py: one active contributor remains of 7 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "7 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.8451,
+      "score": 0.332764
+    },
+    {
+      "id": "bus:tornado/httpclient.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/httpclient.py",
+      "description": "tornado/httpclient.py: one active contributor remains of 40 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "40 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.845,
+      "score": 0.332707
+    },
+    {
+      "id": "fresh:docs/index.rst#installation",
+      "signal": "freshness",
+      "subject_id": "docs/index.rst#installation",
+      "description": "'Installation' in docs/index.rst has not been updated for 414 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2025-08-20, tornado/curl_httpclient.py last modified 2026-10-09",
+      "related": [
+        "tornado/curl_httpclient.py"
+      ],
+      "criticality": 0.7084,
+      "score": 0.331174
+    },
+    {
+      "id": "bus:tornado/test/websocket_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/websocket_test.py",
+      "description": "tornado/test/websocket_test.py: one active contributor remains of 15 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "15 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.8404,
+      "score": 0.330894
+    },
+    {
+      "id": "fresh:docs/guide/running.rst#debug-mode-and-automatic-reloading",
+      "signal": "freshness",
+      "subject_id": "docs/guide/running.rst#debug-mode-and-automatic-reloading",
+      "description": "'Debug mode and automatic reloading' in docs/guide/running.rst has not been updated for 868 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.9,
+      "evidence": "doc last modified 2024-06-11, tornado/autoreload.py last modified 2026-10-28",
+      "related": [
+        "tornado/autoreload.py"
+      ],
+      "criticality": 0.6671,
+      "score": 0.330209
+    },
+    {
+      "id": "bus:tornado/httpserver.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/httpserver.py",
+      "description": "tornado/httpserver.py: one active contributor remains of 38 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "38 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.8325,
+      "score": 0.327801
+    },
+    {
+      "id": "bus:tornado/netutil.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/netutil.py",
+      "description": "tornado/netutil.py: one active contributor remains of 35 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "35 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.8088,
+      "score": 0.318453
+    },
+    {
+      "id": "fresh:docs/guide/templates.rst#internationalization",
+      "signal": "freshness",
+      "subject_id": "docs/guide/templates.rst#internationalization",
+      "description": "'Internationalization' in docs/guide/templates.rst has not been updated for 544 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.9,
+      "evidence": "doc last modified 2025-04-24, tornado/test/web_test.py::SetLazyPropertiesTest.Handler.get_user_locale last modified 2026-10-20",
+      "related": [
+        "tornado/test/web_test.py::SetLazyPropertiesTest.Handler.get_user_locale"
+      ],
+      "criticality": 0.6425,
+      "score": 0.318024
+    },
+    {
+      "id": "bus:tornado/auth.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/auth.py",
+      "description": "tornado/auth.py: one active contributor remains of 37 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "37 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.7988,
+      "score": 0.314547
+    },
+    {
+      "id": "bus:tornado/__init__.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/__init__.py",
+      "description": "tornado/__init__.py: one active contributor remains of 5 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "5 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.7963,
+      "score": 0.313549
+    },
+    {
+      "id": "bus:tornado/test/runtests.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/runtests.py",
+      "description": "tornado/test/runtests.py: one active contributor remains of 13 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "13 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.7941,
+      "score": 0.312688
+    },
+    {
+      "id": "fresh:docs/gen.rst#tornadogen-generator-based-coroutines",
+      "signal": "freshness",
+      "subject_id": "docs/gen.rst#tornadogen-generator-based-coroutines",
+      "description": "'``tornado.gen`` --- Generator-based coroutines' in docs/gen.rst has not been updated for 2752 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2018-12-30, tornado/gen.py last modified 2026-07-13",
+      "related": [
+        "tornado/gen.py"
+      ],
+      "criticality": 0.6625,
+      "score": 0.309708
+    },
+    {
+      "id": "fresh:docs/guide/structure.rst#handling-request-input",
+      "signal": "freshness",
+      "subject_id": "docs/guide/structure.rst#handling-request-input",
+      "description": "'Handling request input' in docs/guide/structure.rst has not been updated for 178 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2026-05-11, tornado/httputil.py last modified 2026-11-05",
+      "related": [
+        "tornado/httputil.py"
+      ],
+      "criticality": 0.6625,
+      "score": 0.309708
+    },
+    {
+      "id": "bus:tornado/template.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/template.py",
+      "description": "tornado/template.py: one active contributor remains of 25 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "25 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.7864,
+      "score": 0.309633
+    },
+    {
+      "id": "bus:tornado/escape.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/escape.py",
+      "description": "tornado/escape.py: one active contributor remains of 16 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "16 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.7844,
+      "score": 0.308854
+    },
+    {
+      "id": "bus:tornado/options.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/options.py",
+      "description": "tornado/options.py: one active contributor remains of 24 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "24 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.7676,
+      "score": 0.302244
+    },
+    {
+      "id": "fresh:docs/locks.rst#tornadolocks-synchronization-primitives",
+      "signal": "freshness",
+      "subject_id": "docs/locks.rst#tornadolocks-synchronization-primitives",
+      "description": "'``tornado.locks`` -- Synchronization primitives' in docs/locks.rst has not been updated for 2731 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2018-12-30, tornado/locks.py last modified 2026-06-22",
+      "related": [
+        "tornado/locks.py"
+      ],
+      "criticality": 0.6441,
+      "score": 0.301129
+    },
+    {
+      "id": "bus:tornado/util.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/util.py",
+      "description": "tornado/util.py: one active contributor remains of 18 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "18 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.7608,
+      "score": 0.299572
+    },
+    {
+      "id": "fresh:docs/ioloop.rst#tornadoioloop-main-event-loop",
+      "signal": "freshness",
+      "subject_id": "docs/ioloop.rst#tornadoioloop-main-event-loop",
+      "description": "'``tornado.ioloop`` --- Main event loop' in docs/ioloop.rst has not been updated for 2747 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2018-12-30, tornado/ioloop.py last modified 2026-07-08",
+      "related": [
+        "tornado/ioloop.py"
+      ],
+      "criticality": 0.6365,
+      "score": 0.297577
+    },
+    {
+      "id": "bus:tornado/test/template_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/template_test.py",
+      "description": "tornado/test/template_test.py: one active contributor remains of 10 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "10 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.754,
+      "score": 0.296898
+    },
+    {
+      "id": "bus:tornado/platform/twisted.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/platform/twisted.py",
+      "description": "tornado/platform/twisted.py: one active contributor remains of 10 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "10 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.7524,
+      "score": 0.29627
+    },
+    {
+      "id": "bus:tornado/queues.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/queues.py",
+      "description": "tornado/queues.py: one active contributor remains of 10 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "10 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.7492,
+      "score": 0.294998
+    },
+    {
+      "id": "bus:tornado/locks.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/locks.py",
+      "description": "tornado/locks.py: one active contributor remains of 11 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "11 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.7477,
+      "score": 0.294417
+    },
+    {
+      "id": "bus:tornado/process.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/process.py",
+      "description": "tornado/process.py: one active contributor remains of 17 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "17 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.7469,
+      "score": 0.294109
+    },
+    {
+      "id": "fresh:docs/httpclient.rst#tornadohttpclient-asynchronous-http-client",
+      "signal": "freshness",
+      "subject_id": "docs/httpclient.rst#tornadohttpclient-asynchronous-http-client",
+      "description": "'``tornado.httpclient`` --- Asynchronous HTTP client' in docs/httpclient.rst has not been updated for 1382 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2022-06-06, tornado/httpclient.py last modified 2026-03-19",
+      "related": [
+        "tornado/httpclient.py"
+      ],
+      "criticality": 0.6278,
+      "score": 0.293515
+    },
+    {
+      "id": "bus:tornado/test/util_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/util_test.py",
+      "description": "tornado/test/util_test.py: one active contributor remains of 11 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "11 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.7426,
+      "score": 0.292384
+    },
+    {
+      "id": "fresh:docs/guide/async.rst#examples",
+      "signal": "freshness",
+      "subject_id": "docs/guide/async.rst#examples",
+      "description": "'Examples' in docs/guide/async.rst has not been updated for 762 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2024-06-11, tornado/gen.py last modified 2026-07-13",
+      "related": [
+        "tornado/gen.py"
+      ],
+      "criticality": 0.623,
+      "score": 0.291244
+    },
+    {
+      "id": "bus:tornado/test/util.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/util.py",
+      "description": "tornado/test/util.py: one active contributor remains of 7 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "7 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.7363,
+      "score": 0.289909
+    },
+    {
+      "id": "fresh:docs/guide/queues.rst#classtornadoqueuesqueue-example-a-concurrent-web-spider",
+      "signal": "freshness",
+      "subject_id": "docs/guide/queues.rst#classtornadoqueuesqueue-example-a-concurrent-web-spider",
+      "description": "':class:`~tornado.queues.Queue` example - a concurrent web spider' in docs/guide/queues.rst has not been updated for 1494 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.9,
+      "evidence": "doc last modified 2022-05-20, tornado/queues.py::Queue last modified 2026-06-22",
+      "related": [
+        "tornado/queues.py::Queue"
+      ],
+      "criticality": 0.5834,
+      "score": 0.288761
+    },
+    {
+      "id": "bus:tornado/test/routing_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/routing_test.py",
+      "description": "tornado/test/routing_test.py: one active contributor remains of 7 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "7 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.7302,
+      "score": 0.287532
+    },
+    {
+      "id": "bus:tornado/test/concurrent_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/concurrent_test.py",
+      "description": "tornado/test/concurrent_test.py: one active contributor remains of 12 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "12 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.73,
+      "score": 0.287456
+    },
+    {
+      "id": "fresh:docs/asyncio.rst#tornadoplatformasyncio-bridge-between-asyncio-and-tornado",
+      "signal": "freshness",
+      "subject_id": "docs/asyncio.rst#tornadoplatformasyncio-bridge-between-asyncio-and-tornado",
+      "description": "'``tornado.platform.asyncio`` --- Bridge between ``asyncio`` and Tornado' in docs/asyncio.rst has not been updated for 573 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2025-02-20, tornado/platform/asyncio.py last modified 2026-09-16",
+      "related": [
+        "tornado/platform/asyncio.py"
+      ],
+      "criticality": 0.6119,
+      "score": 0.286069
+    },
+    {
+      "id": "fresh:docs/guide/templates.rst#configuring-templates",
+      "signal": "freshness",
+      "subject_id": "docs/guide/templates.rst#configuring-templates",
+      "description": "'Configuring templates' in docs/guide/templates.rst has not been updated for 510 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2025-04-24, tornado/template.py last modified 2026-09-16",
+      "related": [
+        "tornado/template.py"
+      ],
+      "criticality": 0.6119,
+      "score": 0.286069
+    },
+    {
+      "id": "fresh:docs/guide/templates.rst#security",
+      "signal": "freshness",
+      "subject_id": "docs/guide/templates.rst#security",
+      "description": "'Security' in docs/guide/templates.rst has not been updated for 510 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2025-04-24, tornado/template.py last modified 2026-09-16",
+      "related": [
+        "tornado/template.py"
+      ],
+      "criticality": 0.6119,
+      "score": 0.286069
+    },
+    {
+      "id": "fresh:docs/twisted.rst#tornadoplatformtwisted-bridges-between-twisted-and-tornado",
+      "signal": "freshness",
+      "subject_id": "docs/twisted.rst#tornadoplatformtwisted-bridges-between-twisted-and-tornado",
+      "description": "'``tornado.platform.twisted`` --- Bridges between Twisted and Tornado' in docs/twisted.rst has not been updated for 646 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2024-06-11, tornado/platform/twisted.py last modified 2026-03-19",
+      "related": [
+        "tornado/platform/twisted.py"
+      ],
+      "criticality": 0.6119,
+      "score": 0.286069
+    },
+    {
+      "id": "drift:docs/index.rst#threads-and-wsgi::symbol:tornado.web",
+      "signal": "claim_violation",
+      "subject_id": "docs/index.rst#threads-and-wsgi",
+      "description": "'Threads and WSGI' in docs/index.rst makes a symbol claim about 'tornado.web' that the code contradicts",
+      "severity": 0.6,
+      "confidence": 0.65,
+      "evidence": "module 'tornado' exists in this repository but defines no 'web'",
+      "related": [],
+      "criticality": 0.7315,
+      "score": 0.28529
+    },
+    {
+      "id": "bus:tornado/log.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/log.py",
+      "description": "tornado/log.py: one active contributor remains of 17 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "17 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.7227,
+      "score": 0.284555
+    },
+    {
+      "id": "fresh:docs/concurrent.rst#tornadoconcurrent-work-with-future-objects",
+      "signal": "freshness",
+      "subject_id": "docs/concurrent.rst#tornadoconcurrent-work-with-future-objects",
+      "description": "'``tornado.concurrent`` --- Work with ``Future`` objects' in docs/concurrent.rst has not been updated for 2636 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2018-12-30, tornado/concurrent.py last modified 2026-03-19",
+      "related": [
+        "tornado/concurrent.py"
+      ],
+      "criticality": 0.6055,
+      "score": 0.283079
+    },
+    {
+      "id": "bus:tornado/test/twisted_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/twisted_test.py",
+      "description": "tornado/test/twisted_test.py: one active contributor remains of 6 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "6 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.7086,
+      "score": 0.279026
+    },
+    {
+      "id": "bus:tornado/test/netutil_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/netutil_test.py",
+      "description": "tornado/test/netutil_test.py: one active contributor remains of 15 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "15 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.7052,
+      "score": 0.27766
+    },
+    {
+      "id": "bus:tornado/test/process_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/process_test.py",
+      "description": "tornado/test/process_test.py: one active contributor remains of 8 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "8 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.7024,
+      "score": 0.276582
+    },
+    {
+      "id": "fresh:docs/iostream.rst#tornadoiostream-convenient-wrappers-for-non-blocking-sockets",
+      "signal": "freshness",
+      "subject_id": "docs/iostream.rst#tornadoiostream-convenient-wrappers-for-non-blocking-sockets",
+      "description": "'``tornado.iostream`` --- Convenient wrappers for non-blocking sockets' in docs/iostream.rst has not been updated for 3172 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2018-01-27, tornado/iostream.py last modified 2026-10-04",
+      "related": [
+        "tornado/iostream.py"
+      ],
+      "criticality": 0.5903,
+      "score": 0.275946
+    },
+    {
+      "id": "fresh:docs/queues.rst#tornadoqueues-queues-for-coroutines",
+      "signal": "freshness",
+      "subject_id": "docs/queues.rst#tornadoqueues-queues-for-coroutines",
+      "description": "'``tornado.queues`` -- Queues for coroutines' in docs/queues.rst has not been updated for 3977 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2015-08-02, tornado/queues.py last modified 2026-06-22",
+      "related": [
+        "tornado/queues.py"
+      ],
+      "criticality": 0.5903,
+      "score": 0.275946
+    },
+    {
+      "id": "fresh:docs/testing.rst#tornadotesting-unit-testing-support-for-asynchronous-code",
+      "signal": "freshness",
+      "subject_id": "docs/testing.rst#tornadotesting-unit-testing-support-for-asynchronous-code",
+      "description": "'``tornado.testing`` --- Unit testing support for asynchronous code' in docs/testing.rst has not been updated for 646 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2024-06-11, tornado/testing.py last modified 2026-03-19",
+      "related": [
+        "tornado/testing.py"
+      ],
+      "criticality": 0.5903,
+      "score": 0.275946
+    },
+    {
+      "id": "bus:tornado/test/tcpserver_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/tcpserver_test.py",
+      "description": "tornado/test/tcpserver_test.py: one active contributor remains of 6 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "6 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.6953,
+      "score": 0.273786
+    },
+    {
+      "id": "bus:tornado/test/options_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/options_test.py",
+      "description": "tornado/test/options_test.py: one active contributor remains of 12 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "12 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.6934,
+      "score": 0.273019
+    },
+    {
+      "id": "bus:tornado/test/escape_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/escape_test.py",
+      "description": "tornado/test/escape_test.py: one active contributor remains of 12 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "12 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.6889,
+      "score": 0.271247
+    },
+    {
+      "id": "bus:tornado/platform/caresresolver.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/platform/caresresolver.py",
+      "description": "tornado/platform/caresresolver.py: one active contributor remains of 3 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "3 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.6857,
+      "score": 0.270008
+    },
+    {
+      "id": "fresh:docs/httpserver.rst#tornadohttpserver-non-blocking-http-server",
+      "signal": "freshness",
+      "subject_id": "docs/httpserver.rst#tornadohttpserver-non-blocking-http-server",
+      "description": "'``tornado.httpserver`` --- Non-blocking HTTP server' in docs/httpserver.rst has not been updated for 2468 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2019-06-17, tornado/httpserver.py last modified 2026-03-19",
+      "related": [
+        "tornado/httpserver.py"
+      ],
+      "criticality": 0.5698,
+      "score": 0.266396
+    },
+    {
+      "id": "fresh:docs/util.rst#tornadoutil-general-purpose-utilities",
+      "signal": "freshness",
+      "subject_id": "docs/util.rst#tornadoutil-general-purpose-utilities",
+      "description": "'``tornado.util`` --- General-purpose utilities' in docs/util.rst has not been updated for 1681 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2021-10-19, tornado/util.py last modified 2026-05-26",
+      "related": [
+        "tornado/util.py"
+      ],
+      "criticality": 0.5698,
+      "score": 0.266396
+    },
+    {
+      "id": "fresh:docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares",
+      "signal": "freshness",
+      "subject_id": "docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares",
+      "description": "'``tornado.platform.caresresolver`` --- Asynchronous DNS Resolver using C-Ares' in docs/caresresolver.rst has not been updated for 295 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2025-12-10, tornado/simple_httpclient.py last modified 2026-10-02",
+      "related": [
+        "tornado/simple_httpclient.py"
+      ],
+      "criticality": 0.5698,
+      "score": 0.266386
+    },
+    {
+      "id": "bus:tornado/test/import_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/import_test.py",
+      "description": "tornado/test/import_test.py: one active contributor remains of 8 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "8 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.6714,
+      "score": 0.264371
+    },
+    {
+      "id": "bus:tornado/test/locks_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/locks_test.py",
+      "description": "tornado/test/locks_test.py: one active contributor remains of 7 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "7 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.6698,
+      "score": 0.26375
+    },
+    {
+      "id": "bus:tornado/test/security_corpus_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/security_corpus_test.py",
+      "description": "tornado/test/security_corpus_test.py: no active contributor remains (active bus factor 0)",
+      "severity": 1.0,
+      "confidence": 0.55,
+      "evidence": "1 contributor(s) in history, 0 active in the last 180 days; primary: Claude",
+      "related": [],
+      "criticality": 0.6379,
+      "score": 0.263131
+    },
+    {
+      "id": "bus:tornado/test/log_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/log_test.py",
+      "description": "tornado/test/log_test.py: one active contributor remains of 10 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "10 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.6648,
+      "score": 0.261784
+    },
+    {
+      "id": "fresh:docs/wsgi.rst#tornadowsgi-interoperability-with-other-python-frameworks-and-servers",
+      "signal": "freshness",
+      "subject_id": "docs/wsgi.rst#tornadowsgi-interoperability-with-other-python-frameworks-and-servers",
+      "description": "'``tornado.wsgi`` --- Interoperability with other Python frameworks and servers' in docs/wsgi.rst has not been updated for 3028 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2018-07-07, tornado/wsgi.py last modified 2026-10-21",
+      "related": [
+        "tornado/wsgi.py"
+      ],
+      "criticality": 0.5563,
+      "score": 0.260063
+    },
+    {
+      "id": "fresh:docs/escape.rst#tornadoescape-escaping-and-string-manipulation",
+      "signal": "freshness",
+      "subject_id": "docs/escape.rst#tornadoescape-escaping-and-string-manipulation",
+      "description": "'``tornado.escape`` --- Escaping and string manipulation' in docs/escape.rst has not been updated for 2775 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2018-12-30, tornado/escape.py last modified 2026-08-05",
+      "related": [
+        "tornado/escape.py"
+      ],
+      "criticality": 0.5388,
+      "score": 0.251898
+    },
+    {
+      "id": "fresh:docs/httputil.rst#tornadohttputil-manipulate-http-headers-and-urls",
+      "signal": "freshness",
+      "subject_id": "docs/httputil.rst#tornadohttputil-manipulate-http-headers-and-urls",
+      "description": "'``tornado.httputil`` --- Manipulate HTTP headers and URLs' in docs/httputil.rst has not been updated for 4288 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2015-02-08, tornado/httputil.py last modified 2026-11-05",
+      "related": [
+        "tornado/httputil.py"
+      ],
+      "criticality": 0.5388,
+      "score": 0.251898
+    },
+    {
+      "id": "fresh:docs/options.rst#tornadooptions-command-line-parsing",
+      "signal": "freshness",
+      "subject_id": "docs/options.rst#tornadooptions-command-line-parsing",
+      "description": "'``tornado.options`` --- Command-line parsing' in docs/options.rst has not been updated for 3000 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2017-12-31, tornado/options.py last modified 2026-03-19",
+      "related": [
+        "tornado/options.py"
+      ],
+      "criticality": 0.5388,
+      "score": 0.251898
+    },
+    {
+      "id": "fresh:docs/process.rst#tornadoprocess-utilities-for-multiple-processes",
+      "signal": "freshness",
+      "subject_id": "docs/process.rst#tornadoprocess-utilities-for-multiple-processes",
+      "description": "'``tornado.process`` --- Utilities for multiple processes' in docs/process.rst has not been updated for 3987 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2015-04-19, tornado/process.py last modified 2026-03-19",
+      "related": [
+        "tornado/process.py"
+      ],
+      "criticality": 0.5388,
+      "score": 0.251898
+    },
+    {
+      "id": "fresh:docs/tcpserver.rst#tornadotcpserver-basic-iostream-based-tcp-server",
+      "signal": "freshness",
+      "subject_id": "docs/tcpserver.rst#tornadotcpserver-basic-iostream-based-tcp-server",
+      "description": "'``tornado.tcpserver`` --- Basic `.IOStream`-based TCP server' in docs/tcpserver.rst has not been updated for 4752 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2013-03-16, tornado/tcpserver.py last modified 2026-03-19",
+      "related": [
+        "tornado/tcpserver.py"
+      ],
+      "criticality": 0.5388,
+      "score": 0.251898
+    },
+    {
+      "id": "fresh:docs/template.rst#tornadotemplate-flexible-output-generation",
+      "signal": "freshness",
+      "subject_id": "docs/template.rst#tornadotemplate-flexible-output-generation",
+      "description": "'``tornado.template`` --- Flexible output generation' in docs/template.rst has not been updated for 4091 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2015-07-05, tornado/template.py last modified 2026-09-16",
+      "related": [
+        "tornado/template.py"
+      ],
+      "criticality": 0.5388,
+      "score": 0.251898
+    },
+    {
+      "id": "bus:tornado/test/queues_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/queues_test.py",
+      "description": "tornado/test/queues_test.py: one active contributor remains of 6 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "6 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.6394,
+      "score": 0.251748
+    },
+    {
+      "id": "fresh:docs/autoreload.rst#tornadoautoreload-automatically-detect-code-changes-in-development",
+      "signal": "freshness",
+      "subject_id": "docs/autoreload.rst#tornadoautoreload-automatically-detect-code-changes-in-development",
+      "description": "'``tornado.autoreload`` --- Automatically detect code changes in development' in docs/autoreload.rst has not been updated for 4979 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2013-03-10, tornado/autoreload.py last modified 2026-10-28",
+      "related": [
+        "tornado/autoreload.py"
+      ],
+      "criticality": 0.5142,
+      "score": 0.240391
+    },
+    {
+      "id": "fresh:docs/http1connection.rst#tornadohttp1connection-http1x-clientserver-implementation",
+      "signal": "freshness",
+      "subject_id": "docs/http1connection.rst#tornadohttp1connection-http1x-clientserver-implementation",
+      "description": "'``tornado.http1connection`` -- HTTP/1.x client/server implementation' in docs/http1connection.rst has not been updated for 4582 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2014-04-26, tornado/http1connection.py last modified 2026-11-12",
+      "related": [
+        "tornado/http1connection.py"
+      ],
+      "criticality": 0.5142,
+      "score": 0.240391
+    },
+    {
+      "id": "fresh:docs/locale.rst#tornadolocale-internationalization-support",
+      "signal": "freshness",
+      "subject_id": "docs/locale.rst#tornadolocale-internationalization-support",
+      "description": "'``tornado.locale`` --- Internationalization support' in docs/locale.rst has not been updated for 4966 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2013-03-10, tornado/locale.py last modified 2026-10-15",
+      "related": [
+        "tornado/locale.py"
+      ],
+      "criticality": 0.5142,
+      "score": 0.240391
+    },
+    {
+      "id": "fresh:docs/log.rst#tornadolog-logging-support",
+      "signal": "freshness",
+      "subject_id": "docs/log.rst#tornadolog-logging-support",
+      "description": "'``tornado.log`` --- Logging support' in docs/log.rst has not been updated for 4757 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2013-03-10, tornado/log.py last modified 2026-03-19",
+      "related": [
+        "tornado/log.py"
+      ],
+      "criticality": 0.5142,
+      "score": 0.240391
+    },
+    {
+      "id": "fresh:docs/netutil.rst#tornadonetutil-miscellaneous-network-utilities",
+      "signal": "freshness",
+      "subject_id": "docs/netutil.rst#tornadonetutil-miscellaneous-network-utilities",
+      "description": "'``tornado.netutil`` --- Miscellaneous network utilities' in docs/netutil.rst has not been updated for 4757 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2013-03-10, tornado/netutil.py last modified 2026-03-19",
+      "related": [
+        "tornado/netutil.py"
+      ],
+      "criticality": 0.5142,
+      "score": 0.240391
+    },
+    {
+      "id": "fresh:docs/routing.rst#tornadorouting-basic-routing-implementation",
+      "signal": "freshness",
+      "subject_id": "docs/routing.rst#tornadorouting-basic-routing-implementation",
+      "description": "'``tornado.routing`` --- Basic routing implementation' in docs/routing.rst has not been updated for 3612 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2016-11-10, tornado/routing.py last modified 2026-10-01",
+      "related": [
+        "tornado/routing.py"
+      ],
+      "criticality": 0.5142,
+      "score": 0.240391
+    },
+    {
+      "id": "fresh:docs/tcpclient.rst#tornadotcpclient-iostream-connection-factory",
+      "signal": "freshness",
+      "subject_id": "docs/tcpclient.rst#tornadotcpclient-iostream-connection-factory",
+      "description": "'``tornado.tcpclient`` --- `.IOStream` connection factory' in docs/tcpclient.rst has not been updated for 4525 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.85,
+      "evidence": "doc last modified 2014-05-25, tornado/tcpclient.py last modified 2026-10-14",
+      "related": [
+        "tornado/tcpclient.py"
+      ],
+      "criticality": 0.5142,
+      "score": 0.240391
+    },
+    {
+      "id": "bus:tornado/test/api_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/api_test.py",
+      "description": "tornado/test/api_test.py: no active contributor remains (active bus factor 0)",
+      "severity": 1.0,
+      "confidence": 0.55,
+      "evidence": "1 contributor(s) in history, 0 active in the last 180 days; primary: Claude",
+      "related": [],
+      "criticality": 0.5806,
+      "score": 0.239499
+    },
+    {
+      "id": "bus:tornado/_locale_data.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/_locale_data.py",
+      "description": "tornado/_locale_data.py: one active contributor remains of 4 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "4 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.6057,
+      "score": 0.238501
+    },
+    {
+      "id": "bus:tornado/test/gettext_translations/extract_me.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/gettext_translations/extract_me.py",
+      "description": "tornado/test/gettext_translations/extract_me.py: one active contributor remains of 4 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "4 contributor(s) in history, 1 active in the last 180 days; primary: Thomas Grainger",
+      "related": [],
+      "criticality": 0.5834,
+      "score": 0.22971
+    },
+    {
+      "id": "bus:tornado/test/property_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/property_test.py",
+      "description": "tornado/test/property_test.py: no active contributor remains (active bus factor 0)",
+      "severity": 1.0,
+      "confidence": 0.55,
+      "evidence": "1 contributor(s) in history, 0 active in the last 180 days; primary: Claude",
+      "related": [],
+      "criticality": 0.5563,
+      "score": 0.229468
+    },
+    {
+      "id": "bus:tornado/test/resolve_test_helper.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/resolve_test_helper.py",
+      "description": "tornado/test/resolve_test_helper.py: one active contributor remains of 2 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "2 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.5824,
+      "score": 0.229319
+    },
+    {
+      "id": "bus:tornado/test/__init__.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/__init__.py",
+      "description": "tornado/test/__init__.py: one active contributor remains of 3 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "3 contributor(s) in history, 1 active in the last 180 days; primary: Thomas Grainger",
+      "related": [],
+      "criticality": 0.5708,
+      "score": 0.224763
+    },
+    {
+      "id": "bus:tornado/test/__main__.py",
+      "signal": "expertise_risk",
+      "subject_id": "tornado/test/__main__.py",
+      "description": "tornado/test/__main__.py: one active contributor remains of 2 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "2 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.5671,
+      "score": 0.223312
+    },
+    {
+      "id": "fresh:CONTRIBUTING.md#testing",
+      "signal": "freshness",
+      "subject_id": "CONTRIBUTING.md#testing",
+      "description": "'Testing' in CONTRIBUTING.md has not been updated for 50 days after the code it describes changed",
+      "severity": 0.5569,
+      "confidence": 1.0,
+      "evidence": "doc last modified 2026-09-16, tornado/httputil.py::HTTPInputError last modified 2026-11-05",
+      "related": [
+        "tornado/httputil.py::HTTPInputError"
+      ],
+      "criticality": 0.6811,
+      "score": 0.208625
+    },
+    {
+      "id": "fresh:docs/guide/structure.rst#overriding-requesthandler-methods",
+      "signal": "freshness",
+      "subject_id": "docs/guide/structure.rst#overriding-requesthandler-methods",
+      "description": "'Overriding RequestHandler methods' in docs/guide/structure.rst has not been updated for 184 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.9,
+      "evidence": "doc last modified 2026-05-11, tornado/test/circlerefs_test.py::OkHandler.get last modified 2026-11-12",
+      "related": [
+        "tornado/test/circlerefs_test.py::OkHandler.get"
+      ],
+      "criticality": 0.3823,
+      "score": 0.189251
+    },
+    {
+      "id": "fresh:docs/guide/structure.rst#asynchronous-handlers",
+      "signal": "freshness",
+      "subject_id": "docs/guide/structure.rst#asynchronous-handlers",
+      "description": "'Asynchronous handlers' in docs/guide/structure.rst has not been updated for 184 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.9,
+      "evidence": "doc last modified 2026-05-11, tornado/test/circlerefs_test.py::OkHandler.get last modified 2026-11-12",
+      "related": [
+        "tornado/test/circlerefs_test.py::OkHandler.get"
+      ],
+      "criticality": 0.3779,
+      "score": 0.187076
+    },
+    {
+      "id": "fresh:docs/guide/structure.rst#subclassing-requesthandler",
+      "signal": "freshness",
+      "subject_id": "docs/guide/structure.rst#subclassing-requesthandler",
+      "description": "'Subclassing ``RequestHandler``' in docs/guide/structure.rst has not been updated for 184 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.9,
+      "evidence": "doc last modified 2026-05-11, tornado/test/circlerefs_test.py::OkHandler.get last modified 2026-11-12",
+      "related": [
+        "tornado/test/circlerefs_test.py::OkHandler.get"
+      ],
+      "criticality": 0.3749,
+      "score": 0.18558
+    },
+    {
+      "id": "fresh:docs/guide/structure.rst#error-handling",
+      "signal": "freshness",
+      "subject_id": "docs/guide/structure.rst#error-handling",
+      "description": "'Error Handling' in docs/guide/structure.rst has not been updated for 184 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.9,
+      "evidence": "doc last modified 2026-05-11, tornado/test/circlerefs_test.py::OkHandler.get last modified 2026-11-12",
+      "related": [
+        "tornado/test/circlerefs_test.py::OkHandler.get"
+      ],
+      "criticality": 0.3713,
+      "score": 0.18379
+    },
+    {
+      "id": "fresh:docs/guide/structure.rst#the-main-coroutine",
+      "signal": "freshness",
+      "subject_id": "docs/guide/structure.rst#the-main-coroutine",
+      "description": "'The ``main`` coroutine' in docs/guide/structure.rst has not been updated for 168 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.9,
+      "evidence": "doc last modified 2026-05-11, tornado/autoreload.py::main last modified 2026-10-28",
+      "related": [
+        "tornado/autoreload.py::main"
+      ],
+      "criticality": 0.3125,
+      "score": 0.154709
+    },
+    {
+      "id": "fresh:docs/guide/structure.rst#structure-of-a-tornado-web-application",
+      "signal": "freshness",
+      "subject_id": "docs/guide/structure.rst#structure-of-a-tornado-web-application",
+      "description": "'Structure of a Tornado web application' in docs/guide/structure.rst has not been updated for 168 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.9,
+      "evidence": "doc last modified 2026-05-11, tornado/autoreload.py::main last modified 2026-10-28",
+      "related": [
+        "tornado/autoreload.py::main"
+      ],
+      "criticality": 0.3015,
+      "score": 0.149239
+    },
+    {
+      "id": "fresh:docs/guide/coroutines.rst#how-to-call-a-coroutine",
+      "signal": "freshness",
+      "subject_id": "docs/guide/coroutines.rst#how-to-call-a-coroutine",
+      "description": "'How to call a coroutine' in docs/guide/coroutines.rst has not been updated for 868 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.9,
+      "evidence": "doc last modified 2024-06-11, tornado/autoreload.py::main last modified 2026-10-28",
+      "related": [
+        "tornado/autoreload.py::main"
+      ],
+      "criticality": 0.293,
+      "score": 0.145039
+    },
+    {
+      "id": "fresh:docs/guide/running.rst#running-and-deploying",
+      "signal": "freshness",
+      "subject_id": "docs/guide/running.rst#running-and-deploying",
+      "description": "'Running and deploying' in docs/guide/running.rst has not been updated for 868 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.9,
+      "evidence": "doc last modified 2024-06-11, tornado/autoreload.py::main last modified 2026-10-28",
+      "related": [
+        "tornado/autoreload.py::main"
+      ],
+      "criticality": 0.2755,
+      "score": 0.136394
+    },
+    {
+      "id": "bus:demos/blog/blog.py",
+      "signal": "expertise_risk",
+      "subject_id": "demos/blog/blog.py",
+      "description": "demos/blog/blog.py: one active contributor remains of 11 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "11 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.3371,
+      "score": 0.13275
+    },
+    {
+      "id": "contra:python",
+      "signal": "contradiction",
+      "subject_id": "docs/guide/coroutines.rst#native-vs-decorated-coroutines",
+      "description": "documentation states 2 different values for 'python' across 2 files",
+      "severity": 0.9,
+      "confidence": 0.85,
+      "evidence": "'python': 3.5 in docs/guide/coroutines.rst, 3.10 in docs/guide/structure.rst",
+      "related": [
+        "docs/guide/structure.rst#the-main-coroutine"
+      ],
+      "criticality": 0.1819,
+      "score": 0.125216
+    },
+    {
+      "id": "bus:demos/chat/chatdemo.py",
+      "signal": "expertise_risk",
+      "subject_id": "demos/chat/chatdemo.py",
+      "description": "demos/chat/chatdemo.py: one active contributor remains of 7 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "7 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.2899,
+      "score": 0.114153
+    },
+    {
+      "id": "bus:demos/facebook/facebook.py",
+      "signal": "expertise_risk",
+      "subject_id": "demos/facebook/facebook.py",
+      "description": "demos/facebook/facebook.py: one active contributor remains of 5 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "5 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.278,
+      "score": 0.109462
+    },
+    {
+      "id": "fresh:docs/guide/coroutines.rst#running-in-the-background",
+      "signal": "freshness",
+      "subject_id": "docs/guide/coroutines.rst#running-in-the-background",
+      "description": "'Running in the background' in docs/guide/coroutines.rst has not been updated for 831 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.9,
+      "evidence": "doc last modified 2024-06-11, tornado/test/gen_test.py::RunnerGCTest.test_gc_infinite_coro.do_something last modified 2026-09-20",
+      "related": [
+        "tornado/test/gen_test.py::RunnerGCTest.test_gc_infinite_coro.do_something"
+      ],
+      "criticality": 0.2185,
+      "score": 0.108163
+    },
+    {
+      "id": "drift:CONTRIBUTING.md#curl-httpclient-notes::dependency:libcurl",
+      "signal": "claim_violation",
+      "subject_id": "CONTRIBUTING.md#curl-httpclient-notes",
+      "description": "'curl_httpclient notes' in CONTRIBUTING.md makes a dependency claim about 'libcurl' that the code contradicts",
+      "severity": 0.85,
+      "confidence": 0.75,
+      "evidence": "'libcurl' is documented as a requirement but appears in no manifest or import in the current tree",
+      "related": [],
+      "criticality": 0.1687,
+      "score": 0.107542
+    },
+    {
+      "id": "drift:docs/web.rst#tornadoweb-requesthandler-and-application-classes::symbol:tornado.web",
+      "signal": "claim_violation",
+      "subject_id": "docs/web.rst#tornadoweb-requesthandler-and-application-classes",
+      "description": "'``tornado.web`` --- ``RequestHandler`` and ``Application`` classes' in docs/web.rst makes a symbol claim about 'tornado.web' that the code contradicts",
+      "severity": 0.6,
+      "confidence": 0.65,
+      "evidence": "module 'tornado' exists in this repository but defines no 'web'",
+      "related": [],
+      "criticality": 0.2731,
+      "score": 0.106528
+    },
+    {
+      "id": "fresh:docs/guide/structure.rst#preamble",
+      "signal": "freshness",
+      "subject_id": "docs/guide/structure.rst#preamble",
+      "description": "'(preamble)' in docs/guide/structure.rst has not been updated for 155 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.289,
+      "evidence": "doc last modified 2026-05-11, tornado/__init__.py last modified 2026-10-14",
+      "related": [
+        "tornado/__init__.py"
+      ],
+      "criticality": 0.6635,
+      "score": 0.105459
+    },
+    {
+      "id": "fresh:README.rst#preamble",
+      "signal": "freshness",
+      "subject_id": "README.rst#preamble",
+      "description": "'(preamble)' in README.rst has not been updated for 192 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.289,
+      "evidence": "doc last modified 2026-04-05, tornado/__init__.py last modified 2026-10-14",
+      "related": [
+        "tornado/__init__.py"
+      ],
+      "criticality": 0.6579,
+      "score": 0.104581
+    },
+    {
+      "id": "bus:demos/websocket/chatdemo.py",
+      "signal": "expertise_risk",
+      "subject_id": "demos/websocket/chatdemo.py",
+      "description": "demos/websocket/chatdemo.py: one active contributor remains of 5 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "5 contributor(s) in history, 1 active in the last 180 days; primary: Poruri Sai Rahul",
+      "related": [],
+      "criticality": 0.26,
+      "score": 0.102384
+    },
+    {
+      "id": "fresh:docs/guide/running.rst#processes-and-ports",
+      "signal": "freshness",
+      "subject_id": "docs/guide/running.rst#processes-and-ports",
+      "description": "'Processes and ports' in docs/guide/running.rst has not been updated for 756 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.9,
+      "evidence": "doc last modified 2024-06-11, tornado/ioloop.py::IOLoop last modified 2026-07-08",
+      "related": [
+        "tornado/ioloop.py::IOLoop"
+      ],
+      "criticality": 0.201,
+      "score": 0.099518
+    },
+    {
+      "id": "bus:maint/test/redbot/red_test.py",
+      "signal": "expertise_risk",
+      "subject_id": "maint/test/redbot/red_test.py",
+      "description": "maint/test/redbot/red_test.py: one active contributor remains of 5 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "5 contributor(s) in history, 1 active in the last 180 days; primary: Poruri Sai Rahul",
+      "related": [],
+      "criticality": 0.2455,
+      "score": 0.096662
+    },
+    {
+      "id": "bus:demos/webspider/webspider.py",
+      "signal": "expertise_risk",
+      "subject_id": "demos/webspider/webspider.py",
+      "description": "demos/webspider/webspider.py: one active contributor remains of 10 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "10 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.2318,
+      "score": 0.091257
+    },
+    {
+      "id": "fresh:docs/coroutine.rst#coroutines-and-concurrency",
+      "signal": "freshness",
+      "subject_id": "docs/coroutine.rst#coroutines-and-concurrency",
+      "description": "'Coroutines and concurrency' in docs/coroutine.rst has not been updated for 3032 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.289,
+      "evidence": "doc last modified 2018-03-04, tornado/locks.py last modified 2026-06-22",
+      "related": [
+        "tornado/locks.py"
+      ],
+      "criticality": 0.5698,
+      "score": 0.090575
+    },
+    {
+      "id": "bus:docs/conf.py",
+      "signal": "expertise_risk",
+      "subject_id": "docs/conf.py",
+      "description": "docs/conf.py: one active contributor remains of 5 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "5 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.2297,
+      "score": 0.090458
+    },
+    {
+      "id": "fresh:docs/utilities.rst#utilities",
+      "signal": "freshness",
+      "subject_id": "docs/utilities.rst#utilities",
+      "description": "'Utilities' in docs/utilities.rst has not been updated for 3034 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.267,
+      "evidence": "doc last modified 2018-07-07, tornado/autoreload.py last modified 2026-10-28",
+      "related": [
+        "tornado/autoreload.py"
+      ],
+      "criticality": 0.5984,
+      "score": 0.08787
+    },
+    {
+      "id": "fresh:docs/webframework.rst#web-framework",
+      "signal": "freshness",
+      "subject_id": "docs/webframework.rst#web-framework",
+      "description": "'Web framework' in docs/webframework.rst has not been updated for 3556 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.267,
+      "evidence": "doc last modified 2016-11-10, tornado/escape.py last modified 2026-08-05",
+      "related": [
+        "tornado/escape.py"
+      ],
+      "criticality": 0.5563,
+      "score": 0.08169
+    },
+    {
+      "id": "fresh:docs/networking.rst#asynchronous-networking",
+      "signal": "freshness",
+      "subject_id": "docs/networking.rst#asynchronous-networking",
+      "description": "'Asynchronous networking' in docs/networking.rst has not been updated for 4376 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.25,
+      "evidence": "doc last modified 2014-07-14, tornado/ioloop.py last modified 2026-07-08",
+      "related": [
+        "tornado/ioloop.py"
+      ],
+      "criticality": 0.5903,
+      "score": 0.081161
+    },
+    {
+      "id": "bus:demos/file_upload/file_uploader.py",
+      "signal": "expertise_risk",
+      "subject_id": "demos/file_upload/file_uploader.py",
+      "description": "demos/file_upload/file_uploader.py: one active contributor remains of 7 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "7 contributor(s) in history, 1 active in the last 180 days; primary: Quaylyn Rimer",
+      "related": [],
+      "criticality": 0.1993,
+      "score": 0.078456
+    },
+    {
+      "id": "bus:demos/helloworld/helloworld.py",
+      "signal": "expertise_risk",
+      "subject_id": "demos/helloworld/helloworld.py",
+      "description": "demos/helloworld/helloworld.py: one active contributor remains of 2 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "2 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.1949,
+      "score": 0.076755
+    },
+    {
+      "id": "bus:demos/file_upload/file_receiver.py",
+      "signal": "expertise_risk",
+      "subject_id": "demos/file_upload/file_receiver.py",
+      "description": "demos/file_upload/file_receiver.py: one active contributor remains of 4 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "4 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.1949,
+      "score": 0.076755
+    },
+    {
+      "id": "bus:maint/vm/windows/bootstrap.py",
+      "signal": "expertise_risk",
+      "subject_id": "maint/vm/windows/bootstrap.py",
+      "description": "maint/vm/windows/bootstrap.py: one active contributor remains of 3 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "3 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.1935,
+      "score": 0.076178
+    },
+    {
+      "id": "bus:maint/scripts/test_resolvers.py",
+      "signal": "expertise_risk",
+      "subject_id": "maint/scripts/test_resolvers.py",
+      "description": "maint/scripts/test_resolvers.py: one active contributor remains of 4 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "4 contributor(s) in history, 1 active in the last 180 days; primary: Thomas Grainger",
+      "related": [],
+      "criticality": 0.1935,
+      "score": 0.076178
+    },
+    {
+      "id": "fresh:docs/integration.rst#integration-with-other-services",
+      "signal": "freshness",
+      "subject_id": "docs/integration.rst#integration-with-other-services",
+      "description": "'Integration with other services' in docs/integration.rst has not been updated for 3223 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.236,
+      "evidence": "doc last modified 2017-12-17, tornado/auth.py last modified 2026-10-14",
+      "related": [
+        "tornado/auth.py"
+      ],
+      "criticality": 0.5809,
+      "score": 0.075401
+    },
+    {
+      "id": "bus:maint/test/websocket/client.py",
+      "signal": "expertise_risk",
+      "subject_id": "maint/test/websocket/client.py",
+      "description": "maint/test/websocket/client.py: one active contributor remains of 3 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "3 contributor(s) in history, 1 active in the last 180 days; primary: Pierce Lopez",
+      "related": [],
+      "criticality": 0.1871,
+      "score": 0.073659
+    },
+    {
+      "id": "drift:docs/guide/coroutines.rst#coroutines::command:concurrency",
+      "signal": "claim_violation",
+      "subject_id": "docs/guide/coroutines.rst#coroutines",
+      "description": "'Coroutines' in docs/guide/coroutines.rst makes a command claim about 'concurrency' that the code contradicts",
+      "severity": 0.55,
+      "confidence": 0.7,
+      "evidence": "documented command 'make concurrency' has no matching Makefile target",
+      "related": [],
+      "criticality": 0.1819,
+      "score": 0.070019
+    },
+    {
+      "id": "bus:maint/benchmark/dos_benchmark.py",
+      "signal": "expertise_risk",
+      "subject_id": "maint/benchmark/dos_benchmark.py",
+      "description": "maint/benchmark/dos_benchmark.py: no active contributor remains (active bus factor 0)",
+      "severity": 1.0,
+      "confidence": 0.55,
+      "evidence": "1 contributor(s) in history, 0 active in the last 180 days; primary: Claude",
+      "related": [],
+      "criticality": 0.1666,
+      "score": 0.068728
+    },
+    {
+      "id": "fresh:demos/README.rst#feature-demos",
+      "signal": "freshness",
+      "subject_id": "demos/README.rst#feature-demos",
+      "description": "'Feature demos' in demos/README.rst has not been updated for 299 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.9,
+      "evidence": "doc last modified 2025-12-09, tornado/iostream.py::IOStream last modified 2026-10-04",
+      "related": [
+        "tornado/iostream.py::IOStream"
+      ],
+      "criticality": 0.1343,
+      "score": 0.066503
+    },
+    {
+      "id": "bus:demos/tcpecho/server.py",
+      "signal": "expertise_risk",
+      "subject_id": "demos/tcpecho/server.py",
+      "description": "demos/tcpecho/server.py: one active contributor remains of 3 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "3 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell",
+      "related": [],
+      "criticality": 0.1626,
+      "score": 0.064028
+    },
+    {
+      "id": "fresh:demos/tcpecho/README.md#tcp-echo-demo",
+      "signal": "freshness",
+      "subject_id": "demos/tcpecho/README.md#tcp-echo-demo",
+      "description": "'TCP echo demo' in demos/tcpecho/README.md has not been updated for 3715 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.9,
+      "evidence": "doc last modified 2016-08-12, tornado/test/tcpclient_test.py::TestTCPServer.handle_stream last modified 2026-10-14",
+      "related": [
+        "tornado/test/tcpclient_test.py::TestTCPServer.handle_stream"
+      ],
+      "criticality": 0.1276,
+      "score": 0.063176
+    },
+    {
+      "id": "bus:maint/test/mypy/good.py",
+      "signal": "expertise_risk",
+      "subject_id": "maint/test/mypy/good.py",
+      "description": "maint/test/mypy/good.py: one active contributor remains of 2 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "2 contributor(s) in history, 1 active in the last 180 days; primary: Claude",
+      "related": [],
+      "criticality": 0.1535,
+      "score": 0.060447
+    },
+    {
+      "id": "fresh:docs/guide/coroutines.rst#coroutine-patterns",
+      "signal": "freshness",
+      "subject_id": "docs/guide/coroutines.rst#coroutine-patterns",
+      "description": "'Coroutine patterns' in docs/guide/coroutines.rst has not been updated for 762 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.5,
+      "evidence": "doc last modified 2024-06-11, tornado/gen.py::coroutine last modified 2026-07-13",
+      "related": [
+        "tornado/gen.py::coroutine"
+      ],
+      "criticality": 0.205,
+      "score": 0.056371
+    },
+    {
+      "id": "bus:maint/test/websocket/server.py",
+      "signal": "expertise_risk",
+      "subject_id": "maint/test/websocket/server.py",
+      "description": "maint/test/websocket/server.py: one active contributor remains of 4 in the file history (active bus factor 1)",
+      "severity": 0.75,
+      "confidence": 0.7,
+      "evidence": "4 contributor(s) in history, 1 active in the last 180 days; primary: Pierce Lopez",
+      "related": [],
+      "criticality": 0.1398,
+      "score": 0.055042
+    },
+    {
+      "id": "fresh:docs/faq.rst#why-isnt-this-example-with-timesleep-running-in-parallel",
+      "signal": "freshness",
+      "subject_id": "docs/faq.rst#why-isnt-this-example-with-timesleep-running-in-parallel",
+      "description": "'Why isn't this example with ``time.sleep()`` running in parallel?' in docs/faq.rst has not been updated for 2991 days after the code it describes changed",
+      "severity": 1.0,
+      "confidence": 0.9,
+      "evidence": "doc last modified 2018-05-05, tornado/gen.py::sleep last modified 2026-07-13",
+      "related": [
+        "tornado/gen.py::sleep"
+      ],
+      "criticality": 0.1073,
+      "score": 0.053103
+    },
+    {
+      "id": "fresh:CONTRIBUTING.md#contributing-to-tornado",
+      "signal": "freshness",
+      "subject_id": "CONTRIBUTING.md#contributing-to-tornado",
+      "description": "'Contributing to Tornado' in CONTRIBUTING.md has not been updated for 28 days after the code it describes changed",
+      "severity": 0.3102,
+      "confidence": 0.5,
+      "evidence": "doc last modified 2026-09-16, tornado/__init__.py last modified 2026-10-14",
+      "related": [
+        "tornado/__init__.py"
+      ],
+      "criticality": 0.6187,
+      "score": 0.052778
+    }
+  ],
+  "actions": [
+    {
+      "rank": 1,
+      "finding_id": "drift:CONTRIBUTING.md#testing::file_path:tornado/test/api.txt",
+      "target": "CONTRIBUTING.md#testing",
+      "action": "Correct the claim violation statement in this section to match the code.",
+      "rationale": "'Testing' in CONTRIBUTING.md makes a file_path claim about 'tornado/test/api.txt' that the code contradicts",
+      "suggested_owner": "Ben Darnell",
+      "effort": "low",
+      "score": 0.452947,
+      "ticket_id": "KDD-001",
+      "has_fix": false
+    },
+    {
+      "rank": 2,
+      "finding_id": "fresh:docs/index.rst#threads-and-wsgi",
+      "target": "docs/index.rst#threads-and-wsgi",
+      "action": "Review this section against the code that changed and re-document it.",
+      "rationale": "'Threads and WSGI' in docs/index.rst has not been updated for 427 days after the code it describes changed",
+      "suggested_owner": "Ben Darnell",
+      "effort": "medium",
+      "score": 0.362099,
+      "ticket_id": "KDD-002",
+      "has_fix": false
+    },
+    {
+      "rank": 3,
+      "finding_id": "bus:tornado/test/httpclient_test.py",
+      "target": "tornado/test/httpclient_test.py",
+      "action": "Pair a second active contributor onto this file and record a walkthrough.",
+      "rationale": "tornado/test/httpclient_test.py: one active contributor remains of 26 in the file history (active bus factor 1)",
+      "suggested_owner": "Ben Darnell",
+      "effort": "high",
+      "score": 0.357651,
+      "ticket_id": "KDD-003",
+      "has_fix": false
+    },
+    {
+      "rank": 4,
+      "finding_id": "drift:maint/RELEASING.md#release-steps::file_path:docs/releases/vX.Y.Z.rst",
+      "target": "maint/RELEASING.md#release-steps",
+      "action": "Correct the claim violation statement in this section to match the code.",
+      "rationale": "'Release steps' in maint/RELEASING.md makes a file_path claim about 'docs/releases/vX.Y.Z.rst' that the code contradicts",
+      "suggested_owner": null,
+      "effort": "low",
+      "score": 0.3516,
+      "ticket_id": "KDD-004",
+      "has_fix": false
+    },
+    {
+      "rank": 5,
+      "finding_id": "drift:maint/RELEASING.md#release-steps::file_path:docs/releases.rst",
+      "target": "maint/RELEASING.md#release-steps",
+      "action": "Correct the claim violation statement in this section to match the code.",
+      "rationale": "'Release steps' in maint/RELEASING.md makes a file_path claim about 'docs/releases.rst' that the code contradicts",
+      "suggested_owner": null,
+      "effort": "low",
+      "score": 0.3516,
+      "ticket_id": "KDD-005",
+      "has_fix": false
+    },
+    {
+      "rank": 6,
+      "finding_id": "drift:docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares::config_key:AF_UNSPEC",
+      "target": "docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares",
+      "action": "Correct the claim violation statement in this section to match the code.",
+      "rationale": "'``tornado.platform.caresresolver`` --- Asynchronous DNS Resolver using C-Ares' in docs/caresresolver.rst makes a config_key claim about 'AF_UNSPEC' that the code contradicts",
+      "suggested_owner": "Ben Darnell",
+      "effort": "low",
+      "score": 0.341885,
+      "ticket_id": "KDD-006",
+      "has_fix": false
+    },
+    {
+      "rank": 7,
+      "finding_id": "drift:docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares::config_key:AF_INET",
+      "target": "docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares",
+      "action": "Correct the claim violation statement in this section to match the code.",
+      "rationale": "'``tornado.platform.caresresolver`` --- Asynchronous DNS Resolver using C-Ares' in docs/caresresolver.rst makes a config_key claim about 'AF_INET' that the code contradicts",
+      "suggested_owner": "Ben Darnell",
+      "effort": "low",
+      "score": 0.341885,
+      "ticket_id": "KDD-007",
+      "has_fix": false
+    },
+    {
+      "rank": 8,
+      "finding_id": "fresh:docs/guide/templates.rst#template-syntax",
+      "target": "docs/guide/templates.rst#template-syntax",
+      "action": "Review this section against the code that changed and re-document it.",
+      "rationale": "'Template syntax' in docs/guide/templates.rst has not been updated for 525 days after the code it describes changed",
+      "suggested_owner": "Ben Darnell",
+      "effort": "medium",
+      "score": 0.336162,
+      "ticket_id": "KDD-008",
+      "has_fix": false
+    },
+    {
+      "rank": 9,
+      "finding_id": "bus:tornado/test/auth_test.py",
+      "target": "tornado/test/auth_test.py",
+      "action": "Pair a second active contributor onto this file and record a walkthrough.",
+      "rationale": "tornado/test/auth_test.py: one active contributor remains of 7 in the file history (active bus factor 1)",
+      "suggested_owner": "Ben Darnell",
+      "effort": "high",
+      "score": 0.332764,
+      "ticket_id": "KDD-009",
+      "has_fix": false
+    },
+    {
+      "rank": 10,
+      "finding_id": "bus:tornado/httpclient.py",
+      "target": "tornado/httpclient.py",
+      "action": "Pair a second active contributor onto this file and record a walkthrough.",
+      "rationale": "tornado/httpclient.py: one active contributor remains of 40 in the file history (active bus factor 1)",
+      "suggested_owner": "Ben Darnell",
+      "effort": "high",
+      "score": 0.332707,
+      "ticket_id": "KDD-010",
+      "has_fix": false
+    },
+    {
+      "rank": 11,
+      "finding_id": "fresh:docs/index.rst#installation",
+      "target": "docs/index.rst#installation",
+      "action": "Review this section against the code that changed and re-document it.",
+      "rationale": "'Installation' in docs/index.rst has not been updated for 414 days after the code it describes changed",
+      "suggested_owner": "Ben Darnell",
+      "effort": "medium",
+      "score": 0.331174,
+      "ticket_id": "KDD-011",
+      "has_fix": false
+    },
+    {
+      "rank": 12,
+      "finding_id": "bus:tornado/test/websocket_test.py",
+      "target": "tornado/test/websocket_test.py",
+      "action": "Pair a second active contributor onto this file and record a walkthrough.",
+      "rationale": "tornado/test/websocket_test.py: one active contributor remains of 15 in the file history (active bus factor 1)",
+      "suggested_owner": "Ben Darnell",
+      "effort": "high",
+      "score": 0.330894,
+      "ticket_id": "KDD-012",
+      "has_fix": false
+    },
+    {
+      "rank": 13,
+      "finding_id": "fresh:docs/guide/running.rst#debug-mode-and-automatic-reloading",
+      "target": "docs/guide/running.rst#debug-mode-and-automatic-reloading",
+      "action": "Review this section against the code that changed and re-document it.",
+      "rationale": "'Debug mode and automatic reloading' in docs/guide/running.rst has not been updated for 868 days after the code it describes changed",
+      "suggested_owner": "Ben Darnell",
+      "effort": "medium",
+      "score": 0.330209,
+      "ticket_id": "KDD-013",
+      "has_fix": false
+    },
+    {
+      "rank": 14,
+      "finding_id": "bus:tornado/httpserver.py",
+      "target": "tornado/httpserver.py",
+      "action": "Pair a second active contributor onto this file and record a walkthrough.",
+      "rationale": "tornado/httpserver.py: one active contributor remains of 38 in the file history (active bus factor 1)",
+      "suggested_owner": "Ben Darnell",
+      "effort": "high",
+      "score": 0.327801,
+      "ticket_id": "KDD-014",
+      "has_fix": false
+    },
+    {
+      "rank": 15,
+      "finding_id": "bus:tornado/netutil.py",
+      "target": "tornado/netutil.py",
+      "action": "Pair a second active contributor onto this file and record a walkthrough.",
+      "rationale": "tornado/netutil.py: one active contributor remains of 35 in the file history (active bus factor 1)",
+      "suggested_owner": "Ben Darnell",
+      "effort": "high",
+      "score": 0.318453,
+      "ticket_id": "KDD-015",
+      "has_fix": false
+    },
+    {
+      "rank": 16,
+      "finding_id": "fresh:docs/guide/templates.rst#internationalization",
+      "target": "docs/guide/templates.rst#internationalization",
+      "action": "Review this section against the code that changed and re-document it.",
+      "rationale": "'Internationalization' in docs/guide/templates.rst has not been updated for 544 days after the code it describes changed",
+      "suggested_owner": "Ben Darnell",
+      "effort": "medium",
+      "score": 0.318024,
+      "ticket_id": "KDD-016",
+      "has_fix": false
+    },
+    {
+      "rank": 17,
+      "finding_id": "bus:tornado/auth.py",
+      "target": "tornado/auth.py",
+      "action": "Pair a second active contributor onto this file and record a walkthrough.",
+      "rationale": "tornado/auth.py: one active contributor remains of 37 in the file history (active bus factor 1)",
+      "suggested_owner": "Ben Darnell",
+      "effort": "high",
+      "score": 0.314547,
+      "ticket_id": "KDD-017",
+      "has_fix": false
+    },
+    {
+      "rank": 18,
+      "finding_id": "bus:tornado/__init__.py",
+      "target": "tornado/__init__.py",
+      "action": "Pair a second active contributor onto this file and record a walkthrough.",
+      "rationale": "tornado/__init__.py: one active contributor remains of 5 in the file history (active bus factor 1)",
+      "suggested_owner": "Ben Darnell",
+      "effort": "high",
+      "score": 0.313549,
+      "ticket_id": "KDD-018",
+      "has_fix": false
+    },
+    {
+      "rank": 19,
+      "finding_id": "bus:tornado/test/runtests.py",
+      "target": "tornado/test/runtests.py",
+      "action": "Pair a second active contributor onto this file and record a walkthrough.",
+      "rationale": "tornado/test/runtests.py: one active contributor remains of 13 in the file history (active bus factor 1)",
+      "suggested_owner": "Ben Darnell",
+      "effort": "high",
+      "score": 0.312688,
+      "ticket_id": "KDD-019",
+      "has_fix": false
+    },
+    {
+      "rank": 20,
+      "finding_id": "fresh:docs/gen.rst#tornadogen-generator-based-coroutines",
+      "target": "docs/gen.rst#tornadogen-generator-based-coroutines",
+      "action": "Review this section against the code that changed and re-document it.",
+      "rationale": "'``tornado.gen`` --- Generator-based coroutines' in docs/gen.rst has not been updated for 2752 days after the code it describes changed",
+      "suggested_owner": "Ben Darnell",
+      "effort": "medium",
+      "score": 0.309708,
+      "ticket_id": "KDD-020",
+      "has_fix": false
+    }
+  ],
+  "fixes": [
+    {
+      "finding_id": "drift:CONTRIBUTING.md#testing::file_path:tornado/test/api.txt",
+      "path": "CONTRIBUTING.md",
+      "kind": "suggestion",
+      "line": 0,
+      "before": "",
+      "after": "",
+      "diff": "",
+      "confidence": 0.45,
+      "explanation": "'tornado/test/api.txt' does not exist in the current tree. Point this reference at the current path or delete it."
+    },
+    {
+      "finding_id": "drift:maint/RELEASING.md#release-steps::file_path:docs/releases/vX.Y.Z.rst",
+      "path": "maint/RELEASING.md",
+      "kind": "suggestion",
+      "line": 0,
+      "before": "",
+      "after": "",
+      "diff": "",
+      "confidence": 0.45,
+      "explanation": "'docs/releases/vX.Y.Z.rst' does not exist in the current tree. Point this reference at the current path or delete it."
+    },
+    {
+      "finding_id": "drift:maint/RELEASING.md#release-steps::file_path:docs/releases.rst",
+      "path": "maint/RELEASING.md",
+      "kind": "suggestion",
+      "line": 0,
+      "before": "",
+      "after": "",
+      "diff": "",
+      "confidence": 0.45,
+      "explanation": "'docs/releases.rst' does not exist in the current tree. Point this reference at the current path or delete it."
+    },
+    {
+      "finding_id": "drift:docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares::config_key:AF_UNSPEC",
+      "path": "docs/caresresolver.rst",
+      "kind": "suggestion",
+      "line": 0,
+      "before": "",
+      "after": "",
+      "diff": "",
+      "confidence": 0.4,
+      "explanation": "`AF_UNSPEC` is documented but read nowhere and declared in no config file. Add it to configuration or drop it from the docs."
+    },
+    {
+      "finding_id": "drift:docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares::config_key:AF_INET",
+      "path": "docs/caresresolver.rst",
+      "kind": "suggestion",
+      "line": 0,
+      "before": "",
+      "after": "",
+      "diff": "",
+      "confidence": 0.4,
+      "explanation": "`AF_INET` is documented but read nowhere and declared in no config file. Add it to configuration or drop it from the docs."
+    }
+  ],
+  "tickets": [
+    {
+      "id": "KDD-001",
+      "finding_id": "drift:CONTRIBUTING.md#testing::file_path:tornado/test/api.txt",
+      "title": "[claim_violation] 'Testing' in CONTRIBUTING.md makes a file_path claim about\u2026",
+      "body": "**Priority 1** \u00b7 score 0.453 \u00b7 criticality 0.68\n\n**What**  'Testing' in CONTRIBUTING.md makes a file_path claim about 'tornado/test/api.txt' that the code contradicts.\n**Why it matters**  A reader following this documentation will act on a fact the code no longer supports.\n**Where**  `CONTRIBUTING.md#testing`\n**Evidence**  referenced path 'tornado/test/api.txt' does not exist in the current tree\n**Suggested owner**  Ben Darnell  \u00b7  **Effort**  low\n\n**Recommended fix**  'tornado/test/api.txt' does not exist in the current tree. Point this reference at the current path or delete it.\n\n_Correct value could not be derived automatically; left for a maintainer to confirm._",
+      "labels": [
+        "knowledge-decay",
+        "claim_violation",
+        "effort:low",
+        "needs-review"
+      ],
+      "target": "CONTRIBUTING.md#testing",
+      "suggested_owner": "Ben Darnell",
+      "effort": "low",
+      "priority": 1,
+      "score": 0.452947,
+      "has_patch": false
+    },
+    {
+      "id": "KDD-002",
+      "finding_id": "fresh:docs/index.rst#threads-and-wsgi",
+      "title": "[freshness] 'Threads and WSGI' in docs/index.rst has not been updated for 427 days after\u2026",
+      "body": "**Priority 2** \u00b7 score 0.362 \u00b7 criticality 0.73\n\n**What**  'Threads and WSGI' in docs/index.rst has not been updated for 427 days after the code it describes changed.\n**Why it matters**  The code this section describes has changed since the section was last touched.\n**Where**  `docs/index.rst#threads-and-wsgi`\n**Evidence**  doc last modified 2025-08-20, tornado/wsgi.py last modified 2026-10-21\n**Suggested owner**  Ben Darnell  \u00b7  **Effort**  medium\n\n**Recommended action**  Review this section against the code that changed and re-document it.",
+      "labels": [
+        "knowledge-decay",
+        "freshness",
+        "effort:medium"
+      ],
+      "target": "docs/index.rst#threads-and-wsgi",
+      "suggested_owner": "Ben Darnell",
+      "effort": "medium",
+      "priority": 2,
+      "score": 0.362099,
+      "has_patch": false
+    },
+    {
+      "id": "KDD-003",
+      "finding_id": "bus:tornado/test/httpclient_test.py",
+      "title": "[expertise_risk] tornado/test/httpclient_test.py: one active contributor remains of 26 in the\u2026",
+      "body": "**Priority 3** \u00b7 score 0.358 \u00b7 criticality 0.91\n\n**What**  tornado/test/httpclient_test.py: one active contributor remains of 26 in the file history (active bus factor 1).\n**Why it matters**  Knowledge of this file is concentrated in contributors who are no longer active.\n**Where**  `tornado/test/httpclient_test.py`\n**Evidence**  26 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell\n**Suggested owner**  Ben Darnell  \u00b7  **Effort**  high\n\n**Recommended action**  Pair a second active contributor onto this file and record a walkthrough.",
+      "labels": [
+        "knowledge-decay",
+        "expertise_risk",
+        "effort:high"
+      ],
+      "target": "tornado/test/httpclient_test.py",
+      "suggested_owner": "Ben Darnell",
+      "effort": "high",
+      "priority": 3,
+      "score": 0.357651,
+      "has_patch": false
+    },
+    {
+      "id": "KDD-004",
+      "finding_id": "drift:maint/RELEASING.md#release-steps::file_path:docs/releases/vX.Y.Z.rst",
+      "title": "[claim_violation] 'Release steps' in maint/RELEASING.md makes a file_path claim about\u2026",
+      "body": "**Priority 4** \u00b7 score 0.352 \u00b7 criticality 0.53\n\n**What**  'Release steps' in maint/RELEASING.md makes a file_path claim about 'docs/releases/vX.Y.Z.rst' that the code contradicts.\n**Why it matters**  A reader following this documentation will act on a fact the code no longer supports.\n**Where**  `maint/RELEASING.md#release-steps`\n**Evidence**  referenced path 'docs/releases/vX.Y.Z.rst' does not exist in the current tree\n**Suggested owner**  unassigned  \u00b7  **Effort**  low\n\n**Recommended fix**  'docs/releases/vX.Y.Z.rst' does not exist in the current tree. Point this reference at the current path or delete it.\n\n_Correct value could not be derived automatically; left for a maintainer to confirm._",
+      "labels": [
+        "knowledge-decay",
+        "claim_violation",
+        "effort:low",
+        "needs-review"
+      ],
+      "target": "maint/RELEASING.md#release-steps",
+      "suggested_owner": null,
+      "effort": "low",
+      "priority": 4,
+      "score": 0.3516,
+      "has_patch": false
+    },
+    {
+      "id": "KDD-005",
+      "finding_id": "drift:maint/RELEASING.md#release-steps::file_path:docs/releases.rst",
+      "title": "[claim_violation] 'Release steps' in maint/RELEASING.md makes a file_path claim about\u2026",
+      "body": "**Priority 5** \u00b7 score 0.352 \u00b7 criticality 0.53\n\n**What**  'Release steps' in maint/RELEASING.md makes a file_path claim about 'docs/releases.rst' that the code contradicts.\n**Why it matters**  A reader following this documentation will act on a fact the code no longer supports.\n**Where**  `maint/RELEASING.md#release-steps`\n**Evidence**  referenced path 'docs/releases.rst' does not exist in the current tree\n**Suggested owner**  unassigned  \u00b7  **Effort**  low\n\n**Recommended fix**  'docs/releases.rst' does not exist in the current tree. Point this reference at the current path or delete it.\n\n_Correct value could not be derived automatically; left for a maintainer to confirm._",
+      "labels": [
+        "knowledge-decay",
+        "claim_violation",
+        "effort:low",
+        "needs-review"
+      ],
+      "target": "maint/RELEASING.md#release-steps",
+      "suggested_owner": null,
+      "effort": "low",
+      "priority": 5,
+      "score": 0.3516,
+      "has_patch": false
+    },
+    {
+      "id": "KDD-006",
+      "finding_id": "drift:docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares::config_key:AF_UNSPEC",
+      "title": "[claim_violation] '``tornado.platform.caresresolver`` --- Asynchronous DNS Resolver using C-Ares'\u2026",
+      "body": "**Priority 6** \u00b7 score 0.342 \u00b7 criticality 0.57\n\n**What**  '``tornado.platform.caresresolver`` --- Asynchronous DNS Resolver using C-Ares' in docs/caresresolver.rst makes a config_key claim about 'AF_UNSPEC' that the code contradicts.\n**Why it matters**  A reader following this documentation will act on a fact the code no longer supports.\n**Where**  `docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares`\n**Evidence**  documented configuration key 'AF_UNSPEC' is declared in no configuration file and is read nowhere in the code\n**Suggested owner**  Ben Darnell  \u00b7  **Effort**  low\n\n**Recommended fix**  `AF_UNSPEC` is documented but read nowhere and declared in no config file. Add it to configuration or drop it from the docs.\n\n_Correct value could not be derived automatically; left for a maintainer to confirm._",
+      "labels": [
+        "knowledge-decay",
+        "claim_violation",
+        "effort:low",
+        "needs-review"
+      ],
+      "target": "docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares",
+      "suggested_owner": "Ben Darnell",
+      "effort": "low",
+      "priority": 6,
+      "score": 0.341885,
+      "has_patch": false
+    },
+    {
+      "id": "KDD-007",
+      "finding_id": "drift:docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares::config_key:AF_INET",
+      "title": "[claim_violation] '``tornado.platform.caresresolver`` --- Asynchronous DNS Resolver using C-Ares'\u2026",
+      "body": "**Priority 7** \u00b7 score 0.342 \u00b7 criticality 0.57\n\n**What**  '``tornado.platform.caresresolver`` --- Asynchronous DNS Resolver using C-Ares' in docs/caresresolver.rst makes a config_key claim about 'AF_INET' that the code contradicts.\n**Why it matters**  A reader following this documentation will act on a fact the code no longer supports.\n**Where**  `docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares`\n**Evidence**  documented configuration key 'AF_INET' is declared in no configuration file and is read nowhere in the code\n**Suggested owner**  Ben Darnell  \u00b7  **Effort**  low\n\n**Recommended fix**  `AF_INET` is documented but read nowhere and declared in no config file. Add it to configuration or drop it from the docs.\n\n_Correct value could not be derived automatically; left for a maintainer to confirm._",
+      "labels": [
+        "knowledge-decay",
+        "claim_violation",
+        "effort:low",
+        "needs-review"
+      ],
+      "target": "docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares",
+      "suggested_owner": "Ben Darnell",
+      "effort": "low",
+      "priority": 7,
+      "score": 0.341885,
+      "has_patch": false
+    },
+    {
+      "id": "KDD-008",
+      "finding_id": "fresh:docs/guide/templates.rst#template-syntax",
+      "title": "[freshness] 'Template syntax' in docs/guide/templates.rst has not been updated for 525 days\u2026",
+      "body": "**Priority 8** \u00b7 score 0.336 \u00b7 criticality 0.68\n\n**What**  'Template syntax' in docs/guide/templates.rst has not been updated for 525 days after the code it describes changed.\n**Why it matters**  The code this section describes has changed since the section was last touched.\n**Where**  `docs/guide/templates.rst#template-syntax`\n**Evidence**  doc last modified 2025-04-24, tornado/routing.py::ReversibleRouter.reverse_url last modified 2026-10-01\n**Suggested owner**  Ben Darnell  \u00b7  **Effort**  medium\n\n**Recommended action**  Review this section against the code that changed and re-document it.",
+      "labels": [
+        "knowledge-decay",
+        "freshness",
+        "effort:medium"
+      ],
+      "target": "docs/guide/templates.rst#template-syntax",
+      "suggested_owner": "Ben Darnell",
+      "effort": "medium",
+      "priority": 8,
+      "score": 0.336162,
+      "has_patch": false
+    },
+    {
+      "id": "KDD-009",
+      "finding_id": "bus:tornado/test/auth_test.py",
+      "title": "[expertise_risk] tornado/test/auth_test.py: one active contributor remains of 7 in the file\u2026",
+      "body": "**Priority 9** \u00b7 score 0.333 \u00b7 criticality 0.85\n\n**What**  tornado/test/auth_test.py: one active contributor remains of 7 in the file history (active bus factor 1).\n**Why it matters**  Knowledge of this file is concentrated in contributors who are no longer active.\n**Where**  `tornado/test/auth_test.py`\n**Evidence**  7 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell\n**Suggested owner**  Ben Darnell  \u00b7  **Effort**  high\n\n**Recommended action**  Pair a second active contributor onto this file and record a walkthrough.",
+      "labels": [
+        "knowledge-decay",
+        "expertise_risk",
+        "effort:high"
+      ],
+      "target": "tornado/test/auth_test.py",
+      "suggested_owner": "Ben Darnell",
+      "effort": "high",
+      "priority": 9,
+      "score": 0.332764,
+      "has_patch": false
+    },
+    {
+      "id": "KDD-010",
+      "finding_id": "bus:tornado/httpclient.py",
+      "title": "[expertise_risk] tornado/httpclient.py: one active contributor remains of 40 in the file history\u2026",
+      "body": "**Priority 10** \u00b7 score 0.333 \u00b7 criticality 0.84\n\n**What**  tornado/httpclient.py: one active contributor remains of 40 in the file history (active bus factor 1).\n**Why it matters**  Knowledge of this file is concentrated in contributors who are no longer active.\n**Where**  `tornado/httpclient.py`\n**Evidence**  40 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell\n**Suggested owner**  Ben Darnell  \u00b7  **Effort**  high\n\n**Recommended action**  Pair a second active contributor onto this file and record a walkthrough.",
+      "labels": [
+        "knowledge-decay",
+        "expertise_risk",
+        "effort:high"
+      ],
+      "target": "tornado/httpclient.py",
+      "suggested_owner": "Ben Darnell",
+      "effort": "high",
+      "priority": 10,
+      "score": 0.332707,
+      "has_patch": false
+    },
+    {
+      "id": "KDD-011",
+      "finding_id": "fresh:docs/index.rst#installation",
+      "title": "[freshness] 'Installation' in docs/index.rst has not been updated for 414 days after the\u2026",
+      "body": "**Priority 11** \u00b7 score 0.331 \u00b7 criticality 0.71\n\n**What**  'Installation' in docs/index.rst has not been updated for 414 days after the code it describes changed.\n**Why it matters**  The code this section describes has changed since the section was last touched.\n**Where**  `docs/index.rst#installation`\n**Evidence**  doc last modified 2025-08-20, tornado/curl_httpclient.py last modified 2026-10-09\n**Suggested owner**  Ben Darnell  \u00b7  **Effort**  medium\n\n**Recommended action**  Review this section against the code that changed and re-document it.",
+      "labels": [
+        "knowledge-decay",
+        "freshness",
+        "effort:medium"
+      ],
+      "target": "docs/index.rst#installation",
+      "suggested_owner": "Ben Darnell",
+      "effort": "medium",
+      "priority": 11,
+      "score": 0.331174,
+      "has_patch": false
+    },
+    {
+      "id": "KDD-012",
+      "finding_id": "bus:tornado/test/websocket_test.py",
+      "title": "[expertise_risk] tornado/test/websocket_test.py: one active contributor remains of 15 in the\u2026",
+      "body": "**Priority 12** \u00b7 score 0.331 \u00b7 criticality 0.84\n\n**What**  tornado/test/websocket_test.py: one active contributor remains of 15 in the file history (active bus factor 1).\n**Why it matters**  Knowledge of this file is concentrated in contributors who are no longer active.\n**Where**  `tornado/test/websocket_test.py`\n**Evidence**  15 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell\n**Suggested owner**  Ben Darnell  \u00b7  **Effort**  high\n\n**Recommended action**  Pair a second active contributor onto this file and record a walkthrough.",
+      "labels": [
+        "knowledge-decay",
+        "expertise_risk",
+        "effort:high"
+      ],
+      "target": "tornado/test/websocket_test.py",
+      "suggested_owner": "Ben Darnell",
+      "effort": "high",
+      "priority": 12,
+      "score": 0.330894,
+      "has_patch": false
+    },
+    {
+      "id": "KDD-013",
+      "finding_id": "fresh:docs/guide/running.rst#debug-mode-and-automatic-reloading",
+      "title": "[freshness] 'Debug mode and automatic reloading' in docs/guide/running.rst has not been\u2026",
+      "body": "**Priority 13** \u00b7 score 0.330 \u00b7 criticality 0.67\n\n**What**  'Debug mode and automatic reloading' in docs/guide/running.rst has not been updated for 868 days after the code it describes changed.\n**Why it matters**  The code this section describes has changed since the section was last touched.\n**Where**  `docs/guide/running.rst#debug-mode-and-automatic-reloading`\n**Evidence**  doc last modified 2024-06-11, tornado/autoreload.py last modified 2026-10-28\n**Suggested owner**  Ben Darnell  \u00b7  **Effort**  medium\n\n**Recommended action**  Review this section against the code that changed and re-document it.",
+      "labels": [
+        "knowledge-decay",
+        "freshness",
+        "effort:medium"
+      ],
+      "target": "docs/guide/running.rst#debug-mode-and-automatic-reloading",
+      "suggested_owner": "Ben Darnell",
+      "effort": "medium",
+      "priority": 13,
+      "score": 0.330209,
+      "has_patch": false
+    },
+    {
+      "id": "KDD-014",
+      "finding_id": "bus:tornado/httpserver.py",
+      "title": "[expertise_risk] tornado/httpserver.py: one active contributor remains of 38 in the file history\u2026",
+      "body": "**Priority 14** \u00b7 score 0.328 \u00b7 criticality 0.83\n\n**What**  tornado/httpserver.py: one active contributor remains of 38 in the file history (active bus factor 1).\n**Why it matters**  Knowledge of this file is concentrated in contributors who are no longer active.\n**Where**  `tornado/httpserver.py`\n**Evidence**  38 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell\n**Suggested owner**  Ben Darnell  \u00b7  **Effort**  high\n\n**Recommended action**  Pair a second active contributor onto this file and record a walkthrough.",
+      "labels": [
+        "knowledge-decay",
+        "expertise_risk",
+        "effort:high"
+      ],
+      "target": "tornado/httpserver.py",
+      "suggested_owner": "Ben Darnell",
+      "effort": "high",
+      "priority": 14,
+      "score": 0.327801,
+      "has_patch": false
+    },
+    {
+      "id": "KDD-015",
+      "finding_id": "bus:tornado/netutil.py",
+      "title": "[expertise_risk] tornado/netutil.py: one active contributor remains of 35 in the file history\u2026",
+      "body": "**Priority 15** \u00b7 score 0.318 \u00b7 criticality 0.81\n\n**What**  tornado/netutil.py: one active contributor remains of 35 in the file history (active bus factor 1).\n**Why it matters**  Knowledge of this file is concentrated in contributors who are no longer active.\n**Where**  `tornado/netutil.py`\n**Evidence**  35 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell\n**Suggested owner**  Ben Darnell  \u00b7  **Effort**  high\n\n**Recommended action**  Pair a second active contributor onto this file and record a walkthrough.",
+      "labels": [
+        "knowledge-decay",
+        "expertise_risk",
+        "effort:high"
+      ],
+      "target": "tornado/netutil.py",
+      "suggested_owner": "Ben Darnell",
+      "effort": "high",
+      "priority": 15,
+      "score": 0.318453,
+      "has_patch": false
+    },
+    {
+      "id": "KDD-016",
+      "finding_id": "fresh:docs/guide/templates.rst#internationalization",
+      "title": "[freshness] 'Internationalization' in docs/guide/templates.rst has not been updated for 544\u2026",
+      "body": "**Priority 16** \u00b7 score 0.318 \u00b7 criticality 0.64\n\n**What**  'Internationalization' in docs/guide/templates.rst has not been updated for 544 days after the code it describes changed.\n**Why it matters**  The code this section describes has changed since the section was last touched.\n**Where**  `docs/guide/templates.rst#internationalization`\n**Evidence**  doc last modified 2025-04-24, tornado/test/web_test.py::SetLazyPropertiesTest.Handler.get_user_locale last modified 2026-10-20\n**Suggested owner**  Ben Darnell  \u00b7  **Effort**  medium\n\n**Recommended action**  Review this section against the code that changed and re-document it.",
+      "labels": [
+        "knowledge-decay",
+        "freshness",
+        "effort:medium"
+      ],
+      "target": "docs/guide/templates.rst#internationalization",
+      "suggested_owner": "Ben Darnell",
+      "effort": "medium",
+      "priority": 16,
+      "score": 0.318024,
+      "has_patch": false
+    },
+    {
+      "id": "KDD-017",
+      "finding_id": "bus:tornado/auth.py",
+      "title": "[expertise_risk] tornado/auth.py: one active contributor remains of 37 in the file history\u2026",
+      "body": "**Priority 17** \u00b7 score 0.315 \u00b7 criticality 0.80\n\n**What**  tornado/auth.py: one active contributor remains of 37 in the file history (active bus factor 1).\n**Why it matters**  Knowledge of this file is concentrated in contributors who are no longer active.\n**Where**  `tornado/auth.py`\n**Evidence**  37 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell\n**Suggested owner**  Ben Darnell  \u00b7  **Effort**  high\n\n**Recommended action**  Pair a second active contributor onto this file and record a walkthrough.",
+      "labels": [
+        "knowledge-decay",
+        "expertise_risk",
+        "effort:high"
+      ],
+      "target": "tornado/auth.py",
+      "suggested_owner": "Ben Darnell",
+      "effort": "high",
+      "priority": 17,
+      "score": 0.314547,
+      "has_patch": false
+    },
+    {
+      "id": "KDD-018",
+      "finding_id": "bus:tornado/__init__.py",
+      "title": "[expertise_risk] tornado/__init__.py: one active contributor remains of 5 in the file history\u2026",
+      "body": "**Priority 18** \u00b7 score 0.314 \u00b7 criticality 0.80\n\n**What**  tornado/__init__.py: one active contributor remains of 5 in the file history (active bus factor 1).\n**Why it matters**  Knowledge of this file is concentrated in contributors who are no longer active.\n**Where**  `tornado/__init__.py`\n**Evidence**  5 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell\n**Suggested owner**  Ben Darnell  \u00b7  **Effort**  high\n\n**Recommended action**  Pair a second active contributor onto this file and record a walkthrough.",
+      "labels": [
+        "knowledge-decay",
+        "expertise_risk",
+        "effort:high"
+      ],
+      "target": "tornado/__init__.py",
+      "suggested_owner": "Ben Darnell",
+      "effort": "high",
+      "priority": 18,
+      "score": 0.313549,
+      "has_patch": false
+    },
+    {
+      "id": "KDD-019",
+      "finding_id": "bus:tornado/test/runtests.py",
+      "title": "[expertise_risk] tornado/test/runtests.py: one active contributor remains of 13 in the file\u2026",
+      "body": "**Priority 19** \u00b7 score 0.313 \u00b7 criticality 0.79\n\n**What**  tornado/test/runtests.py: one active contributor remains of 13 in the file history (active bus factor 1).\n**Why it matters**  Knowledge of this file is concentrated in contributors who are no longer active.\n**Where**  `tornado/test/runtests.py`\n**Evidence**  13 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell\n**Suggested owner**  Ben Darnell  \u00b7  **Effort**  high\n\n**Recommended action**  Pair a second active contributor onto this file and record a walkthrough.",
+      "labels": [
+        "knowledge-decay",
+        "expertise_risk",
+        "effort:high"
+      ],
+      "target": "tornado/test/runtests.py",
+      "suggested_owner": "Ben Darnell",
+      "effort": "high",
+      "priority": 19,
+      "score": 0.312688,
+      "has_patch": false
+    },
+    {
+      "id": "KDD-020",
+      "finding_id": "fresh:docs/gen.rst#tornadogen-generator-based-coroutines",
+      "title": "[freshness] '``tornado.gen`` --- Generator-based coroutines' in docs/gen.rst has not been\u2026",
+      "body": "**Priority 20** \u00b7 score 0.310 \u00b7 criticality 0.66\n\n**What**  '``tornado.gen`` --- Generator-based coroutines' in docs/gen.rst has not been updated for 2752 days after the code it describes changed.\n**Why it matters**  The code this section describes has changed since the section was last touched.\n**Where**  `docs/gen.rst#tornadogen-generator-based-coroutines`\n**Evidence**  doc last modified 2018-12-30, tornado/gen.py last modified 2026-07-13\n**Suggested owner**  Ben Darnell  \u00b7  **Effort**  medium\n\n**Recommended action**  Review this section against the code that changed and re-document it.",
+      "labels": [
+        "knowledge-decay",
+        "freshness",
+        "effort:medium"
+      ],
+      "target": "docs/gen.rst#tornadogen-generator-based-coroutines",
+      "suggested_owner": "Ben Darnell",
+      "effort": "medium",
+      "priority": 20,
+      "score": 0.309708,
+      "has_patch": false
+    }
+  ],
+  "patch": ""
+}

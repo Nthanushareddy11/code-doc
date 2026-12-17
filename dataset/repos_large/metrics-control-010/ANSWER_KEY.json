@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "repository": "metrics-control-010",
+  "positives": [],
+  "negatives": [
+    {
+      "kind": "any",
+      "subject": "README.md",
+      "note": "accurate and current; must not be flagged"
+    },
+    {
+      "kind": "any",
+      "subject": "docs/guide.md",
+      "note": "accurate and current; must not be flagged"
+    }
+  ]
+}

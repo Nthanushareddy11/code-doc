@@ -1,0 +1,264 @@
+{
+  "aggregate": {
+    "documentation": {
+      "tp": 8,
+      "fp": 2,
+      "fn": 2,
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8
+    },
+    "expertise": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "per_type": {
+      "D6": {
+        "found": 2,
+        "total": 2
+      },
+      "D3": {
+        "found": 1,
+        "total": 1
+      },
+      "D4": {
+        "found": 1,
+        "total": 1
+      },
+      "D7": {
+        "found": 2,
+        "total": 2
+      },
+      "D2": {
+        "found": 1,
+        "total": 1
+      },
+      "D1": {
+        "found": 1,
+        "total": 1
+      },
+      "D5": {
+        "found": 0,
+        "total": 1
+      },
+      "D9": {
+        "found": 1,
+        "total": 1
+      },
+      "D8": {
+        "found": 0,
+        "total": 1
+      },
+      "D10": {
+        "found": 1,
+        "total": 1
+      }
+    },
+    "control_false_positives": 0
+  },
+  "repositories": [
+    {
+      "repository": "webservice",
+      "seeded": 8,
+      "clean_sections": 1,
+      "documentation": {
+        "tp": 6,
+        "fp": 2,
+        "fn": 1,
+        "precision": 0.75,
+        "recall": 0.8571,
+        "f1": 0.8
+      },
+      "expertise": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "surfaced": 10,
+      "raw": 11,
+      "per_type": {
+        "D6": {
+          "found": 1,
+          "total": 1
+        },
+        "D3": {
+          "found": 1,
+          "total": 1
+        },
+        "D4": {
+          "found": 1,
+          "total": 1
+        },
+        "D7": {
+          "found": 1,
+          "total": 1
+        },
+        "D2": {
+          "found": 1,
+          "total": 1
+        },
+        "D1": {
+          "found": 1,
+          "total": 1
+        },
+        "D5": {
+          "found": 0,
+          "total": 1
+        },
+        "D9": {
+          "found": 1,
+          "total": 1
+        }
+      },
+      "detail": [
+        {
+          "expected": "docs/architecture.md",
+          "kind": "reference_rot",
+          "found": true,
+          "matched_by": "rot:docs/architecture.md#storage-layer"
+        },
+        {
+          "expected": "login",
+          "kind": "claim_violation",
+          "found": true,
+          "matched_by": "drift:README.md#usage::symbol:login"
+        },
+        {
+          "expected": "CACHE_TTL",
+          "kind": "claim_violation",
+          "found": true,
+          "matched_by": "drift:README.md#configuration::config_key:CACHE_TTL"
+        },
+        {
+          "expected": "docs/architecture.md#session-layer",
+          "kind": "freshness",
+          "found": true,
+          "matched_by": "fresh:docs/architecture.md#session-layer"
+        },
+        {
+          "expected": "flask",
+          "kind": "claim_violation",
+          "found": true,
+          "matched_by": "drift:README.md#installation::dependency:flask"
+        },
+        {
+          "expected": "pyyaml",
+          "kind": "claim_violation",
+          "found": true,
+          "matched_by": "drift:README.md#installation::dependency:pyyaml"
+        },
+        {
+          "expected": "image",
+          "kind": "claim_violation",
+          "found": false,
+          "matched_by": null
+        },
+        {
+          "expected": "src/legacy/importer.py",
+          "kind": "expertise_risk",
+          "found": true,
+          "matched_by": "bus:src/legacy/importer.py"
+        }
+      ]
+    },
+    {
+      "repository": "pipeline",
+      "seeded": 4,
+      "clean_sections": 1,
+      "documentation": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1": 0.8
+      },
+      "expertise": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "surfaced": 3,
+      "raw": 3,
+      "per_type": {
+        "D8": {
+          "found": 0,
+          "total": 1
+        },
+        "D6": {
+          "found": 1,
+          "total": 1
+        },
+        "D7": {
+          "found": 1,
+          "total": 1
+        },
+        "D10": {
+          "found": 1,
+          "total": 1
+        }
+      },
+      "detail": [
+        {
+          "expected": "batch",
+          "kind": "contradiction",
+          "found": false,
+          "matched_by": null
+        },
+        {
+          "expected": "docs/overview.md",
+          "kind": "reference_rot",
+          "found": true,
+          "matched_by": "rot:docs/overview.md#reference"
+        },
+        {
+          "expected": "docs/overview.md#stages",
+          "kind": "freshness",
+          "found": true,
+          "matched_by": "fresh:docs/overview.md#stages"
+        },
+        {
+          "expected": "etl/transform.py",
+          "kind": "expertise_risk",
+          "found": true,
+          "matched_by": "bus:etl/transform.py"
+        }
+      ]
+    },
+    {
+      "repository": "control",
+      "seeded": 0,
+      "clean_sections": 2,
+      "documentation": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "expertise": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "surfaced": 0,
+      "raw": 0,
+      "per_type": {},
+      "detail": []
+    }
+  ]
+}

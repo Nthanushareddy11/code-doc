@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "repository": "webhook-svc-094",
+  "positives": [
+    {
+      "defect_id": "webhook-svc-094-D6-1",
+      "type": "D6",
+      "kind": "reference_rot",
+      "category": "documentation links to a path that does not exist",
+      "subject": "docs/architecture.md",
+      "note": "links to docs/setup.md, which never existed"
+    },
+    {
+      "defect_id": "webhook-svc-094-D3-2",
+      "type": "D3",
+      "kind": "claim_violation",
+      "category": "function renamed in code, old name still documented",
+      "subject": "resolve",
+      "note": "renamed to lookup; README and architecture still say resolve()"
+    },
+    {
+      "defect_id": "webhook-svc-094-D4-3",
+      "type": "D4",
+      "kind": "claim_violation",
+      "category": "configuration key renamed, old key still documented",
+      "subject": "MAX_RETRIES",
+      "note": "replaced by RETRY_LIMIT in code and in .env.example"
+    },
+    {
+      "defect_id": "webhook-svc-094-D7-4",
+      "type": "D7",
+      "kind": "freshness",
+      "category": "code changed repeatedly after the describing section was written",
+      "subject": "docs/architecture.md#core-layer",
+      "note": "core code changed seven times after the section was written"
+    },
+    {
+      "defect_id": "webhook-svc-094-D2-5",
+      "type": "D2",
+      "kind": "claim_violation",
+      "category": "dependency major version diverged from the manifest",
+      "subject": "attrs",
+      "note": "README states attrs 23.2.0, manifest pins 22.2.0"
+    },
+    {
+      "defect_id": "webhook-svc-094-D1-6",
+      "type": "D1",
+      "kind": "claim_violation",
+      "category": "dependency removed from the manifest but still documented",
+      "subject": "sniffio",
+      "note": "README lists sniffio, removed from requirements"
+    },
+    {
+      "defect_id": "webhook-svc-094-D5-7",
+      "type": "D5",
+      "kind": "claim_violation",
+      "category": "documented command has no matching Makefile target",
+      "subject": "deploy",
+      "note": "`make deploy` has no matching Makefile target"
+    },
+    {
+      "defect_id": "webhook-svc-094-D8-8",
+      "type": "D8",
+      "kind": "contradiction",
+      "category": "two sections state incompatible values for the same fact",
+      "subject": "port",
+      "note": "README says port 9020, deploy notes say port 10030"
+    },
+    {
+      "defect_id": "webhook-svc-094-D9-9",
+      "type": "D9",
+      "kind": "expertise_risk",
+      "category": "sole author of a file is inactive",
+      "subject": "src/webhook/legacy.py",
+      "note": "sole author inactive for 350 days"
+    }
+  ],
+  "negatives": [
+    {
+      "kind": "any",
+      "subject": "docs/storage.md",
+      "note": "accurate and current; must not be flagged"
+    }
+  ]
+}

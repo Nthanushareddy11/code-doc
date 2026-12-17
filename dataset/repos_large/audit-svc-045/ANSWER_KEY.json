@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "repository": "audit-svc-045",
+  "positives": [
+    {
+      "defect_id": "audit-svc-045-D6-1",
+      "type": "D6",
+      "kind": "reference_rot",
+      "category": "documentation links to a path that does not exist",
+      "subject": "docs/architecture.md",
+      "note": "links to docs/setup.md, which never existed"
+    },
+    {
+      "defect_id": "audit-svc-045-D3-2",
+      "type": "D3",
+      "kind": "claim_violation",
+      "category": "function renamed in code, old name still documented",
+      "subject": "normalise",
+      "note": "renamed to canonicalise; README and architecture still say normalise()"
+    },
+    {
+      "defect_id": "audit-svc-045-D4-3",
+      "type": "D4",
+      "kind": "claim_violation",
+      "category": "configuration key renamed, old key still documented",
+      "subject": "SHARD_KEY",
+      "note": "replaced by PARTITION_KEY in code and in .env.example"
+    },
+    {
+      "defect_id": "audit-svc-045-D7-4",
+      "type": "D7",
+      "kind": "freshness",
+      "category": "code changed repeatedly after the describing section was written",
+      "subject": "docs/architecture.md#core-layer",
+      "note": "core code changed seven times after the section was written"
+    },
+    {
+      "defect_id": "audit-svc-045-D2-5",
+      "type": "D2",
+      "kind": "claim_violation",
+      "category": "dependency major version diverged from the manifest",
+      "subject": "sqlalchemy",
+      "note": "README states sqlalchemy 2.0.25, manifest pins 1.4.51"
+    },
+    {
+      "defect_id": "audit-svc-045-D1-6",
+      "type": "D1",
+      "kind": "claim_violation",
+      "category": "dependency removed from the manifest but still documented",
+      "subject": "pendulum",
+      "note": "README lists pendulum, removed from requirements"
+    },
+    {
+      "defect_id": "audit-svc-045-D5-7",
+      "type": "D5",
+      "kind": "claim_violation",
+      "category": "documented command has no matching Makefile target",
+      "subject": "lint",
+      "note": "`make lint` has no matching Makefile target"
+    },
+    {
+      "defect_id": "audit-svc-045-D8-8",
+      "type": "D8",
+      "kind": "contradiction",
+      "category": "two sections state incompatible values for the same fact",
+      "subject": "port",
+      "note": "README says port 8530, deploy notes say port 9540"
+    },
+    {
+      "defect_id": "audit-svc-045-D9-9",
+      "type": "D9",
+      "kind": "expertise_risk",
+      "category": "sole author of a file is inactive",
+      "subject": "src/audit/legacy.py",
+      "note": "sole author inactive for 350 days"
+    }
+  ],
+  "negatives": [
+    {
+      "kind": "any",
+      "subject": "docs/storage.md",
+      "note": "accurate and current; must not be flagged"
+    }
+  ]
+}

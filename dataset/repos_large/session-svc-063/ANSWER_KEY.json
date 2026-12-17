@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "repository": "session-svc-063",
+  "positives": [
+    {
+      "defect_id": "session-svc-063-D6-1",
+      "type": "D6",
+      "kind": "reference_rot",
+      "category": "documentation links to a path that does not exist",
+      "subject": "docs/architecture.md",
+      "note": "links to docs/setup.md, which never existed"
+    },
+    {
+      "defect_id": "session-svc-063-D3-2",
+      "type": "D3",
+      "kind": "claim_violation",
+      "category": "function renamed in code, old name still documented",
+      "subject": "login",
+      "note": "renamed to authenticate; README and architecture still say login()"
+    },
+    {
+      "defect_id": "session-svc-063-D4-3",
+      "type": "D4",
+      "kind": "claim_violation",
+      "category": "configuration key renamed, old key still documented",
+      "subject": "SHARD_KEY",
+      "note": "replaced by PARTITION_KEY in code and in .env.example"
+    },
+    {
+      "defect_id": "session-svc-063-D7-4",
+      "type": "D7",
+      "kind": "freshness",
+      "category": "code changed repeatedly after the describing section was written",
+      "subject": "docs/architecture.md#core-layer",
+      "note": "core code changed seven times after the section was written"
+    },
+    {
+      "defect_id": "session-svc-063-D2-5",
+      "type": "D2",
+      "kind": "claim_violation",
+      "category": "dependency major version diverged from the manifest",
+      "subject": "aiohttp",
+      "note": "README states aiohttp 3.9.3, manifest pins 2.3.10"
+    },
+    {
+      "defect_id": "session-svc-063-D1-6",
+      "type": "D1",
+      "kind": "claim_violation",
+      "category": "dependency removed from the manifest but still documented",
+      "subject": "brotli",
+      "note": "README lists brotli, removed from requirements"
+    },
+    {
+      "defect_id": "session-svc-063-D5-7",
+      "type": "D5",
+      "kind": "claim_violation",
+      "category": "documented command has no matching Makefile target",
+      "subject": "bundle",
+      "note": "`make bundle` has no matching Makefile target"
+    },
+    {
+      "defect_id": "session-svc-063-D8-8",
+      "type": "D8",
+      "kind": "contradiction",
+      "category": "two sections state incompatible values for the same fact",
+      "subject": "port",
+      "note": "README says port 8710, deploy notes say port 9720"
+    },
+    {
+      "defect_id": "session-svc-063-D9-9",
+      "type": "D9",
+      "kind": "expertise_risk",
+      "category": "sole author of a file is inactive",
+      "subject": "src/session/legacy.py",
+      "note": "sole author inactive for 350 days"
+    }
+  ],
+  "negatives": [
+    {
+      "kind": "any",
+      "subject": "docs/storage.md",
+      "note": "accurate and current; must not be flagged"
+    }
+  ]
+}

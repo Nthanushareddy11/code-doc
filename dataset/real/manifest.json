@@ -1,0 +1,204 @@
+{
+  "name": "KDD-Real",
+  "schema_version": "1.1",
+  "generated": "2026-08-31T08:25:25.408554+00:00",
+  "labelling": "Retrospective supervision. A maintainer's later correction supplies the label; no detector output is used at any point. A dead path reference additionally has to name a path that appears somewhere in the repository's git history, which is what separates genuine decay from illustrative example paths.",
+  "families": {
+    "R1": "dead path reference: a path named in a document, absent from the tree at that commit, present somewhere in repository history, and removed by a later documentation edit (positive)",
+    "R2": "documented dependency version disagreeing with the manifest, corrected by a later edit (positive)",
+    "R3": "WITHDRAWN: symbol-rename labelling did not reach usable precision under manual audit",
+    "N1": "reference that resolves correctly at HEAD (negative)"
+  },
+  "repositories": [
+    {
+      "repository": "aiohttp",
+      "positive": 0,
+      "negative": 112,
+      "total": 112
+    },
+    {
+      "repository": "alembic",
+      "positive": 0,
+      "negative": 5,
+      "total": 5
+    },
+    {
+      "repository": "anyio",
+      "positive": 0,
+      "negative": 24,
+      "total": 24
+    },
+    {
+      "repository": "attrs",
+      "positive": 0,
+      "negative": 6,
+      "total": 6
+    },
+    {
+      "repository": "black",
+      "positive": 2,
+      "negative": 32,
+      "total": 34
+    },
+    {
+      "repository": "celery",
+      "positive": 0,
+      "negative": 113,
+      "total": 113
+    },
+    {
+      "repository": "channels",
+      "positive": 0,
+      "negative": 2,
+      "total": 2
+    },
+    {
+      "repository": "click",
+      "positive": 1,
+      "negative": 1,
+      "total": 2
+    },
+    {
+      "repository": "datasets",
+      "positive": 0,
+      "negative": 2,
+      "total": 2
+    },
+    {
+      "repository": "flask",
+      "positive": 0,
+      "negative": 80,
+      "total": 80
+    },
+    {
+      "repository": "gunicorn",
+      "positive": 1,
+      "negative": 24,
+      "total": 25
+    },
+    {
+      "repository": "httpx",
+      "positive": 0,
+      "negative": 10,
+      "total": 10
+    },
+    {
+      "repository": "itsdangerous",
+      "positive": 0,
+      "negative": 2,
+      "total": 2
+    },
+    {
+      "repository": "jinja",
+      "positive": 0,
+      "negative": 9,
+      "total": 9
+    },
+    {
+      "repository": "marshmallow",
+      "positive": 0,
+      "negative": 1,
+      "total": 1
+    },
+    {
+      "repository": "numpydoc",
+      "positive": 0,
+      "negative": 1,
+      "total": 1
+    },
+    {
+      "repository": "pytest",
+      "positive": 0,
+      "negative": 65,
+      "total": 65
+    },
+    {
+      "repository": "requests",
+      "positive": 0,
+      "negative": 8,
+      "total": 8
+    },
+    {
+      "repository": "scrapy",
+      "positive": 0,
+      "negative": 245,
+      "total": 245
+    },
+    {
+      "repository": "sqlalchemy",
+      "positive": 0,
+      "negative": 75,
+      "total": 75
+    },
+    {
+      "repository": "starlette",
+      "positive": 0,
+      "negative": 1,
+      "total": 1
+    },
+    {
+      "repository": "tox",
+      "positive": 0,
+      "negative": 15,
+      "total": 15
+    },
+    {
+      "repository": "typer",
+      "positive": 1,
+      "negative": 193,
+      "total": 194
+    },
+    {
+      "repository": "uvicorn",
+      "positive": 0,
+      "negative": 5,
+      "total": 5
+    },
+    {
+      "repository": "werkzeug",
+      "positive": 0,
+      "negative": 15,
+      "total": 15
+    }
+  ],
+  "totals": {
+    "instances": 1051,
+    "positives": 5,
+    "negatives": 1046,
+    "repositories": 25,
+    "by_family": {
+      "N2": 696,
+      "N1": 350,
+      "R1": 5
+    }
+  },
+  "usage": {
+    "intended": "evaluation of a rule-based detector: recall on human-confirmed decay, and false-alarm rate on documentation that is correct",
+    "not_intended": "training a classifier. At 0.5% positive rate a model learns the majority class and scores 99.5% accuracy detecting nothing.",
+    "feature_columns": [
+      "repository",
+      "doc_path",
+      "subject",
+      "stale_commit"
+    ],
+    "provenance_columns_excluded_from_features": [
+      "evidence",
+      "family",
+      "fix_commit",
+      "fix_date",
+      "instance_id",
+      "label",
+      "label_source",
+      "signal"
+    ],
+    "leakage_note": "family, signal, fix_commit and evidence each determine or state the label. They are retained for audit and excluded from the feature view by dataset/load.py.",
+    "metrics": "report positive-class precision and recall with the negative-class false-positive rate. Do not report accuracy."
+  },
+  "class_balance": {
+    "instances": 1051,
+    "positive": 5,
+    "negative": 1046,
+    "positive_rate": 0.00476,
+    "note": "0.5% positive. This reflects the real base rate of broken references in well-maintained projects, not a sampling error."
+  }
+}

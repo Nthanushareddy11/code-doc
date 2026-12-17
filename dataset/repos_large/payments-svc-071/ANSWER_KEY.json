@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "repository": "payments-svc-071",
+  "positives": [
+    {
+      "defect_id": "payments-svc-071-D6-1",
+      "type": "D6",
+      "kind": "reference_rot",
+      "category": "documentation links to a path that does not exist",
+      "subject": "docs/architecture.md",
+      "note": "links to docs/setup.md, which never existed"
+    },
+    {
+      "defect_id": "payments-svc-071-D3-2",
+      "type": "D3",
+      "kind": "claim_violation",
+      "category": "function renamed in code, old name still documented",
+      "subject": "render",
+      "note": "renamed to materialise; README and architecture still say render()"
+    },
+    {
+      "defect_id": "payments-svc-071-D4-3",
+      "type": "D4",
+      "kind": "claim_violation",
+      "category": "configuration key renamed, old key still documented",
+      "subject": "LOCK_TTL",
+      "note": "replaced by LEASE_TTL in code and in .env.example"
+    },
+    {
+      "defect_id": "payments-svc-071-D7-4",
+      "type": "D7",
+      "kind": "freshness",
+      "category": "code changed repeatedly after the describing section was written",
+      "subject": "docs/architecture.md#core-layer",
+      "note": "core code changed seven times after the section was written"
+    },
+    {
+      "defect_id": "payments-svc-071-D2-5",
+      "type": "D2",
+      "kind": "claim_violation",
+      "category": "dependency major version diverged from the manifest",
+      "subject": "scrapy",
+      "note": "README states scrapy 2.11.0, manifest pins 1.8.4"
+    },
+    {
+      "defect_id": "payments-svc-071-D1-6",
+      "type": "D1",
+      "kind": "claim_violation",
+      "category": "dependency removed from the manifest but still documented",
+      "subject": "toolz",
+      "note": "README lists toolz, removed from requirements"
+    },
+    {
+      "defect_id": "payments-svc-071-D5-7",
+      "type": "D5",
+      "kind": "claim_violation",
+      "category": "documented command has no matching Makefile target",
+      "subject": "migrate",
+      "note": "`make migrate` has no matching Makefile target"
+    },
+    {
+      "defect_id": "payments-svc-071-D8-8",
+      "type": "D8",
+      "kind": "contradiction",
+      "category": "two sections state incompatible values for the same fact",
+      "subject": "port",
+      "note": "README says port 8790, deploy notes say port 9800"
+    },
+    {
+      "defect_id": "payments-svc-071-D9-9",
+      "type": "D9",
+      "kind": "expertise_risk",
+      "category": "sole author of a file is inactive",
+      "subject": "src/payments/legacy.py",
+      "note": "sole author inactive for 350 days"
+    }
+  ],
+  "negatives": [
+    {
+      "kind": "any",
+      "subject": "docs/storage.md",
+      "note": "accurate and current; must not be flagged"
+    }
+  ]
+}

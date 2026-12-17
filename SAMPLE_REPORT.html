@@ -1,0 +1,257 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Knowledge Decay Report — /private/tmp/tornado_full</title>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --ink:#16243b; --ink2:#2e4a6b; --muted:#5a6b7d; --line:#dde3ea;
+  --bg:#f6f8fa; --card:#fff; --accent:#1f3864;
+  --sig-claim_violation:#8e2626; --sig-reference_rot:#b8541a;
+  --sig-contradiction:#7a5c00; --sig-freshness:#2e4a6b;
+  --sig-expertise_risk:#0e6e64;
+}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1160px;margin:0 auto;padding:32px 24px 64px}
+header{border-bottom:2px solid var(--accent);padding-bottom:18px;margin-bottom:28px}
+h1{margin:0 0 6px;font-size:26px;color:var(--accent);letter-spacing:-.2px}
+.sub{color:var(--muted);font-size:13px}
+.sub code{background:#e9edf2;padding:1px 5px;border-radius:3px;font-size:12px}
+h2{font-size:17px;margin:34px 0 12px;color:var(--accent)}
+/* Flexbox rather than grid: the report must render identically in older
+   engines and in print-to-PDF, where grid support is unreliable. */
+.cards{display:flex;flex-wrap:wrap;margin:0 -6px}
+.card{flex:1 1 150px;min-width:150px;margin:6px;background:var(--card);
+  border:1px solid var(--line);border-radius:6px;padding:14px 16px}
+.card .n{font-size:26px;font-weight:700;color:var(--accent);line-height:1.1}
+.card .l{font-size:11px;color:var(--muted);text-transform:uppercase;
+  letter-spacing:.6px;margin-top:4px}
+table{width:100%;border-collapse:collapse;background:var(--card);
+  border:1px solid var(--line);border-radius:6px;overflow:hidden;font-size:13.5px}
+th{background:var(--accent);color:#fff;text-align:left;padding:9px 12px;
+  font-weight:600;font-size:12.5px}
+td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:#fafbfc}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px}
+.tag{display:inline-block;padding:2px 8px;border-radius:10px;color:#fff;
+  font-size:11px;font-weight:600;white-space:nowrap}
+.bar{height:9px;background:#e9edf2;border-radius:5px;overflow:hidden;min-width:70px}
+.bar>span{display:block;height:100%}
+.eff{font-size:11px;padding:2px 7px;border-radius:3px;border:1px solid var(--line);
+  color:var(--muted);white-space:nowrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:6px;
+  padding:10px 14px;margin-bottom:8px}
+summary{cursor:pointer;font-weight:600;font-size:14px;outline:none}
+details p{margin:8px 0 0;color:var(--muted);font-size:13px}
+.ev{background:#f6f8fa;border-left:3px solid var(--line);padding:7px 10px;
+  margin-top:8px;font-size:12.5px;color:var(--ink2)}
+.note{color:var(--muted);font-size:12.5px;margin-top:8px}
+footer{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);
+  color:var(--muted);font-size:12px}
+.diff{background:#0f1b2d;border-radius:6px;padding:10px 12px;margin:6px 0 4px;
+  overflow-x:auto;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;
+  line-height:1.5;color:#c7d2e0}
+.diff .h{color:#7f96b3}.diff .add{color:#7ee0a8}.diff .del{color:#f19a9a}
+.fix{background:var(--card);border:1px solid var(--line);border-radius:6px;
+  padding:12px 14px;margin-bottom:10px}
+.fix .why{color:var(--muted);font-size:12.5px;margin-top:4px}
+.pill{display:inline-block;font-size:10.5px;font-weight:700;padding:1px 7px;
+  border-radius:9px;background:#0e6e64;color:#fff;vertical-align:middle}
+@media print{body{background:#fff}.wrap{max-width:none}details{break-inside:avoid}
+  .diff{background:#f2f5f8;color:#16243b}.diff .add{color:#137a45}.diff .del{color:#a11}}
+</style></head><body><div class='wrap'>
+<header><h1>Knowledge Decay Report</h1><div class='sub'>
+Repository <code>/private/tmp/tornado_full</code> &nbsp;·&nbsp; 
+commit <code>48f6645edfd0</code> &nbsp;·&nbsp; 
+generated 2026-11-15 17:02 UTC
+</div></header>
+<div class='cards'>
+<div class="card"><div class="n">56,060</div><div class="l">lines of code</div></div>
+<div class="card"><div class="n">4602</div><div class="l">code entities</div></div>
+<div class="card"><div class="n">110</div><div class="l">doc units</div></div>
+<div class="card"><div class="n">511</div><div class="l">contributors</div></div>
+<div class="card"><div class="n">72.7%</div><div class="l">doc→code coverage</div></div>
+<div class="card"><div class="n">187</div><div class="l">raw findings</div></div>
+<div class="card"><div class="n">129</div><div class="l">surfaced</div></div>
+<div class="card"><div class="n">31.0%</div><div class="l">suppressed</div></div>
+</div>
+<h2>Detection summary</h2><table><thead><tr>
+<th>Signal</th><th class='num'>Raw</th><th class='num'>Surfaced</th><th style='width:34%'>Share of raw findings</th></tr></thead><tbody>
+<tr><td><span class="tag" style="background:var(--sig-expertise_risk)">Expertise risk</span></td><td class='num'>105</td><td class='num'>59</td><td><div class='bar'><span style='width:100.0%;background:var(--sig-expertise_risk)'></span></div></td></tr>
+<tr><td><span class="tag" style="background:var(--sig-freshness)">Freshness lag</span></td><td class='num'>70</td><td class='num'>60</td><td><div class='bar'><span style='width:66.7%;background:var(--sig-freshness)'></span></div></td></tr>
+<tr><td><span class="tag" style="background:var(--sig-claim_violation)">Claim violation</span></td><td class='num'>11</td><td class='num'>9</td><td><div class='bar'><span style='width:10.5%;background:var(--sig-claim_violation)'></span></div></td></tr>
+<tr><td><span class="tag" style="background:var(--sig-contradiction)">Contradiction</span></td><td class='num'>1</td><td class='num'>1</td><td><div class='bar'><span style='width:1.0%;background:var(--sig-contradiction)'></span></div></td></tr>
+<tr><td><strong>Total</strong></td><td class='num'><strong>187</strong></td><td class='num'><strong>129</strong></td><td></td></tr>
+</tbody></table>
+<p class='note'>Relevance filtering suppressed 31.0% of raw findings. Detection is rarely the binding constraint; relevance is.</p>
+<h2>Claim verification</h2><div class='cards'>
+<div class="card"><div class="n">147</div><div class="l">claims extracted</div></div>
+<div class="card"><div class="n">66</div><div class="l">supported</div></div>
+<div class="card"><div class="n">11</div><div class="l">violated</div></div>
+<div class="card"><div class="n">70</div><div class="l">review queue</div></div>
+<div class="card"><div class="n">52.4%</div><div class="l">resolution rate</div></div>
+<div class="card"><div class="n">14.3%</div><div class="l">violation rate</div></div>
+</div>
+<table style='margin-top:12px'><thead><tr><th>Claim type</th><th class='num'>Supported</th><th class='num'>Violated</th><th class='num'>Unresolved</th></tr></thead><tbody>
+<tr><td class='mono'>command</td><td class='num'>0</td><td class='num'>1</td><td class='num'>0</td></tr>
+<tr><td class='mono'>config_key</td><td class='num'>1</td><td class='num'>2</td><td class='num'>0</td></tr>
+<tr><td class='mono'>dependency</td><td class='num'>6</td><td class='num'>1</td><td class='num'>11</td></tr>
+<tr><td class='mono'>file_path</td><td class='num'>9</td><td class='num'>5</td><td class='num'>0</td></tr>
+<tr><td class='mono'>symbol</td><td class='num'>50</td><td class='num'>2</td><td class='num'>59</td></tr>
+</tbody></table>
+<p class='note'>Unresolved claims are routed for human review rather than scored. Absence of ground truth is not treated as evidence of drift.</p>
+<h2>Expertise risk</h2><div class='cards'>
+<div class="card"><div class="n">163</div><div class="l">files scored</div></div>
+<div class="card"><div class="n">0.933</div><div class="l">mean active bus factor</div></div>
+<div class="card"><div class="n">1.301</div><div class="l">mean active authors</div></div>
+<div class="card"><div class="n">128 (78.5%)</div><div class="l">files at risk</div></div>
+<div class="card"><div class="n">12</div><div class="l">no active contributor</div></div>
+</div>
+<h2>Ranked remediation plan</h2>
+<table><thead><tr><th class='num'>#</th><th class='num'>Score</th><th>Target</th><th>Action</th><th>Owner</th><th>Effort</th><th>Ticket</th><th>Patch</th></tr></thead><tbody>
+<tr><td class='num'>1</td><td class='num'>0.453</td><td class='mono'>CONTRIBUTING.md#testing</td><td>Correct the claim violation statement in this section to match the code.</td><td>Ben Darnell</td><td><span class='eff'>low</span></td><td class='mono'>KDD-001</td><td>—</td></tr>
+<tr><td class='num'>2</td><td class='num'>0.362</td><td class='mono'>docs/index.rst#threads-and-wsgi</td><td>Review this section against the code that changed and re-document it.</td><td>Ben Darnell</td><td><span class='eff'>medium</span></td><td class='mono'>KDD-002</td><td>—</td></tr>
+<tr><td class='num'>3</td><td class='num'>0.358</td><td class='mono'>tornado/test/httpclient_test.py</td><td>Pair a second active contributor onto this file and record a walkthrough.</td><td>Ben Darnell</td><td><span class='eff'>high</span></td><td class='mono'>KDD-003</td><td>—</td></tr>
+<tr><td class='num'>4</td><td class='num'>0.352</td><td class='mono'>maint/RELEASING.md#release-steps</td><td>Correct the claim violation statement in this section to match the code.</td><td>unassigned</td><td><span class='eff'>low</span></td><td class='mono'>KDD-004</td><td>—</td></tr>
+<tr><td class='num'>5</td><td class='num'>0.352</td><td class='mono'>maint/RELEASING.md#release-steps</td><td>Correct the claim violation statement in this section to match the code.</td><td>unassigned</td><td><span class='eff'>low</span></td><td class='mono'>KDD-005</td><td>—</td></tr>
+<tr><td class='num'>6</td><td class='num'>0.342</td><td class='mono'>docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares</td><td>Correct the claim violation statement in this section to match the code.</td><td>Ben Darnell</td><td><span class='eff'>low</span></td><td class='mono'>KDD-006</td><td>—</td></tr>
+<tr><td class='num'>7</td><td class='num'>0.342</td><td class='mono'>docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares</td><td>Correct the claim violation statement in this section to match the code.</td><td>Ben Darnell</td><td><span class='eff'>low</span></td><td class='mono'>KDD-007</td><td>—</td></tr>
+<tr><td class='num'>8</td><td class='num'>0.336</td><td class='mono'>docs/guide/templates.rst#template-syntax</td><td>Review this section against the code that changed and re-document it.</td><td>Ben Darnell</td><td><span class='eff'>medium</span></td><td class='mono'>KDD-008</td><td>—</td></tr>
+<tr><td class='num'>9</td><td class='num'>0.333</td><td class='mono'>tornado/test/auth_test.py</td><td>Pair a second active contributor onto this file and record a walkthrough.</td><td>Ben Darnell</td><td><span class='eff'>high</span></td><td class='mono'>KDD-009</td><td>—</td></tr>
+<tr><td class='num'>10</td><td class='num'>0.333</td><td class='mono'>tornado/httpclient.py</td><td>Pair a second active contributor onto this file and record a walkthrough.</td><td>Ben Darnell</td><td><span class='eff'>high</span></td><td class='mono'>KDD-010</td><td>—</td></tr>
+<tr><td class='num'>11</td><td class='num'>0.331</td><td class='mono'>docs/index.rst#installation</td><td>Review this section against the code that changed and re-document it.</td><td>Ben Darnell</td><td><span class='eff'>medium</span></td><td class='mono'>KDD-011</td><td>—</td></tr>
+<tr><td class='num'>12</td><td class='num'>0.331</td><td class='mono'>tornado/test/websocket_test.py</td><td>Pair a second active contributor onto this file and record a walkthrough.</td><td>Ben Darnell</td><td><span class='eff'>high</span></td><td class='mono'>KDD-012</td><td>—</td></tr>
+<tr><td class='num'>13</td><td class='num'>0.330</td><td class='mono'>docs/guide/running.rst#debug-mode-and-automatic-reloading</td><td>Review this section against the code that changed and re-document it.</td><td>Ben Darnell</td><td><span class='eff'>medium</span></td><td class='mono'>KDD-013</td><td>—</td></tr>
+<tr><td class='num'>14</td><td class='num'>0.328</td><td class='mono'>tornado/httpserver.py</td><td>Pair a second active contributor onto this file and record a walkthrough.</td><td>Ben Darnell</td><td><span class='eff'>high</span></td><td class='mono'>KDD-014</td><td>—</td></tr>
+<tr><td class='num'>15</td><td class='num'>0.318</td><td class='mono'>tornado/netutil.py</td><td>Pair a second active contributor onto this file and record a walkthrough.</td><td>Ben Darnell</td><td><span class='eff'>high</span></td><td class='mono'>KDD-015</td><td>—</td></tr>
+<tr><td class='num'>16</td><td class='num'>0.318</td><td class='mono'>docs/guide/templates.rst#internationalization</td><td>Review this section against the code that changed and re-document it.</td><td>Ben Darnell</td><td><span class='eff'>medium</span></td><td class='mono'>KDD-016</td><td>—</td></tr>
+<tr><td class='num'>17</td><td class='num'>0.315</td><td class='mono'>tornado/auth.py</td><td>Pair a second active contributor onto this file and record a walkthrough.</td><td>Ben Darnell</td><td><span class='eff'>high</span></td><td class='mono'>KDD-017</td><td>—</td></tr>
+<tr><td class='num'>18</td><td class='num'>0.314</td><td class='mono'>tornado/__init__.py</td><td>Pair a second active contributor onto this file and record a walkthrough.</td><td>Ben Darnell</td><td><span class='eff'>high</span></td><td class='mono'>KDD-018</td><td>—</td></tr>
+<tr><td class='num'>19</td><td class='num'>0.313</td><td class='mono'>tornado/test/runtests.py</td><td>Pair a second active contributor onto this file and record a walkthrough.</td><td>Ben Darnell</td><td><span class='eff'>high</span></td><td class='mono'>KDD-019</td><td>—</td></tr>
+<tr><td class='num'>20</td><td class='num'>0.310</td><td class='mono'>docs/gen.rst#tornadogen-generator-based-coroutines</td><td>Review this section against the code that changed and re-document it.</td><td>Ben Darnell</td><td><span class='eff'>medium</span></td><td class='mono'>KDD-020</td><td>—</td></tr>
+</tbody></table>
+<h2>Remediation output</h2><div class='cards'>
+<div class="card"><div class="n">20</div><div class="l">tickets generated</div></div>
+<div class="card"><div class="n">5</div><div class="l">fixes drafted</div></div>
+<div class="card"><div class="n">0</div><div class="l">applyable patches</div></div>
+<div class="card"><div class="n">5</div><div class="l">review suggestions</div></div>
+<div class="card"><div class="n">0.0%</div><div class="l">auto-fixable rate</div></div>
+</div>
+<h2>Generated tickets</h2>
+<table><thead><tr><th>ID</th><th class='num'>Priority</th><th>Title</th><th>Owner</th><th>Effort</th><th>Patch</th></tr></thead><tbody>
+<tr><td class='mono'>KDD-001</td><td class='num'>1</td><td>[claim_violation] &#x27;Testing&#x27; in CONTRIBUTING.md makes a file_path claim about…</td><td>Ben Darnell</td><td><span class='eff'>low</span></td><td>—</td></tr>
+<tr><td class='mono'>KDD-002</td><td class='num'>2</td><td>[freshness] &#x27;Threads and WSGI&#x27; in docs/index.rst has not been updated for 427 days after…</td><td>Ben Darnell</td><td><span class='eff'>medium</span></td><td>—</td></tr>
+<tr><td class='mono'>KDD-003</td><td class='num'>3</td><td>[expertise_risk] tornado/test/httpclient_test.py: one active contributor remains of 26 in the…</td><td>Ben Darnell</td><td><span class='eff'>high</span></td><td>—</td></tr>
+<tr><td class='mono'>KDD-004</td><td class='num'>4</td><td>[claim_violation] &#x27;Release steps&#x27; in maint/RELEASING.md makes a file_path claim about…</td><td>unassigned</td><td><span class='eff'>low</span></td><td>—</td></tr>
+<tr><td class='mono'>KDD-005</td><td class='num'>5</td><td>[claim_violation] &#x27;Release steps&#x27; in maint/RELEASING.md makes a file_path claim about…</td><td>unassigned</td><td><span class='eff'>low</span></td><td>—</td></tr>
+<tr><td class='mono'>KDD-006</td><td class='num'>6</td><td>[claim_violation] &#x27;``tornado.platform.caresresolver`` --- Asynchronous DNS Resolver using C-Ares&#x27;…</td><td>Ben Darnell</td><td><span class='eff'>low</span></td><td>—</td></tr>
+<tr><td class='mono'>KDD-007</td><td class='num'>7</td><td>[claim_violation] &#x27;``tornado.platform.caresresolver`` --- Asynchronous DNS Resolver using C-Ares&#x27;…</td><td>Ben Darnell</td><td><span class='eff'>low</span></td><td>—</td></tr>
+<tr><td class='mono'>KDD-008</td><td class='num'>8</td><td>[freshness] &#x27;Template syntax&#x27; in docs/guide/templates.rst has not been updated for 525 days…</td><td>Ben Darnell</td><td><span class='eff'>medium</span></td><td>—</td></tr>
+<tr><td class='mono'>KDD-009</td><td class='num'>9</td><td>[expertise_risk] tornado/test/auth_test.py: one active contributor remains of 7 in the file…</td><td>Ben Darnell</td><td><span class='eff'>high</span></td><td>—</td></tr>
+<tr><td class='mono'>KDD-010</td><td class='num'>10</td><td>[expertise_risk] tornado/httpclient.py: one active contributor remains of 40 in the file history…</td><td>Ben Darnell</td><td><span class='eff'>high</span></td><td>—</td></tr>
+<tr><td class='mono'>KDD-011</td><td class='num'>11</td><td>[freshness] &#x27;Installation&#x27; in docs/index.rst has not been updated for 414 days after the…</td><td>Ben Darnell</td><td><span class='eff'>medium</span></td><td>—</td></tr>
+<tr><td class='mono'>KDD-012</td><td class='num'>12</td><td>[expertise_risk] tornado/test/websocket_test.py: one active contributor remains of 15 in the…</td><td>Ben Darnell</td><td><span class='eff'>high</span></td><td>—</td></tr>
+<tr><td class='mono'>KDD-013</td><td class='num'>13</td><td>[freshness] &#x27;Debug mode and automatic reloading&#x27; in docs/guide/running.rst has not been…</td><td>Ben Darnell</td><td><span class='eff'>medium</span></td><td>—</td></tr>
+<tr><td class='mono'>KDD-014</td><td class='num'>14</td><td>[expertise_risk] tornado/httpserver.py: one active contributor remains of 38 in the file history…</td><td>Ben Darnell</td><td><span class='eff'>high</span></td><td>—</td></tr>
+<tr><td class='mono'>KDD-015</td><td class='num'>15</td><td>[expertise_risk] tornado/netutil.py: one active contributor remains of 35 in the file history…</td><td>Ben Darnell</td><td><span class='eff'>high</span></td><td>—</td></tr>
+<tr><td class='mono'>KDD-016</td><td class='num'>16</td><td>[freshness] &#x27;Internationalization&#x27; in docs/guide/templates.rst has not been updated for 544…</td><td>Ben Darnell</td><td><span class='eff'>medium</span></td><td>—</td></tr>
+<tr><td class='mono'>KDD-017</td><td class='num'>17</td><td>[expertise_risk] tornado/auth.py: one active contributor remains of 37 in the file history…</td><td>Ben Darnell</td><td><span class='eff'>high</span></td><td>—</td></tr>
+<tr><td class='mono'>KDD-018</td><td class='num'>18</td><td>[expertise_risk] tornado/__init__.py: one active contributor remains of 5 in the file history…</td><td>Ben Darnell</td><td><span class='eff'>high</span></td><td>—</td></tr>
+<tr><td class='mono'>KDD-019</td><td class='num'>19</td><td>[expertise_risk] tornado/test/runtests.py: one active contributor remains of 13 in the file…</td><td>Ben Darnell</td><td><span class='eff'>high</span></td><td>—</td></tr>
+<tr><td class='mono'>KDD-020</td><td class='num'>20</td><td>[freshness] &#x27;``tornado.gen`` --- Generator-based coroutines&#x27; in docs/gen.rst has not been…</td><td>Ben Darnell</td><td><span class='eff'>medium</span></td><td>—</td></tr>
+</tbody></table>
+<h2>Findings in detail</h2>
+<details><summary><span class="tag" style="background:var(--sig-claim_violation)">Claim violation</span> &nbsp; <span class='mono'>0.453</span> &nbsp; &#x27;Testing&#x27; in CONTRIBUTING.md makes a file_path claim about &#x27;tornado/test/api.txt&#x27; that the code contradicts</summary>
+<p>Subject <code>CONTRIBUTING.md#testing</code><br>severity 0.70 × confidence 0.95 × criticality 0.68 = <strong>0.453</strong></p>
+<div class='ev'>referenced path &#x27;tornado/test/api.txt&#x27; does not exist in the current tree</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-freshness)">Freshness lag</span> &nbsp; <span class='mono'>0.362</span> &nbsp; &#x27;Threads and WSGI&#x27; in docs/index.rst has not been updated for 427 days after the code it describes changed</summary>
+<p>Subject <code>docs/index.rst#threads-and-wsgi</code><br>severity 1.00 × confidence 0.90 × criticality 0.73 = <strong>0.362</strong></p>
+<div class='ev'>doc last modified 2025-08-20, tornado/wsgi.py last modified 2026-10-21</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-expertise_risk)">Expertise risk</span> &nbsp; <span class='mono'>0.358</span> &nbsp; tornado/test/httpclient_test.py: one active contributor remains of 26 in the file history (active bus factor 1)</summary>
+<p>Subject <code>tornado/test/httpclient_test.py</code><br>severity 0.75 × confidence 0.70 × criticality 0.91 = <strong>0.358</strong></p>
+<div class='ev'>26 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-claim_violation)">Claim violation</span> &nbsp; <span class='mono'>0.352</span> &nbsp; &#x27;Release steps&#x27; in maint/RELEASING.md makes a file_path claim about &#x27;docs/releases/vX.Y.Z.rst&#x27; that the code contradicts</summary>
+<p>Subject <code>maint/RELEASING.md#release-steps</code><br>severity 0.70 × confidence 0.95 × criticality 0.53 = <strong>0.352</strong></p>
+<div class='ev'>referenced path &#x27;docs/releases/vX.Y.Z.rst&#x27; does not exist in the current tree</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-claim_violation)">Claim violation</span> &nbsp; <span class='mono'>0.352</span> &nbsp; &#x27;Release steps&#x27; in maint/RELEASING.md makes a file_path claim about &#x27;docs/releases.rst&#x27; that the code contradicts</summary>
+<p>Subject <code>maint/RELEASING.md#release-steps</code><br>severity 0.70 × confidence 0.95 × criticality 0.53 = <strong>0.352</strong></p>
+<div class='ev'>referenced path &#x27;docs/releases.rst&#x27; does not exist in the current tree</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-claim_violation)">Claim violation</span> &nbsp; <span class='mono'>0.342</span> &nbsp; &#x27;``tornado.platform.caresresolver`` --- Asynchronous DNS Resolver using C-Ares&#x27; in docs/caresresolver.rst makes a config_key claim about &#x27;AF_UNSPEC&#x27; that the code contradicts</summary>
+<p>Subject <code>docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares</code><br>severity 0.75 × confidence 0.80 × criticality 0.57 = <strong>0.342</strong></p>
+<div class='ev'>documented configuration key &#x27;AF_UNSPEC&#x27; is declared in no configuration file and is read nowhere in the code</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-claim_violation)">Claim violation</span> &nbsp; <span class='mono'>0.342</span> &nbsp; &#x27;``tornado.platform.caresresolver`` --- Asynchronous DNS Resolver using C-Ares&#x27; in docs/caresresolver.rst makes a config_key claim about &#x27;AF_INET&#x27; that the code contradicts</summary>
+<p>Subject <code>docs/caresresolver.rst#tornadoplatformcaresresolver-asynchronous-dns-resolver-using-c-ares</code><br>severity 0.75 × confidence 0.80 × criticality 0.57 = <strong>0.342</strong></p>
+<div class='ev'>documented configuration key &#x27;AF_INET&#x27; is declared in no configuration file and is read nowhere in the code</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-freshness)">Freshness lag</span> &nbsp; <span class='mono'>0.336</span> &nbsp; &#x27;Template syntax&#x27; in docs/guide/templates.rst has not been updated for 525 days after the code it describes changed</summary>
+<p>Subject <code>docs/guide/templates.rst#template-syntax</code><br>severity 1.00 × confidence 0.90 × criticality 0.68 = <strong>0.336</strong></p>
+<div class='ev'>doc last modified 2025-04-24, tornado/routing.py::ReversibleRouter.reverse_url last modified 2026-10-01</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-expertise_risk)">Expertise risk</span> &nbsp; <span class='mono'>0.333</span> &nbsp; tornado/test/auth_test.py: one active contributor remains of 7 in the file history (active bus factor 1)</summary>
+<p>Subject <code>tornado/test/auth_test.py</code><br>severity 0.75 × confidence 0.70 × criticality 0.85 = <strong>0.333</strong></p>
+<div class='ev'>7 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-expertise_risk)">Expertise risk</span> &nbsp; <span class='mono'>0.333</span> &nbsp; tornado/httpclient.py: one active contributor remains of 40 in the file history (active bus factor 1)</summary>
+<p>Subject <code>tornado/httpclient.py</code><br>severity 0.75 × confidence 0.70 × criticality 0.84 = <strong>0.333</strong></p>
+<div class='ev'>40 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-freshness)">Freshness lag</span> &nbsp; <span class='mono'>0.331</span> &nbsp; &#x27;Installation&#x27; in docs/index.rst has not been updated for 414 days after the code it describes changed</summary>
+<p>Subject <code>docs/index.rst#installation</code><br>severity 1.00 × confidence 0.85 × criticality 0.71 = <strong>0.331</strong></p>
+<div class='ev'>doc last modified 2025-08-20, tornado/curl_httpclient.py last modified 2026-10-09</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-expertise_risk)">Expertise risk</span> &nbsp; <span class='mono'>0.331</span> &nbsp; tornado/test/websocket_test.py: one active contributor remains of 15 in the file history (active bus factor 1)</summary>
+<p>Subject <code>tornado/test/websocket_test.py</code><br>severity 0.75 × confidence 0.70 × criticality 0.84 = <strong>0.331</strong></p>
+<div class='ev'>15 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-freshness)">Freshness lag</span> &nbsp; <span class='mono'>0.330</span> &nbsp; &#x27;Debug mode and automatic reloading&#x27; in docs/guide/running.rst has not been updated for 868 days after the code it describes changed</summary>
+<p>Subject <code>docs/guide/running.rst#debug-mode-and-automatic-reloading</code><br>severity 1.00 × confidence 0.90 × criticality 0.67 = <strong>0.330</strong></p>
+<div class='ev'>doc last modified 2024-06-11, tornado/autoreload.py last modified 2026-10-28</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-expertise_risk)">Expertise risk</span> &nbsp; <span class='mono'>0.328</span> &nbsp; tornado/httpserver.py: one active contributor remains of 38 in the file history (active bus factor 1)</summary>
+<p>Subject <code>tornado/httpserver.py</code><br>severity 0.75 × confidence 0.70 × criticality 0.83 = <strong>0.328</strong></p>
+<div class='ev'>38 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-expertise_risk)">Expertise risk</span> &nbsp; <span class='mono'>0.318</span> &nbsp; tornado/netutil.py: one active contributor remains of 35 in the file history (active bus factor 1)</summary>
+<p>Subject <code>tornado/netutil.py</code><br>severity 0.75 × confidence 0.70 × criticality 0.81 = <strong>0.318</strong></p>
+<div class='ev'>35 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-freshness)">Freshness lag</span> &nbsp; <span class='mono'>0.318</span> &nbsp; &#x27;Internationalization&#x27; in docs/guide/templates.rst has not been updated for 544 days after the code it describes changed</summary>
+<p>Subject <code>docs/guide/templates.rst#internationalization</code><br>severity 1.00 × confidence 0.90 × criticality 0.64 = <strong>0.318</strong></p>
+<div class='ev'>doc last modified 2025-04-24, tornado/test/web_test.py::SetLazyPropertiesTest.Handler.get_user_locale last modified 2026-10-20</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-expertise_risk)">Expertise risk</span> &nbsp; <span class='mono'>0.315</span> &nbsp; tornado/auth.py: one active contributor remains of 37 in the file history (active bus factor 1)</summary>
+<p>Subject <code>tornado/auth.py</code><br>severity 0.75 × confidence 0.70 × criticality 0.80 = <strong>0.315</strong></p>
+<div class='ev'>37 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-expertise_risk)">Expertise risk</span> &nbsp; <span class='mono'>0.314</span> &nbsp; tornado/__init__.py: one active contributor remains of 5 in the file history (active bus factor 1)</summary>
+<p>Subject <code>tornado/__init__.py</code><br>severity 0.75 × confidence 0.70 × criticality 0.80 = <strong>0.314</strong></p>
+<div class='ev'>5 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-expertise_risk)">Expertise risk</span> &nbsp; <span class='mono'>0.313</span> &nbsp; tornado/test/runtests.py: one active contributor remains of 13 in the file history (active bus factor 1)</summary>
+<p>Subject <code>tornado/test/runtests.py</code><br>severity 0.75 × confidence 0.70 × criticality 0.79 = <strong>0.313</strong></p>
+<div class='ev'>13 contributor(s) in history, 1 active in the last 180 days; primary: Ben Darnell</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-freshness)">Freshness lag</span> &nbsp; <span class='mono'>0.310</span> &nbsp; &#x27;``tornado.gen`` --- Generator-based coroutines&#x27; in docs/gen.rst has not been updated for 2752 days after the code it describes changed</summary>
+<p>Subject <code>docs/gen.rst#tornadogen-generator-based-coroutines</code><br>severity 1.00 × confidence 0.85 × criticality 0.66 = <strong>0.310</strong></p>
+<div class='ev'>doc last modified 2018-12-30, tornado/gen.py last modified 2026-07-13</div>
+</details>
+<h2>Performance</h2><table><thead><tr><th>Stage</th><th class='num'>Seconds</th></tr></thead><tbody>
+<tr><td>load</td><td class='num'>0.19</td></tr>
+<tr><td>parse</td><td class='num'>0.634</td></tr>
+<tr><td>graph</td><td class='num'>0.124</td></tr>
+<tr><td>staleness</td><td class='num'>0.008</td></tr>
+<tr><td>drift</td><td class='num'>0.012</td></tr>
+<tr><td>expertise</td><td class='num'>0.003</td></tr>
+<tr><td>fusion</td><td class='num'>0.186</td></tr>
+<tr><td>total</td><td class='num'>1.157</td></tr>
+</tbody></table>
+<p class='note'>Throughput: 0.0034 minutes per 10,000 lines of code.</p>
+<footer>Cross-Team Knowledge Decay Detector · generated offline, no external assets</footer>
+</div></body></html>

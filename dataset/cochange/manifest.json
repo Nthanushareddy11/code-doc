@@ -1,0 +1,136 @@
+{
+  "name": "KDD-CoChange",
+  "schema_version": "1.0",
+  "generated": "2026-09-01T09:50:56.103637+00:00",
+  "protocol": "Adapted from Liu et al., 'Just-In-Time Obsolete Comment Detection and Update', IEEE TSE 49(1), 2023. Their rule labels a (code change, comment) pair positive when the comment was changed in the same commit. This dataset lifts that rule from method comments to repository documentation: a (code change, documentation file) pair is positive when the documentation was changed in the same commit.",
+  "known_limitations": {
+    "noisy_negatives": "Some negatives are documentation that should have been updated and was not. Liu et al. report the same limitation and treat it as minimal, citing Fluri et al. that over 97% of comment changes occur in the same revision as the code.",
+    "class_imbalance": "CUP2 reports roughly 1:38. Their Section 8.2 shows balanced training, balanced batch sampling and focal loss all failed to improve F1 over the raw distribution.",
+    "link_map_at_head": "Documentation-to-code references are extracted once at HEAD and applied across history, so links created or removed mid-history are approximated."
+  },
+  "repositories": [
+    {
+      "repository": "alembic",
+      "positive": 154,
+      "negative": 2373,
+      "total": 2527
+    },
+    {
+      "repository": "attrs",
+      "positive": 122,
+      "negative": 921,
+      "total": 1043
+    },
+    {
+      "repository": "black",
+      "positive": 33,
+      "negative": 559,
+      "total": 592
+    },
+    {
+      "repository": "celery",
+      "positive": 438,
+      "negative": 578,
+      "total": 1016
+    },
+    {
+      "repository": "click",
+      "positive": 42,
+      "negative": 2823,
+      "total": 2865
+    },
+    {
+      "repository": "flask",
+      "positive": 131,
+      "negative": 3719,
+      "total": 3850
+    },
+    {
+      "repository": "gunicorn",
+      "positive": 45,
+      "negative": 1369,
+      "total": 1414
+    },
+    {
+      "repository": "httpx",
+      "positive": 63,
+      "negative": 3880,
+      "total": 3943
+    },
+    {
+      "repository": "itsdangerous",
+      "positive": 11,
+      "negative": 168,
+      "total": 179
+    },
+    {
+      "repository": "jinja",
+      "positive": 44,
+      "negative": 824,
+      "total": 868
+    },
+    {
+      "repository": "marshmallow",
+      "positive": 40,
+      "negative": 1472,
+      "total": 1512
+    },
+    {
+      "repository": "pydantic",
+      "positive": 441,
+      "negative": 1218,
+      "total": 1659
+    },
+    {
+      "repository": "requests",
+      "positive": 1,
+      "negative": 206,
+      "total": 207
+    },
+    {
+      "repository": "starlette",
+      "positive": 107,
+      "negative": 1298,
+      "total": 1405
+    },
+    {
+      "repository": "typer",
+      "positive": 283,
+      "negative": 2447,
+      "total": 2730
+    },
+    {
+      "repository": "uvicorn",
+      "positive": 42,
+      "negative": 733,
+      "total": 775
+    },
+    {
+      "repository": "werkzeug",
+      "positive": 27,
+      "negative": 1446,
+      "total": 1473
+    }
+  ],
+  "totals": {
+    "instances": 28058,
+    "positive": 2024,
+    "negative": 26034,
+    "positive_rate": 0.0721,
+    "repositories": 17
+  },
+  "feature_columns": [
+    "repository",
+    "commit",
+    "commit_date",
+    "doc_path",
+    "code_path",
+    "link_evidence",
+    "code_files_changed"
+  ],
+  "leaky_columns_excluded_from_features": [
+    "doc_changed_in_commit",
+    "instance_id",
+    "label"
+  ]
+}

@@ -1,0 +1,9 @@
+--- a/README.md
++++ b/README.md
+@@ -3,5 +3,5 @@
+ ## Installation
+ 
+-The service requires flask 3.0 and pyyaml. Run `pip install requests` to add
++The service requires flask 2.2.5 and pyyaml. Run `pip install requests` to add
+ the HTTP client.
+ 

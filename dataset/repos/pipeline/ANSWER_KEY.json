@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "repository": "pipeline",
+  "positives": [
+    {
+      "defect_id": "pipeline-D8-1",
+      "type": "D8",
+      "kind": "contradiction",
+      "category": "two sections state incompatible values for the same fact",
+      "subject": "batch",
+      "note": "README says the default batch size is 1000, tuning says 5000"
+    },
+    {
+      "defect_id": "pipeline-D6-2",
+      "type": "D6",
+      "kind": "reference_rot",
+      "category": "documentation links to a path that does not exist",
+      "subject": "docs/overview.md",
+      "note": "links to docs/schema.md, which does not exist"
+    },
+    {
+      "defect_id": "pipeline-D7-3",
+      "type": "D7",
+      "kind": "freshness",
+      "category": "code changed repeatedly after the describing section was written",
+      "subject": "docs/overview.md#stages",
+      "note": "transform code changed repeatedly after the section was written"
+    },
+    {
+      "defect_id": "pipeline-D10-4",
+      "type": "D10",
+      "kind": "expertise_risk",
+      "category": "knowledge concentrated in one active contributor",
+      "subject": "etl/transform.py",
+      "note": "all knowledge concentrated in one contributor"
+    }
+  ],
+  "negatives": [
+    {
+      "kind": "any",
+      "subject": "docs/ops.md",
+      "note": "accurate and current; must not be flagged"
+    }
+  ]
+}

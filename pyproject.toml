@@ -1,0 +1,13 @@
+[project]
+name = "kdd"
+version = "0.5.0"
+description = "Cross-Team Knowledge Decay Detector"
+requires-python = ">=3.9"
+dependencies = ["networkx>=3.0"]
+
+[project.scripts]
+kdd = "kdd.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

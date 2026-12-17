@@ -1,0 +1,167 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Knowledge Decay Report — /home/claude/kdd-project/dataset/repos/webservice</title>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --ink:#16243b; --ink2:#2e4a6b; --muted:#5a6b7d; --line:#dde3ea;
+  --bg:#f6f8fa; --card:#fff; --accent:#1f3864;
+  --sig-claim_violation:#8e2626; --sig-reference_rot:#b8541a;
+  --sig-contradiction:#7a5c00; --sig-freshness:#2e4a6b;
+  --sig-expertise_risk:#0e6e64;
+}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1160px;margin:0 auto;padding:32px 24px 64px}
+header{border-bottom:2px solid var(--accent);padding-bottom:18px;margin-bottom:28px}
+h1{margin:0 0 6px;font-size:26px;color:var(--accent);letter-spacing:-.2px}
+.sub{color:var(--muted);font-size:13px}
+.sub code{background:#e9edf2;padding:1px 5px;border-radius:3px;font-size:12px}
+h2{font-size:17px;margin:34px 0 12px;color:var(--accent)}
+/* Flexbox rather than grid: the report must render identically in older
+   engines and in print-to-PDF, where grid support is unreliable. */
+.cards{display:flex;flex-wrap:wrap;margin:0 -6px}
+.card{flex:1 1 150px;min-width:150px;margin:6px;background:var(--card);
+  border:1px solid var(--line);border-radius:6px;padding:14px 16px}
+.card .n{font-size:26px;font-weight:700;color:var(--accent);line-height:1.1}
+.card .l{font-size:11px;color:var(--muted);text-transform:uppercase;
+  letter-spacing:.6px;margin-top:4px}
+table{width:100%;border-collapse:collapse;background:var(--card);
+  border:1px solid var(--line);border-radius:6px;overflow:hidden;font-size:13.5px}
+th{background:var(--accent);color:#fff;text-align:left;padding:9px 12px;
+  font-weight:600;font-size:12.5px}
+td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:#fafbfc}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px}
+.tag{display:inline-block;padding:2px 8px;border-radius:10px;color:#fff;
+  font-size:11px;font-weight:600;white-space:nowrap}
+.bar{height:9px;background:#e9edf2;border-radius:5px;overflow:hidden;min-width:70px}
+.bar>span{display:block;height:100%}
+.eff{font-size:11px;padding:2px 7px;border-radius:3px;border:1px solid var(--line);
+  color:var(--muted);white-space:nowrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:6px;
+  padding:10px 14px;margin-bottom:8px}
+summary{cursor:pointer;font-weight:600;font-size:14px;outline:none}
+details p{margin:8px 0 0;color:var(--muted);font-size:13px}
+.ev{background:#f6f8fa;border-left:3px solid var(--line);padding:7px 10px;
+  margin-top:8px;font-size:12.5px;color:var(--ink2)}
+.note{color:var(--muted);font-size:12.5px;margin-top:8px}
+footer{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);
+  color:var(--muted);font-size:12px}
+@media print{body{background:#fff}.wrap{max-width:none}details{break-inside:avoid}}
+</style></head><body><div class='wrap'>
+<header><h1>Knowledge Decay Report</h1><div class='sub'>
+Repository <code>/home/claude/kdd-project/dataset/repos/webservice</code> &nbsp;·&nbsp; 
+commit <code>7b1b5c27caef</code> &nbsp;·&nbsp; 
+generated 2026-08-31 07:22 UTC
+</div></header>
+<div class='cards'>
+<div class="card"><div class="n">42</div><div class="l">lines of code</div></div>
+<div class="card"><div class="n">12</div><div class="l">code entities</div></div>
+<div class="card"><div class="n">12</div><div class="l">doc units</div></div>
+<div class="card"><div class="n">3</div><div class="l">contributors</div></div>
+<div class="card"><div class="n">41.7%</div><div class="l">doc→code coverage</div></div>
+<div class="card"><div class="n">11</div><div class="l">raw findings</div></div>
+<div class="card"><div class="n">10</div><div class="l">surfaced</div></div>
+<div class="card"><div class="n">9.1%</div><div class="l">suppressed</div></div>
+</div>
+<h2>Detection summary</h2><table><thead><tr>
+<th>Signal</th><th class='num'>Raw</th><th class='num'>Surfaced</th><th style='width:34%'>Share of raw findings</th></tr></thead><tbody>
+<tr><td><span class="tag" style="background:var(--sig-claim_violation)">Claim violation</span></td><td class='num'>6</td><td class='num'>5</td><td><div class='bar'><span style='width:100.0%;background:var(--sig-claim_violation)'></span></div></td></tr>
+<tr><td><span class="tag" style="background:var(--sig-freshness)">Freshness lag</span></td><td class='num'>3</td><td class='num'>3</td><td><div class='bar'><span style='width:50.0%;background:var(--sig-freshness)'></span></div></td></tr>
+<tr><td><span class="tag" style="background:var(--sig-reference_rot)">Reference rot</span></td><td class='num'>1</td><td class='num'>1</td><td><div class='bar'><span style='width:16.7%;background:var(--sig-reference_rot)'></span></div></td></tr>
+<tr><td><span class="tag" style="background:var(--sig-expertise_risk)">Expertise risk</span></td><td class='num'>1</td><td class='num'>1</td><td><div class='bar'><span style='width:16.7%;background:var(--sig-expertise_risk)'></span></div></td></tr>
+<tr><td><strong>Total</strong></td><td class='num'><strong>11</strong></td><td class='num'><strong>10</strong></td><td></td></tr>
+</tbody></table>
+<p class='note'>Relevance filtering suppressed 9.1% of raw findings. Detection is rarely the binding constraint; relevance is.</p>
+<h2>Claim verification</h2><div class='cards'>
+<div class="card"><div class="n">19</div><div class="l">claims extracted</div></div>
+<div class="card"><div class="n">13</div><div class="l">supported</div></div>
+<div class="card"><div class="n">6</div><div class="l">violated</div></div>
+<div class="card"><div class="n">0</div><div class="l">review queue</div></div>
+<div class="card"><div class="n">100.0%</div><div class="l">resolution rate</div></div>
+<div class="card"><div class="n">31.6%</div><div class="l">violation rate</div></div>
+</div>
+<table style='margin-top:12px'><thead><tr><th>Claim type</th><th class='num'>Supported</th><th class='num'>Violated</th><th class='num'>Unresolved</th></tr></thead><tbody>
+<tr><td class='mono'>command</td><td class='num'>2</td><td class='num'>1</td><td class='num'>0</td></tr>
+<tr><td class='mono'>config_key</td><td class='num'>2</td><td class='num'>1</td><td class='num'>0</td></tr>
+<tr><td class='mono'>dependency</td><td class='num'>1</td><td class='num'>2</td><td class='num'>0</td></tr>
+<tr><td class='mono'>file_path</td><td class='num'>5</td><td class='num'>0</td><td class='num'>0</td></tr>
+<tr><td class='mono'>symbol</td><td class='num'>3</td><td class='num'>2</td><td class='num'>0</td></tr>
+</tbody></table>
+<p class='note'>Unresolved claims are routed for human review rather than scored. Absence of ground truth is not treated as evidence of drift.</p>
+<h2>Expertise risk</h2><div class='cards'>
+<div class="card"><div class="n">8</div><div class="l">files scored</div></div>
+<div class="card"><div class="n">0.875</div><div class="l">mean active bus factor</div></div>
+<div class="card"><div class="n">1.125</div><div class="l">mean active authors</div></div>
+<div class="card"><div class="n">6 (75.0%)</div><div class="l">files at risk</div></div>
+<div class="card"><div class="n">1</div><div class="l">no active contributor</div></div>
+</div>
+<h2>Ranked remediation plan</h2>
+<table><thead><tr><th class='num'>#</th><th class='num'>Score</th><th>Target</th><th>Action</th><th>Owner</th><th>Effort</th></tr></thead><tbody>
+<tr><td class='num'>1</td><td class='num'>0.403</td><td class='mono'>docs/architecture.md#overview</td><td>Review this section against the code that changed and re-document it.</td><td>Asha Rao</td><td><span class='eff'>medium</span></td></tr>
+<tr><td class='num'>2</td><td class='num'>0.356</td><td class='mono'>README.md#usage</td><td>Review this section against the code that changed and re-document it.</td><td>Asha Rao</td><td><span class='eff'>medium</span></td></tr>
+<tr><td class='num'>3</td><td class='num'>0.252</td><td class='mono'>README.md#usage</td><td>Correct the claim violation statement in this section to match the code.</td><td>Asha Rao</td><td><span class='eff'>low</span></td></tr>
+<tr><td class='num'>4</td><td class='num'>0.231</td><td class='mono'>src/legacy/importer.py</td><td>Pair a second active contributor onto this file and record a walkthrough.</td><td>unassigned</td><td><span class='eff'>high</span></td></tr>
+<tr><td class='num'>5</td><td class='num'>0.097</td><td class='mono'>docs/architecture.md#session-layer</td><td>Review this section against the code that changed and re-document it.</td><td>Asha Rao</td><td><span class='eff'>medium</span></td></tr>
+<tr><td class='num'>6</td><td class='num'>0.096</td><td class='mono'>docs/architecture.md#storage-layer</td><td>Update or remove the dead references in this section.</td><td>Asha Rao</td><td><span class='eff'>low</span></td></tr>
+<tr><td class='num'>7</td><td class='num'>0.077</td><td class='mono'>docs/architecture.md#session-layer</td><td>Correct the claim violation statement in this section to match the code.</td><td>Asha Rao</td><td><span class='eff'>low</span></td></tr>
+<tr><td class='num'>8</td><td class='num'>0.070</td><td class='mono'>README.md#installation</td><td>Correct the claim violation statement in this section to match the code.</td><td>Asha Rao</td><td><span class='eff'>low</span></td></tr>
+<tr><td class='num'>9</td><td class='num'>0.070</td><td class='mono'>README.md#installation</td><td>Correct the claim violation statement in this section to match the code.</td><td>Asha Rao</td><td><span class='eff'>low</span></td></tr>
+<tr><td class='num'>10</td><td class='num'>0.066</td><td class='mono'>README.md#configuration</td><td>Correct the claim violation statement in this section to match the code.</td><td>Asha Rao</td><td><span class='eff'>low</span></td></tr>
+</tbody></table>
+<h2>Findings in detail</h2>
+<details><summary><span class="tag" style="background:var(--sig-freshness)">Freshness lag</span> &nbsp; <span class='mono'>0.403</span> &nbsp; &#x27;Overview&#x27; in docs/architecture.md has not been updated for 280 days after the code it describes changed</summary>
+<p>Subject <code>docs/architecture.md#overview</code><br>severity 1.00 × confidence 1.00 × criticality 0.73 = <strong>0.403</strong></p>
+<div class='ev'>doc last modified 2025-10-05, src/auth/session.py last modified 2026-07-12</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-freshness)">Freshness lag</span> &nbsp; <span class='mono'>0.356</span> &nbsp; &#x27;Usage&#x27; in README.md has not been updated for 380 days after the code it describes changed</summary>
+<p>Subject <code>README.md#usage</code><br>severity 1.00 × confidence 1.00 × criticality 0.65 = <strong>0.356</strong></p>
+<div class='ev'>doc last modified 2025-06-27, src/auth/session.py last modified 2026-07-12</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-claim_violation)">Claim violation</span> &nbsp; <span class='mono'>0.252</span> &nbsp; &#x27;Usage&#x27; in README.md makes a symbol claim about &#x27;login&#x27; that the code contradicts</summary>
+<p>Subject <code>README.md#usage</code><br>severity 0.60 × confidence 0.65 × criticality 0.65 = <strong>0.252</strong></p>
+<div class='ev'>documentation calls &#x27;login()&#x27; but no such function or class is defined in the current tree</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-expertise_risk)">Expertise risk</span> &nbsp; <span class='mono'>0.231</span> &nbsp; src/legacy/importer.py: no active contributor remains (active bus factor 0)</summary>
+<p>Subject <code>src/legacy/importer.py</code><br>severity 1.00 × confidence 0.55 × criticality 0.56 = <strong>0.231</strong></p>
+<div class='ev'>1 contributor(s) in history, 0 active in the last 180 days; primary: Dev Gone</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-freshness)">Freshness lag</span> &nbsp; <span class='mono'>0.097</span> &nbsp; &#x27;Session layer&#x27; in docs/architecture.md has not been updated for 280 days after the code it describes changed</summary>
+<p>Subject <code>docs/architecture.md#session-layer</code><br>severity 1.00 × confidence 0.90 × criticality 0.20 = <strong>0.097</strong></p>
+<div class='ev'>doc last modified 2025-10-05, src/auth/session.py::logout last modified 2026-07-12</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-reference_rot)">Reference rot</span> &nbsp; <span class='mono'>0.096</span> &nbsp; &#x27;Storage layer&#x27; in docs/architecture.md links to 1 path(s) that no longer exist</summary>
+<p>Subject <code>docs/architecture.md#storage-layer</code><br>severity 0.60 × confidence 0.90 × criticality 0.20 = <strong>0.096</strong></p>
+<div class='ev'>broken targets: setup.md</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-claim_violation)">Claim violation</span> &nbsp; <span class='mono'>0.077</span> &nbsp; &#x27;Session layer&#x27; in docs/architecture.md makes a symbol claim about &#x27;login&#x27; that the code contradicts</summary>
+<p>Subject <code>docs/architecture.md#session-layer</code><br>severity 0.60 × confidence 0.65 × criticality 0.20 = <strong>0.077</strong></p>
+<div class='ev'>documentation calls &#x27;login()&#x27; but no such function or class is defined in the current tree</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-claim_violation)">Claim violation</span> &nbsp; <span class='mono'>0.070</span> &nbsp; &#x27;Installation&#x27; in README.md makes a dependency claim about &#x27;flask&#x27; that the code contradicts</summary>
+<p>Subject <code>README.md#installation</code><br>severity 0.85 × confidence 0.75 × criticality 0.11 = <strong>0.070</strong></p>
+<div class='ev'>documentation states flask ==3.0, manifest pins flask==2.2.5 (major version differs)</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-claim_violation)">Claim violation</span> &nbsp; <span class='mono'>0.070</span> &nbsp; &#x27;Installation&#x27; in README.md makes a dependency claim about &#x27;pyyaml&#x27; that the code contradicts</summary>
+<p>Subject <code>README.md#installation</code><br>severity 0.85 × confidence 0.75 × criticality 0.11 = <strong>0.070</strong></p>
+<div class='ev'>&#x27;pyyaml&#x27; is documented as a requirement but appears in no manifest or import in the current tree</div>
+</details>
+<details><summary><span class="tag" style="background:var(--sig-claim_violation)">Claim violation</span> &nbsp; <span class='mono'>0.066</span> &nbsp; &#x27;Configuration&#x27; in README.md makes a config_key claim about &#x27;CACHE_TTL&#x27; that the code contradicts</summary>
+<p>Subject <code>README.md#configuration</code><br>severity 0.75 × confidence 0.80 × criticality 0.11 = <strong>0.066</strong></p>
+<div class='ev'>documented configuration key &#x27;CACHE_TTL&#x27; is declared in no configuration file and is read nowhere in the code</div>
+</details>
+<h2>Performance</h2><table><thead><tr><th>Stage</th><th class='num'>Seconds</th></tr></thead><tbody>
+<tr><td>load</td><td class='num'>0.011</td></tr>
+<tr><td>parse</td><td class='num'>0.003</td></tr>
+<tr><td>graph</td><td class='num'>0.001</td></tr>
+<tr><td>staleness</td><td class='num'>0.0</td></tr>
+<tr><td>drift</td><td class='num'>0.002</td></tr>
+<tr><td>expertise</td><td class='num'>0.0</td></tr>
+<tr><td>fusion</td><td class='num'>0.0</td></tr>
+<tr><td>total</td><td class='num'>0.017</td></tr>
+</tbody></table>
+<p class='note'>Throughput: 0.0675 minutes per 10,000 lines of code.</p>
+<footer>Cross-Team Knowledge Decay Detector · generated offline, no external assets</footer>
+</div></body></html>
